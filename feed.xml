@@ -6,6 +6,13 @@
   <description>A daily AI-in-finance research tape: arXiv and SSRN, six items or fewer.</description>
   <language>en</language>
   <item>
+    <title>Beyond Model Capacity: An Empirical Study of PPO for Portfolio Allocation</title>
+    <link>https://arxiv.org/abs/2611.35631</link>
+    <description>PPO cannot learn portfolio selection because exploration noise increases trading before any policy improvement occurs.</description>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2611.35631</guid>
+  </item>
+  <item>
     <title>From Prediction to Decision: Decision-Focused Fine-Tuning of Autoregressive Tabular Transformers for Cost-Sensitive Financial Events</title>
     <link>https://arxiv.org/abs/2611.34858</link>
     <description>The abstract proposes decision-focused fine-tuning but omits whether it outperforms post-hoc thresholding.</description>
@@ -683,48 +690,6 @@
     <description>A conformalized execution shield vetoes low-expectancy derivative signals and guarantees 90.13 percent finite-sample MFE coverage.</description>
     <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7669300</guid>
-  </item>
-  <item>
-    <title>Investor&#x27;s Last Exam: Can AI Agents Do Equity Investment Without Seeing the Future?</title>
-    <link>https://arxiv.org/abs/2610.38342</link>
-    <description>Even leading AI agents cannot convert broad equity-research competence into accurate financial forecasts.</description>
-    <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2610.38342</guid>
-  </item>
-  <item>
-    <title>Decorrelating the Advice Layer: A Calibrated Fragility Metric and Tested Mitigations for Synchronized Liquidation in Agentic Wealth Management</title>
-    <link>https://arxiv.org/abs/2610.37705</link>
-    <description>Tail liquidation in agentic wealth management rises with synchronized automation not model concentration.</description>
-    <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2610.37705</guid>
-  </item>
-  <item>
-    <title>FilingLoop: Evaluating and Evolving LLM Agents for Corporate Disclosure Review and Revision</title>
-    <link>https://arxiv.org/abs/2610.37905</link>
-    <description>Cross-case procedural learning raises disclosure review requirement fulfillment without updating model weights.</description>
-    <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2610.37905</guid>
-  </item>
-  <item>
-    <title>EPSBench: Benchmarking LLM Agents for Earnings Forecasting</title>
-    <link>https://arxiv.org/abs/2610.38293</link>
-    <description>Most LLM earnings forecast intervals miss actual EPS because forecasts run low.</description>
-    <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2610.38293</guid>
-  </item>
-  <item>
-    <title>TreasuryQA Bench: Can AI Agents Work an Archive of Scanned Financial Records?</title>
-    <link>https://arxiv.org/abs/2610.38924</link>
-    <description>Even top agents solve under two thirds of scanned archive questions and fail mainly on digit misreads.</description>
-    <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2610.38924</guid>
-  </item>
-  <item>
-    <title>Errors With No Common Sign: Certified Evaluation of Quantum and LLM Components in Financial Pipelines</title>
-    <link>https://www.ssrn.com/abstract=7666979</link>
-    <description>Mechanical classical certification overturned financial quantum ML results in both directions and shows no quantum advantage.</description>
-    <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7666979</guid>
   </item>
 </channel>
 </rss>

@@ -1,0 +1,52 @@
+[
+ {
+  "key": "2611.35631",
+  "source": "arXiv",
+  "title": "Beyond Model Capacity: An Empirical Study of PPO for Portfolio Allocation",
+  "abstract": "A Mixture-of-Experts agent trained with PPO to allocate Taiwanese equities loses to buy-and-hold. This paper asks why, and tests four common explanations: undertraining, missing features, limited model capacity, and failure of the optimizer. Across 100 independently trained models, the policy shows no significant stock-selection advantage over random portfolios that trade as much as it does, while a simple momentum rule built from one of its own input features beats both at the same trading cost. Tuning the configuration until it is clearly better on validation does not significantly change how often it beats buy-and-hold on the test window. The same network, trained instead to imitate the momentum rule, beats buy-and-hold in most runs, so limited capacity does not explain the shortfall; because the rule was chosen knowing it worked on this window, this is a test of capacity, not a discovery. Scored under PPO's own training objective, a typical portfolio of 15 random stocks that is never traded outscores every family of trained networks, and PPO started from a good imitation policy lowers that objective instead of raising it. The results therefore point to optimization under the training objective as the open problem. Exploration noise alone lowers a good policy's objective before any learning step, by increasing trading. Neither of two pre-registered fixes prevents the collapse; one, which credits only the stocks actually traded, ends with a higher sampled objective than its paired baseline in seven of eight runs, a preliminary result on the training window. All stock panels are survivor sets, so absolute returns are optimistic.",
+  "link": "https://arxiv.org/abs/2611.35631",
+  "score": 7,
+  "why": "Negative PPO portfolio result; costs included, updates prior.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2611.35157",
+  "source": "arXiv",
+  "title": "Multifractal Flexibly Detrended Fluctuation Analysis as Feature Engineering for Attention-Augmented LSTM Commodity Price Forecasting",
+  "abstract": "This paper investigates whether rolling multifractal regime descriptors, computed via Multifractal Flexibly Detrended Fluctuation Analysis (MFFDFA), can improve deep-learning-based commodity return forecasting. We implement a vectorised MFFDFA algorithm following Rak and Zięba (2015) and extract rolling estimates of the generalised Hurst exponent $h(q)$, spectrum width $Δα$, and spectrum asymmetry as auxiliary input features for an attention-augmented Long Short-Term Memory (LSTM) network. The hybrid model is compared against a baseline LSTM trained on standard price-based features, using identical architecture, hyperparameters, and chronological train/validation/test splits across multiple commodity series. A multi-seed ensemble protocol and the Diebold-Mariano test are employed to assess statistical significance. We additionally compare MFFDFA with classical fixed-order polynomial MFDFA and apply surrogate shuffle tests to verify that the detected multifractality reflects genuine temporal correlations rather than distributional artefacts.",
+  "link": "https://arxiv.org/abs/2611.35157",
+  "score": 5,
+  "why": "LSTM commodity forecast; rigorous but no transaction costs.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2611.35557",
+  "source": "arXiv",
+  "title": "Fourier-Block CTMC Pricing of American Futures Options under Jump-Diffusion Models",
+  "abstract": "American futures-option pricing under stochastic volatility and jumps requires repeated propagation of option values over a large joint price--variance grid. We develop a Fourier-block continuous-time Markov chain (CTMC) framework that exploits conditional translation invariance in the transformed price coordinate. For the constructed periodic CTMC, a discrete Fourier transform exactly reduces the $(N_xN_v)\\times(N_xN_v)$ matrix-exponential problem to $N_x$ independent $N_v\\times N_v$ problems, retaining the full discrete variance coupling without directional splitting. The conservative generator provides a structural basis for positivity, contractivity, and stability of the Bermudan stopping recursion. Cached block propagators and strike-normalized value surfaces further enable computational reuse across exercise dates and compatible strikes. We establish sequential convergence to the continuous-model American put value under the stated Feller, mesh, expanding-domain, jump-winding, and exercise-mesh conditions. Numerical experiments verify the Fourier-block representation against direct matrix-exponential propagation of the identical periodic generator to machine precision and demonstrate favorable cost--discrepancy performance relative to endpoint-CTMC, operator-splitting, and PROJ implementations under the tested configurations. Spatial refinement, exercise-mesh refinement, and domain-expansion experiments further assess the numerical robustness of the proposed method. Empirical calibration and cross-date pricing evaluations using Shanghai Futures Exchange gold options provide complementary evidence of its practical applicability.",
+  "link": "https://arxiv.org/abs/2611.35557",
+  "score": 2,
+  "why": "Traditional option pricing, no ML or financial text component.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2611.35069",
+  "source": "arXiv",
+  "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+  "abstract": "CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched state expansion on the graphics card and hash-based duplicate detection on the CPU. After a long period in which the code no longer compiled on current hardware, we revived it and extended it with a new family of finite-domain potential heuristics. The extension is deliberately non-invasive: the original atomic sidecar format and its default behavior are preserved, while a versioned sidecar carries conjunctions of state-bit literals and two integer weights per feature. Offline, a mixed-integer linear program selects unary and pairwise features and their weights; online, the GPU evaluates the resulting potential in the existing A* loop. On the 1,827 tasks of a recent GPU-planning benchmark suite, the revived planner with unary potentials solves 668 tasks in five minutes, more than the published results of a GPU-accelerated h2 planner in thirty (obtained on different hardware); a portfolio that runs it for five minutes and then hands over to Fast Downward with LM-cut solves 1,003 tasks within thirty minutes, against 968 for LM-cut alone.",
+  "link": "https://arxiv.org/abs/2611.35069",
+  "score": 1,
+  "why": "Non-finance classical planning; irrelevant to financial ML.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2611.35922",
+  "source": "arXiv",
+  "title": "Characterization of BSDE-induced dynamic risk measures via acceptance sets",
+  "abstract": "We characterize dynamic risk measures induced by backward stochastic differential equations (BSDEs), in a Brownian filtration, directly through their acceptance sets. To include risk measures that are not cash-additive, we work with leveled acceptance families, which collect the positions whose risk does not exceed a given level. We show that time-consistency is equivalent to a decomposition of these families across intermediate dates, without requiring conditional constancy. Our main result shows that a leveled acceptance family is induced by a BSDE with a Lipschitz driver if and only if it satisfies this decomposition and a set-valued counterpart of Peng's domination condition, together with a few standard axioms. The driver is then unique, and its properties can be read off the acceptance sets. In the cash-additive case, we also characterize, on $L^\\infty$, the families induced by convex drivers with quadratic growth, where the growth condition amounts to a single inclusion of the entropic acceptance set over the whole time horizon. Applications include the infimal cocycle property of the penalty, the resilience rate, law-invariance, and the dynamic Value-at-Risk, whose only normalized, time-consistent, cash-additive majorant is the worst-case risk measure. Two examples show how an acceptance rule, given without a risk measure, is turned into a BSDE.",
+  "link": "https://arxiv.org/abs/2611.35922",
+  "score": 1,
+  "why": "Pure BSDE theory; no data or implementation path.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ }
+]
