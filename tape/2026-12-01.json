@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-01",
+ "scanned": 71,
+ "lanes": [
+  "arXiv",
+  "SSRN"
+ ],
+ "items": [
+  {
+   "key": "10.2139/ssrn.7728862",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7728862",
+   "title": "Do Large Language Models Extract Market-Relevant Information from Earnings Disclosures?",
+   "claim": "LLM measures of earnings disclosures predict returns beyond standard NLP features."
+  },
+  {
+   "key": "10.2139/ssrn.7729739",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7729739",
+   "title": "Disclosed Links and Stock Comovement: Evidence from a Knowledge Graph of S&P 500 Filings and News",
+   "claim": "Disclosed 10-K links indicate shared risk but do not support message-passing models."
+  },
+  {
+   "key": "2611.36771",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2611.36771",
+   "title": "Accounting for News",
+   "claim": "News embeddings explain 5.5% of event-day return variance and 28% of sales-return comovement."
+  },
+  {
+   "key": "2611.36856",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2611.36856",
+   "title": "OpenTableRAG: Open-Domain Table Question Answering over Enterprise-Scale Database through Interactive Reasoning",
+   "claim": "OpenTableRAG boosts table QA accuracy by over 40 points on production databases."
+  },
+  {
+   "key": "2611.37293",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2611.37293",
+   "title": "From Prompt to Variable: How Acceptance, Section, and Label Rules Shape LLM-Extracted Financial Disclosures",
+   "claim": "LLM extraction rules for acceptance sections and labels can reverse covenant-distress regression results."
+  },
+  {
+   "key": "2611.37296",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2611.37296",
+   "title": "When Multi-LLM Agreement Misses Shared Errors: Evidence from Debt Covenants in 10-K Filings",
+   "claim": "Multi-LLM agreement can mask shared systematic errors from common pipeline rules."
+  }
+ ]
+}

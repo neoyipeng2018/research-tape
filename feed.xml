@@ -6,6 +6,48 @@
   <description>A daily AI-in-finance research tape: arXiv and SSRN, six items or fewer.</description>
   <language>en</language>
   <item>
+    <title>Do Large Language Models Extract Market-Relevant Information from Earnings Disclosures?</title>
+    <link>https://www.ssrn.com/abstract=7728862</link>
+    <description>LLM measures of earnings disclosures predict returns beyond standard NLP features.</description>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7728862</guid>
+  </item>
+  <item>
+    <title>Disclosed Links and Stock Comovement: Evidence from a Knowledge Graph of S&amp;P 500 Filings and News</title>
+    <link>https://www.ssrn.com/abstract=7729739</link>
+    <description>Disclosed 10-K links indicate shared risk but do not support message-passing models.</description>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7729739</guid>
+  </item>
+  <item>
+    <title>Accounting for News</title>
+    <link>https://arxiv.org/abs/2611.36771</link>
+    <description>News embeddings explain 5.5% of event-day return variance and 28% of sales-return comovement.</description>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2611.36771</guid>
+  </item>
+  <item>
+    <title>OpenTableRAG: Open-Domain Table Question Answering over Enterprise-Scale Database through Interactive Reasoning</title>
+    <link>https://arxiv.org/abs/2611.36856</link>
+    <description>OpenTableRAG boosts table QA accuracy by over 40 points on production databases.</description>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2611.36856</guid>
+  </item>
+  <item>
+    <title>From Prompt to Variable: How Acceptance, Section, and Label Rules Shape LLM-Extracted Financial Disclosures</title>
+    <link>https://arxiv.org/abs/2611.37293</link>
+    <description>LLM extraction rules for acceptance sections and labels can reverse covenant-distress regression results.</description>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2611.37293</guid>
+  </item>
+  <item>
+    <title>When Multi-LLM Agreement Misses Shared Errors: Evidence from Debt Covenants in 10-K Filings</title>
+    <link>https://arxiv.org/abs/2611.37296</link>
+    <description>Multi-LLM agreement can mask shared systematic errors from common pipeline rules.</description>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2611.37296</guid>
+  </item>
+  <item>
     <title>Beyond Model Capacity: An Empirical Study of PPO for Portfolio Allocation</title>
     <link>https://arxiv.org/abs/2611.35631</link>
     <description>PPO cannot learn portfolio selection because exploration noise increases trading before any policy improvement occurs.</description>
@@ -683,13 +725,6 @@
     <description>High financial-risk reasoning accuracy hides incorrect decisions, broken state propagation, and constraint violations that aggregate scores conceal.</description>
     <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2611.01236</guid>
-  </item>
-  <item>
-    <title>Conformalized Execution Shields: Distribution-Free Finite-Sample Risk Guarantees and Maximum Favorable Excursion Bounds in Derivatives Markets</title>
-    <link>https://www.ssrn.com/abstract=7669300</link>
-    <description>A conformalized execution shield vetoes low-expectancy derivative signals and guarantees 90.13 percent finite-sample MFE coverage.</description>
-    <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7669300</guid>
   </item>
 </channel>
 </rss>
