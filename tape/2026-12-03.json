@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-03",
+ "scanned": 47,
+ "lanes": [
+  "arXiv",
+  "SSRN"
+ ],
+ "items": [
+  {
+   "key": "2612.01126",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.01126",
+   "title": "Benchmarking LLM Trading Agents on Multimodal Financial Data",
+   "claim": "Team LLM agents earn higher annualized returns than single agents across all ten models with identical reports."
+  },
+  {
+   "key": "10.2139/ssrn.7734358",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7734358",
+   "title": "Remembering the Outcome: Recognition, Recall and Priming in LLM Assessments of Accounting Fraud",
+   "claim": "Frontier LLMs leak future fraud outcomes by recognizing masked companies."
+  },
+  {
+   "key": "10.2139/ssrn.7734982",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7734982",
+   "title": "Signals Are Cheap, Trading Is Not: Why Vibe Trading Is Harder Than Vibe Coding",
+   "claim": "Trading a third as fast as signal decay keeps one sixteenth of backtest profit."
+  },
+  {
+   "key": "10.2139/ssrn.7735339",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7735339",
+   "title": "Trading Volume and Calibration in Prediction Markets: Two Measurement Artifacts and the Corrected Estimate",
+   "claim": "Controlling for pre-kickoff volume removes the apparent calibration-volume gradient in prediction markets."
+  },
+  {
+   "key": "2612.01559",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.01559",
+   "title": "The construction premium",
+   "claim": "Factor construction premiums differ by 3.5 percent annual CAPM alpha out of sample."
+  },
+  {
+   "key": "2612.02021",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.02021",
+   "title": "Does End-to-End Portfolio Optimization Always Need Constrained Decision-Focused Learning?",
+   "claim": "Long-only training raises realized variance 30 percent on long-short portfolios over 26 years."
+  }
+ ]
+}

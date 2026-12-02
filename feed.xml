@@ -6,6 +6,48 @@
   <description>A daily AI-in-finance research tape: arXiv and SSRN, six items or fewer.</description>
   <language>en</language>
   <item>
+    <title>Benchmarking LLM Trading Agents on Multimodal Financial Data</title>
+    <link>https://arxiv.org/abs/2612.01126</link>
+    <description>Team LLM agents earn higher annualized returns than single agents across all ten models with identical reports.</description>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.01126</guid>
+  </item>
+  <item>
+    <title>Remembering the Outcome: Recognition, Recall and Priming in LLM Assessments of Accounting Fraud</title>
+    <link>https://www.ssrn.com/abstract=7734358</link>
+    <description>Frontier LLMs leak future fraud outcomes by recognizing masked companies.</description>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7734358</guid>
+  </item>
+  <item>
+    <title>Signals Are Cheap, Trading Is Not: Why Vibe Trading Is Harder Than Vibe Coding</title>
+    <link>https://www.ssrn.com/abstract=7734982</link>
+    <description>Trading a third as fast as signal decay keeps one sixteenth of backtest profit.</description>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7734982</guid>
+  </item>
+  <item>
+    <title>Trading Volume and Calibration in Prediction Markets: Two Measurement Artifacts and the Corrected Estimate</title>
+    <link>https://www.ssrn.com/abstract=7735339</link>
+    <description>Controlling for pre-kickoff volume removes the apparent calibration-volume gradient in prediction markets.</description>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7735339</guid>
+  </item>
+  <item>
+    <title>The construction premium</title>
+    <link>https://arxiv.org/abs/2612.01559</link>
+    <description>Factor construction premiums differ by 3.5 percent annual CAPM alpha out of sample.</description>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.01559</guid>
+  </item>
+  <item>
+    <title>Does End-to-End Portfolio Optimization Always Need Constrained Decision-Focused Learning?</title>
+    <link>https://arxiv.org/abs/2612.02021</link>
+    <description>Long-only training raises realized variance 30 percent on long-short portfolios over 26 years.</description>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.02021</guid>
+  </item>
+  <item>
     <title>Do Large Language Models Extract Market-Relevant Information from Earnings Disclosures?</title>
     <link>https://www.ssrn.com/abstract=7728862</link>
     <description>LLM measures of earnings disclosures predict returns beyond standard NLP features.</description>
