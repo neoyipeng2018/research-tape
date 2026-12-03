@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-04",
+ "scanned": 29,
+ "lanes": [
+  "SSRN"
+ ],
+ "items": [
+  {
+   "key": "10.2139/ssrn.7740038",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7740038",
+   "title": "Before the Close: A Pre-Registered Evaluation of a Commercial Typed-Output LLM as a Reader of Earnings Calls, against an Open-Weight Model",
+   "claim": "A commercial typed-output LLM reading earnings-call prepared remarks predicts 25.7 basis points of next-session abnormal return per standard deviation."
+  },
+  {
+   "key": "10.2139/ssrn.7737700",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7737700",
+   "title": "Benchmarking Deep Hedging",
+   "claim": "A three-parameter no-trade region performs almost identically to neural-network hedging on simulated Black-Scholes data."
+  },
+  {
+   "key": "10.2139/ssrn.7743760",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7743760",
+   "title": "Self-Evolving Trading Agents: A Constitution for Autonomous Improvement Through the Governed Challenger Loop",
+   "claim": "A governed challenger loop adopted only genuine improvements and improved in every simulated run."
+  },
+  {
+   "key": "10.2139/ssrn.7743000",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7743000",
+   "title": "What Makes XBRL Financial Reasoning Reliable? Task Heterogeneity, Source Sufficiency, and Evidence-Gated Repair",
+   "claim": "Rule-specific repair achieved 140 of 147 reference concordance on syntax-parseable XBRL practice cases."
+  }
+ ]
+}

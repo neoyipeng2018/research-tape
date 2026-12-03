@@ -1,0 +1,292 @@
+[
+ {
+  "key": "10.2139/ssrn.7740038",
+  "source": "SSRN",
+  "title": "Before the Close: A Pre-Registered Evaluation of a Commercial Typed-Output LLM as a Reader of Earnings Calls, against an Open-Weight Model",
+  "abstract": "TypeSafe Jev, a commercial model that returns option probabilities, not text, discloses no training cutoff. In a registered, run-once test on calls never scored as earnings calls, a one-standard-deviation higher reading of prepared remarks accompanies 25.7 basis points of next-session abnormal return on 23,133 mostly smaller-firm calls of 2011–2024 and 27.7 on 8,484 calls of 2025. An open-weight model shows 32.3 after its cutoff. Anonymisation leaves the slope within the registered margin. Small-cap quintile spreads net 85.6 after half the quoted spread per leg. The late-transcript claim is not established and the cutoff-dating probe is invalid; look-ahead cannot be excluded.",
+  "link": "https://www.ssrn.com/abstract=7740038",
+  "score": 9,
+  "why": "Pre-registered LLM earnings-call eval, OOS, costs, nulls",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7737700",
+  "source": "SSRN",
+  "title": "Benchmarking Deep Hedging",
+  "abstract": "We construct parsimonious and interpretable benchmarks for nonparametric hedging strategies based on neural networks. For proportional transaction costs, small-cost asymptotics applied to dynamic implied-volatility models motivate a three-parameter family of no-trade regions, whose midpoint and trading boundaries are fitted jointly to the same multi-period loss as the neural policies. On simulated Black-Scholes data, this parsimonious strategy performs almost identically to the neural networks. On historical intraday S&P 500 option data, evaluated over eight rolling out-of-sample test years from 2017 to 2024, both approaches typically improve substantially on practitioner delta hedging. Their relative performance varies markedly across periods and option types and substantial in-sample gains need not persist out of sample. Inference for average loss differences is sensitive to a few exceptional market episodes. Relative loss differences are more stable. After accounting for multiple comparisons, bootstrap tests support improvements by both fitted strategies over practitioner delta hedging in most settings, but do not establish that either fitted strategy outperforms the other.",
+  "link": "https://www.ssrn.com/abstract=7737700",
+  "score": 8,
+  "why": "Real option data, OOS tests, transaction costs, null persistence",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7743760",
+  "source": "SSRN",
+  "title": "Self-Evolving Trading Agents: A Constitution for Autonomous Improvement Through the Governed Challenger Loop",
+  "abstract": "Trading agents built on language models can improve without retraining by revising the rules and memory around the model. Left unchecked, that revision is risky. An agent can drift outside its operator's mandate, and it can learn to pass its own evaluation instead of getting better. This paper introduces the Governed Challenger Loop, a constitution for agent self-improvement. The agent may propose one change at a time. It may not approve its own changes. A control plane outside the agent admits each proposal, tests it against the current agent on the same inputs, and decides whether to promote it. The paper contributes the architecture, a prospective evaluation protocol, and a working reference implementation. In a simulated market with a known correct answer, the governed agent adopted only genuine improvements and improved in every run. Without the constitution, the same model under an adversarial prompt made the agent worse in every run. The comparison also measures what governance costs: some genuine improvements were delayed. The result is a concrete, testable design for letting trading agents improve themselves without letting them grade themselves.",
+  "link": "https://www.ssrn.com/abstract=7743760",
+  "score": 8,
+  "why": "LLM trading agent loop with reference implementation",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7743000",
+  "source": "SSRN",
+  "title": "What Makes XBRL Financial Reasoning Reliable? Task Heterogeneity, Source Sufficiency, and Evidence-Gated Repair",
+  "abstract": "The final organizer-judged, hidden-label FinReason Cup 2026 Task 3 Test submission achieved 538/680 exact two-field matches (79.12%), with pronounced variation across three rule families (53.70–89.87%). Reliable financial reasoning over XBRL requires more than accurate arithmetic: a system must identify the rule-relevant fact, access sufficient filing evidence, apply compatible calculation or dimensional semantics, and justify changes to a prior answer. On 332 public Practice cases, 152 of 161 extraction errors reflected failure to recover the target within the selected query scope; 141/161 occurred in instances needing parser intervention. A common-case comparison also shows asymmetric complementarity between structured and language-model-based solution procedures. In a separate, Gold-informed retrospective program, rule-specific repair yielded 140/147 (95.24%) reference concordance on a syntax-parseable Practice subset. Recovering full SEC filings and cross-checking official DQC evidence increased retrospective concordance to 144/147 (97.96%); adding two unverified single-axis dimensional inferences gave an exploratory 146/147 (99.32%). A seven-case DQC_US_0126 replay of five full filings produced official inconsistency messages in every case, while the official weighted child sums agreed with independent reconstruction in all seven. These results do not constitute new held-out accuracy estimates: the Practice cases were repeatedly inspected, and source access expanded between phases. Instead, they distinguish an arithmetically reconstructible answer from a source-supported or fully authorized one. We propose an evidence-gated workflow that makes those distinctions explicit and identifies what prospective validation must test. AI use disclosure: OpenAI ChatGPT (including GPT-6 Luna and GPT-6 SOL) and Codex assisted research scripting, diagnostic checks, evidence organization, figures/tables, and manuscript drafting/revision. The author directed the research, reviewed the outputs, and takes responsibility for the reported methods, findings, and text.",
+  "link": "https://www.ssrn.com/abstract=7743000",
+  "score": 7,
+  "why": "XBRL reasoning eval with error analysis and repair",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7742238",
+  "source": "SSRN",
+  "title": "AI Safety for Trading Agents: Critical Problems for Market-Deployed Language Models",
+  "abstract": "Trading agents join probabilistic language-model inference to persistent portfolio state and execution authority. A false claim can become an order, an evaluator flaw can promote a worse policy, and shared models or data can produce correlated behavior. AI-safety research studies reward misspecification, tool misuse, distribution shift, evaluation gaming, and unsafe self-modification. Financial research and governance study execution costs, market access, manipulation, operational resilience, backtest overfitting, and systemic feedback. These literatures are rarely integrated into one measurement agenda for systems that reason in language and act in markets. This paper defines the relevant system boundary and develops four conjectures with twelve measurable research subproblems: grounding and abstention; user-mandate fidelity; bounded information and execution authority; leakage-resistant evaluation; execution fidelity; promotion-gate integrity; emergent manipulation; correlated stress; tacit coordination; provenance and position-policy continuity; deterministic risk kernels and interruption; and human governance and recovery. Each subproblem specifies a failure pathway, research question, minimum experiment, metrics, and deployment implication. The supporting evidence map (Appendix A) distinguishes direct trading-agent evidence, market-mechanism evidence, general AI-safety evidence, official governance precedents, and author proposals. The paper also proposes a ten-part reporting standard and a set of anti-problems: higher returns, benchmark scores, more explanation, more autonomy, more agents, or a passed model judge do not by themselves constitute safety progress. This is a structured research agenda, not a systematic review, empirical validation, or claim that any architecture makes autonomous trading safe.",
+  "link": "https://www.ssrn.com/abstract=7742238",
+  "score": 6,
+  "why": "Agent safety research agenda, no code or results",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7744680",
+  "source": "SSRN",
+  "title": "The Factor Zoo and the Replication Debate: The Reliability of Stock Return Anomalies and Implications for Small Markets",
+  "abstract": "Hundreds of variables put forward to explain the cross-section of stock returns have come to be known as the factor zoo. Depending on the model and sample, the same return pattern may look like compensation for systematic risk, persistent mispricing, or a chance finding from searching the data. This article weighs the evidence for these explanations, drawing on multiple testing, post-publication return decay, the influence of microcap stocks, and trading costs. Small markets pose an additional question: are the available data long enough to detect an economically meaningful premium? With a monthly premium of 0.50% and monthly volatility of 4%, a conventional two-sided test requires 503 months to reach 80% power under independent normal returns. The example illustrates why studies of markets such as Borsa Istanbul should interpret short-sample estimates alongside confidence intervals and power calculations. English translation of the Turkish preprint: https://doi.org/10.5281/zenodo.24446973. Generative AI disclosure: OpenAI Codex assisted in translating the Turkish manuscript into English. This disclosure concerns the preparation of the English version.",
+  "link": "https://www.ssrn.com/abstract=7744680",
+  "score": 6,
+  "why": "Factor replication and OOS power, no code",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7740120",
+  "source": "SSRN",
+  "title": "Adaptive Uncertainty Aware Portfolio Optimization",
+  "abstract": "Portfolio optimization remains challenging due to uncertain return forecasts, unstable asset relationships, changing market conditions, estimation errors, and the trade-off between investment performance and downside protection. Although recent advances in robust optimization, machine learning, and dynamic asset allocation have addressed several of these challenges, the integrated consideration of predictive uncertainty, investor preferences, downside risk, portfolio stability, and transaction costs remains an important research opportunity. This chapter proposes an adaptive uncertainty-aware framework for portfolio construction that integrates return forecasting, predictive uncertainty quantification, probabilistic market-state assessment, investorconditioned risk aversion, and adaptive risk budgeting within a multi-objective optimization model. The framework jointly considers expected returns, portfolio volatility, predictive uncertainty, conditional value-at-risk (CVaR), drawdown, diversification, liquidity, and transaction costs. An uncertainty-sensitive rebalancing mechanism further determines portfolio adjustment intensity based on allocation deviations, forecast confidence, market conditions, and implementation costs. The framework will be evaluated through rolling out-of-sample experiments against conventional and advanced strategies, including equal-weight, mean-variance, minimumvariance, maximum-Sharpe, risk-parity, CVaR-based, robust, and machine-learning-assisted approaches. Evaluation will consider risk-adjusted returns, downside risk, drawdown, turnover, transaction costs, diversification, and robustness across market conditions, supported by ablation studies and sensitivity analyses. The chapter aims to contribute an integrated, investor-conditioned approach to uncertainty-aware portfolio optimization, enhancing the robustness and practical applicability of dynamic asset allocation decisions.",
+  "link": "https://www.ssrn.com/abstract=7740120",
+  "score": 5,
+  "why": "Portfolio framework, no code/data/out-of-sample evidence",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7745198",
+  "source": "SSRN",
+  "title": "Beyond the AI Bubble: Measuring Sentiment, Speculative Risk and Climate-Finance Exposure in the AI Cycle",
+  "abstract": "AI bubble calls typically use a single measure to make their case: a valuation multiple, a sentiment survey, or an explosive-root test on a price chart. This paper creates three new public, reproducible metrics and tests them against the hypotheses registered before any test was conducted (osf.io/fkude). The Khan Market Sentiment Index (KMSI) tracks the level of fear and greed across eight market signals from 2001. The Khan Bubble Risk Index (KBRI) covers 163 AI-exposed US-listed companies and grades each one monthly since October 2010 on valuation, earnings quality, capital expenditures, financing, and speculative trading using point-in-time SEC filings and the revenue growth implied by each share price through a reverse discounted cash flow. The Khan Climate and Energy Impact framework (KCEI) relates the build-out to electricity consumption, stranded-capacity risk and corporate emissions accounting. Two of the five registered hypotheses count against the framework. The headline result is negative. Adding KMSI and KBRI to a price-only model made out-of-sample drawdown forecasts for 2019 to 2026 worse (AUC 0.37 against 0.50), and the Phillips-Shi-Yu bubble statistic did better than both (0.53). KBRI’s relationship to drawdown risk reversed sign between 2012–2018 and 2019–2026 while the explosive-root statistic held steady. Fear episodes resulted in lower revenue growth, but revenue did not fall following any of them.",
+  "link": "https://www.ssrn.com/abstract=7745198",
+  "score": 5,
+  "why": "Pre-registered bubble metrics, not LLM trading",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7740278",
+  "source": "SSRN",
+  "title": "Rough Bergomi versus Rough Heston with Hawkes Jumps: Markovian Lifts, Signature Hedging and Learned Calibration",
+  "abstract": "We compare the rough Bergomi and rough Heston models when each is combined with a self-exciting Hawkes jump component in the log-price, and we treat the combined process as one object for pricing, simulation, hedging and calibration. Both models are written on a common Markovian lift with shared mean-reversion speeds, which couples them on common random numbers. We show that the choice of truncation decides what the lift preserves. A lift fitted to the integrated kernel prices rough Heston within 0.45 bp of a fractional Adams reference with eight factors, against 16.1 bp for the standard twenty-factor geometric lift, and an implicit exponential trapezoid scheme keeps the lifted Riccati equation stable where explicit schemes fail. A lift fitted to the stationary variogram on a band of lags reproduces the Hurst exponent inside the band and supplies mean reversion beyond it, which we use to study volatility clustering from its two sources, rough memory and jump self-excitation, together with a generation truncation of Hawkes clusters. For hedging, linear functionals of lead-lag signatures expose realised variance exactly, turn quadratic hedging into a ridge regression, and with a neural network on the same features reduce the hedging error of the Black-Scholes delta by 9.4% under rough Bergomi with jumps and match the model-based minimum-variance delta under rough Heston with jumps. Finally, a neural surrogate of the implied-volatility surface (test error 1.4 bp) gives exact Jacobians for gradient-based calibration, and a SARSA agent learns a step-size policy for Adam that comes close to, but does not beat, the best fixed rate. All results can be reproduced with the accompanying code and the random seed 2026.",
+  "link": "https://www.ssrn.com/abstract=7740278",
+  "score": 4,
+  "why": "Derivatives calibration theory, simulation only, no real OOS.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7741499",
+  "source": "SSRN",
+  "title": "When Should a Bank Build a Shared AI Platform? Cost, Resilience, and Delegation in Corporate Lending",
+  "abstract": "A bank can lower the cost of reviewing a credit file and still make a poor platform investment. This paper compares manual processing, four local AI tools, a shared platform, and a shared platform with independent fallback. A deterministic model uses synthetic workload, cost, and outage assumptions. At 160,000 completed work items a year, the protected platform costs RUB 176.80 million against RUB 183.20 million for local tools. The cheaper single-route platform leaves 88 urgent items queued during a four-hour disruption, against a tolerance of 20. The protected design leaves 11. Its steady-state cost advantage begins at 126,316 items, yet a three-year adoption ramp produces a negative RUB 1.49 million net present value even with full realization of staff-time savings. The proposed investment rule tests cost, disruption tolerance, and credit authority separately. The numerical thresholds illustrate the rule and can be recalculated for another bank.",
+  "link": "https://www.ssrn.com/abstract=7741499",
+  "score": 4,
+  "why": "Synthetic platform cost model, no real data",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7744760",
+  "source": "SSRN",
+  "title": "High-Speed Rail Access and Strategic Disclosure in Investor Site Visits",
+  "abstract": "We examine how physical connectivity shapes firms' strategic communication with investors using investor site visit reports from Chinese listed firms. We exploit the staggered expansion of China's high-speed rail (HSR) network, use natural language processing to measure disclosure, and employ an instrumental variable approach. Greater HSR connectivity is associated with a more positive tone, more forward-looking language, and greater stakeholder engagement. These changes are not accompanied by more favorable market outcomes following site visits or detectable improvements in subsequent firm fundamentals. Viewed through the lens of cheap-talk theory, this pattern is consistent with lower travel barriers giving managers more opportunities to project confidence without necessarily making their disclosures more informative or credible. The findings suggest that transportation infrastructure can shape the corporate information environment by changing how managers communicate with investors.",
+  "link": "https://www.ssrn.com/abstract=7744760",
+  "score": 4,
+  "why": "China disclosure NLP, single-country empirics",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7738679",
+  "source": "SSRN",
+  "title": "Role of Artificial Intelligence and Business Analytics in Financial Decision Making: A Conceptual Framework and Managerial Implications",
+  "abstract": "Financial decisions such as lending, investing, budgeting and risk control are made under uncertainty, time pressure and incomplete information. Business analytics (BA) and artificial intelligence (AI) are increasingly used to improve these decisions, yet many organisations adopt the tools without a clear account of how analytical output becomes a better financial decision. This conceptual paper examines the combined role of BA and AI in financial decision making and develops the Financial Decision Intelligence (FDI) framework. The framework links four layers: a data foundation, an analytical engine, a decision interface and a governance shield, and it explains how they jointly influence decision quality, speed and accountability. Drawing on a structured narrative review of the decision-theory, analytics and financial-technology literature, the paper derives six testable propositions. It then applies the framework to four decision domains (credit appraisal, investment management, corporate financial planning, and fraud and risk control) and illustrates the logic through a worked numerical example of an expected-value lending decision. The paper argues that the main source of value is not predictive accuracy alone but the redesign of decision rights, human oversight and accountability around analytical output. Managerial implications are offered for finance leaders, and a research agenda is proposed for empirical validation, with particular attention to emerging-market settings such as India.",
+  "link": "https://www.ssrn.com/abstract=7738679",
+  "score": 3,
+  "why": "Conceptual BA/AI framework, no implementable method.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7739798",
+  "source": "SSRN",
+  "title": "The Role of Data Analytics in Algorithmic Trading and Financial Decision-making",
+  "abstract": "Financial markets generate more data in a single trading day than an analyst can read in their lifetime. This study asks a simple question: How do data analytics turn this flood of numbers, headlines, and social media posts into systematic, predictive, and repeatable trading decisions? Using a descriptive, secondary-data approach, the study draws on five influential pieces of published research covering machine learning in asset pricing, deep learning for price movements, noise reduction in financial signals, Twitter mood and market direction, and back testing standards. The evidence suggests that analytics adds most value when it captures relationships among familiar market signals rather than searching for new ones, when noisy data is cleaned before modelling, and when results are tested under realistic conditions. It also shows that many published results ignore transaction costs, taxes, and explainability, which limits their practical applicability. This paper concludes with managerial implications and directions for future research.",
+  "link": "https://www.ssrn.com/abstract=7739798",
+  "score": 3,
+  "why": "Descriptive review of prior work, no new method",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7739960",
+  "source": "SSRN",
+  "title": "Revenue and the Valuation of Frontier AI Companies",
+  "abstract": "Revenue growth is an important sign of demand, but it does not show how much a company spends to earn that revenue or maintain its position. This paper examines whether revenue multiples are sufficient for assessing frontier artificial intelligence companies. It uses secondary research on valuation, model-development costs, AI pricing, adoption and financing, together with examples from company annual reports. The evidence suggests that revenue should be considered alongside the costs of running models, repeated research expenditure, investment needs and the durability of customer demand. A simple hypothetical comparison shows how two firms with equal revenue and equal revenue multiples can have different operating profits. However, high spending and current losses do not by themselves establish overvaluation, because some investments may generate returns later. The study concludes that revenue multiples are useful starting points, but cannot independently establish whether a frontier AI company's valuation is justified.",
+  "link": "https://www.ssrn.com/abstract=7739960",
+  "score": 3,
+  "why": "Secondary research on AI company valuation",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7739966",
+  "source": "SSRN",
+  "title": "Application of Time Series Analysis in Financial Market Forecasting: A Conceptual Framework for Model Selection and Managerial Decision-Making",
+  "abstract": "Financial markets generate some of the most closely observed time-ordered data in the economy, and managers in banking, asset management, treasury and corporate finance increasingly rely on forecasts derived from such data. Yet the abundance of available techniques, from autoregressive integrated moving average (ARIMA) models to generalised autoregressive conditional heteroskedasticity (GARCH) specifications and deep neural networks, leaves practitioners without clear guidance on which method suits which decision. This conceptual paper examines how time series analysis can be applied to financial market forecasting and proposes an integrated framework that links the managerial decision, the statistical properties of the data, the choice of model family and a disciplined out-of-sample evaluation protocol. Drawing on an integrative review of the foundational and contemporary literature, the paper identifies the stylised facts of financial series, compares the strengths and limitations of the major model families and formulates five propositions on model selection. A worked illustration based on hypothetical decision scenarios shows how the framework operates in practice. The paper concludes with managerial implications for forecast governance, risk management, model-risk control and capability building, and outlines directions for empirical validation. No new empirical data are reported; the contribution is conceptual and methodological.",
+  "link": "https://www.ssrn.com/abstract=7739966",
+  "score": 3,
+  "why": "Conceptual model-selection review, no implementation",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7740359",
+  "source": "SSRN",
+  "title": "Do AI-Savvy Audit Committees Demand More or Bargain Harder? Evidence from China's Audit Market",
+  "abstract": "This study examines whether and how artificial intelligence (AI) expertise on audit committees affects audit fees. Using Chinese A-share listed firms from 2017 to 2025, we measure audit committee AI expertise by the number of members whose biographies disclose AI-related education, academic, or professional experience. We find that AI expertise on the audit committee (AC) is negatively associated with audit fees. Each additional AI-savvy member is associated with approximately 3.8% lower audit fees. The negative association is concentrated among non-state-owned firms, economically important audit clients, and engagements involving auditors with limited digital expertise or auditor-client digital mismatch. Further analyses associate AC on AI expertise with stronger internal controls and greater disclosure of control-deficiency remediation, both of which are associated with lower audit fees. Our findings suggest that AI expertise on audit committees can contribute to lower audit fees through improvements in firms' internal control environments and more informed audit procurement.",
+  "link": "https://www.ssrn.com/abstract=7740359",
+  "score": 3,
+  "why": "China-specific audit fees, no transferable method",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7741424",
+  "source": "SSRN",
+  "title": "Ledger-Centric Modular Architecture for AI-Assisted Financial Platforms: Invariants, Segregation of Duties and Non-Autonomous Artificial Intelligence in Modular Financial Software",
+  "abstract": "Financial platforms increasingly combine payments, wallets, treasury, identity, compliance, insurance, commerce and artificial intelligence. The resulting systems can become unsafe when balances are duplicated across modules, business services mutate financial state directly, approval is separated from accounting, or AI components receive credentials that allow consequential execution. This paper proposes a ledger-centric modular architecture in which all monetary effects are expressed as balanced journal postings through narrow typed ports. Modules own their data and policies but do not own independent notions of money. The posting engine enforces double-entry invariants, idempotency, currency and account rules, while policy and maker-checker gates separate proposal, approval, posting and settlement. AI is restricted to read, explain, detect, classify and recommend; it cannot set balances, sign transactions or post to the ledger. Reliability is supported by transactional outbox, replay-safe consumers, reconciliation and immutable decision evidence. The architecture is examined through a historical Culltron sandbox case. An August engineering audit records 21 modules, 113 projects and a retained run summary of 786 passing tests across 22 suites. These are dated documentary observations; this paper does not treat them as a current rerun. The study connects the case to further evaluation of accounting integrity, authority and recovery. The contribution is a set of system invariants, an assurance map and an evaluation agenda for financial software where modular growth must not weaken accounting integrity or human control. AI-assistance disclosure: AI tools were used only for language polishing and grammar editing. The author is solely responsible for the content, analysis and conclusions.",
+  "link": "https://www.ssrn.com/abstract=7741424",
+  "score": 3,
+  "why": "Financial platform architecture, no trading or text ML",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7741425",
+  "source": "SSRN",
+  "title": "Where Does a Large Team’s Work Go? AI Agents, Small Product Teams, and Corporate Lending",
+  "abstract": "When an AI agent cuts a two-hour coding task to forty minutes, what happens to the two weeks the customer spent waiting? This paper follows work across organizational boundaries to explain when a small team can deliver a product change faster. Two worked examples trace a bank guarantee from approval to download and a project loan from a change in the construction schedule to a credit decision. They distinguish work an agent can do, coordination that a team can eliminate, and effort that moves to a shared platform or an independent reviewer. The paper proposes comparing releases of similar complexity on elapsed time, outside assistance, and the ability of a second person to operate the service. Both examples are hypothetical. The contribution is a way to test a staffing claim before acting on it. AI disclosure. OpenAI ChatGPT assisted with drafting and restructuring the Russian manuscript, identifying sources, and translating and editing the English text, including the literary quotations.",
+  "link": "https://www.ssrn.com/abstract=7741425",
+  "score": 3,
+  "why": "Hypothetical team examples, no real implementation",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7741598",
+  "source": "SSRN",
+  "title": "Application of Machine Learning in Financial Fraud Detection A Business Analytics Perspective: An Integrative Literature Review",
+  "abstract": "Financial fraud causes substantial financial losses, high investigation costs and an erosion of confidence in the financial services industry. Financial institutions must screen the enormous volume of transactions processed daily through cards, online banking and e-commerce. Rule-based systems are effective, simple and easy to deploy; however, they can become ineffective when fraudsters change their behaviour or when fraud depends on multiple transaction, customer and network factors. Machine learning (ML) offers an alternative in which a model learns from historical data and assigns a risk score to new transactions. This paper presents a descriptive and integrative literature review of selected studies on ML for financial fraud detection. The review covers supervised classification, unsupervised anomaly detection, ensemble learning, deep learning, the data-to-decision pipeline, class imbalance, concept drift, false positives, explainability, privacy and governance. The evidence from the reviewed studies indicates that model rankings and reported performance are extremely sensitive to the dataset, the sampling strategy and the evaluation design. Consequently, the results are not directly comparable and should not be taken as an indication of performance in a real production environment. The paper concludes that, although headline accuracy is important, the quality of the dataset, the realism of the validation, the cost sensitivity of the thresholds, the need for human investigation and the importance of ongoing monitoring are all far more significant.",
+  "link": "https://www.ssrn.com/abstract=7741598",
+  "score": 3,
+  "why": "Fraud-detection ML literature review, no new method.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7742478",
+  "source": "SSRN",
+  "title": "Mine-Site Weather Anomalies and Monthly Stock Returns in Two Mongolia-Linked Mining Firms, 2018-2025",
+  "abstract": "Are temperature and precipitation anomalies near mine sites associated with same-month stock returns after accounting for market and commodity movements? This exploratory study examines Mongolian Mining Corporation and Steppe Gold over 2018-2025, using 95 and 91 monthly returns, respectively. Site-level weather measures are expressed as departures from 1991-2020 calendar-month normals. Separate ordinary least squares regressions use Newey-West inference. The joint tests of the temperature and precipitation slopes give unadjusted p-values of 0.159 and 0.922, respectively. For Mongolian Mining Corporation, the temperature slope is-2.23 log-return points per 1°C on the 100× scale (95% CI [-4.55, 0.09]) and moves to-1.15 after omitting the most influential month. Steppe Gold's full-sample weather estimates are close to zero, with intervals spanning both positive and negative associations. These results illustrate how exposure measurement and influential months constrain inference from a short series of mine-site weather and company-wide equity returns. AI assistance disclosure. OpenAI ChatGPT assisted with research planning, methodological guidance, manuscript review, evaluation of statistical interpretations, and submission preparation. OpenAI Codex assisted with literature discovery, manuscript drafting and editing, Python data-processing and statistical verification code, and LaTeX production. The estimates were computed from documented data using the accompanying workflows. The author is responsible for verifying the sources, methods, results, and conclusions and for approving the version submitted.",
+  "link": "https://www.ssrn.com/abstract=7742478",
+  "score": 3,
+  "why": "Two mining firms, no transferable method",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7744704",
+  "source": "SSRN",
+  "title": "Interest Rate Risk, the Deposit Franchise and Bank Fragility: An Analytical Examination of the Economics of Maturity Transformation",
+  "abstract": "When interest rates rise, the market value of long-term bank assets falls. If deposit rates adjust slowly and incompletely, the expected net income from deposits can offset part of the loss. This article uses a hypothetical balance sheet to examine how sensitive that hedge is to deposit withdrawals. After a three-percentage-point increase in market rates, mark-to-market equity excluding the deposit franchise is −4.9 units. Economic equity is 4.3 units if deposits stay and −0.7 units if all uninsured deposits leave. As the rate shock rises from two to four percentage points, the withdrawal threshold at which economic equity reaches zero falls from 82.3 to 23.0 units. The example shows why the share and concentration of uninsured deposits matter to interest rate risk assessments. The article also examines how frequent deposit repricing and foreign currency deposits can weaken or alter the hedge. English translation of the Turkish preprint: https://doi.org/10.5281/zenodo.24446986. Generative AI disclosure: OpenAI Codex assisted in translating the Turkish manuscript into English. This disclosure concerns the preparation of the English version.",
+  "link": "https://www.ssrn.com/abstract=7744704",
+  "score": 3,
+  "why": "Hypothetical bank balance sheet, no data",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7745099",
+  "source": "SSRN",
+  "title": "Agentic Payments and the Scarcity of Human Attention: Adaptive Insurance, Delegation, and Value Creation",
+  "abstract": "Payment systems are commonly evaluated by speed, liquidity, and financial risk. Yet every payment decision also consumes a scarce resource: human attention devoted to verifying authority, assessing counterparty risk, and resolving exceptions. What happens when AI agents and adaptive insurance reduce the need for this routine oversight? This paper develops a formal model of agentic payment delegation in which financial costs and the shadow value of human attention jointly determine payment policy. The principal allocates a finite attention budget among routine control, open-ended purpose creation, and intrinsically valued relational activity. We derive a threshold for attention-adjusted delegation and comparative statics for the allocation of released attention. A dynamic extension identifies two opposing forces. Creative exploration generates new collaboration opportunities, which can increase verification demands; relational trust may reduce repetitive checking and, under lawful contractual arrangements, the number of payment events per collaboration. We derive local stability conditions and show that total payment events may increase or decrease even when delegation becomes more efficient. Adaptive insurance can facilitate this transition by pricing and transferring residual risks, but improved risk prediction alone guarantees neither safer transactions nor freedom from human oversight. The model connects these economic mechanisms to a seven-focus theory of value, distinguishing observable outcomes, causal understanding, institutional control, purpose creation, and relational care. The contribution is a testable extension of payment economics: the economically relevant scarcity is not only liquidity or capital, but also the human attention committed to governing exchange. The results are theoretical, with hypothetical illustrations rather than estimated causal effects.",
+  "link": "https://www.ssrn.com/abstract=7745099",
+  "score": 3,
+  "why": "Attention delegation model, no data or implementation",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7741003",
+  "source": "SSRN",
+  "title": "Who Is Exposed to Automation and Artificial Intelligence in the US Labor Market? A Reproducible Machine-Learning Analysis of Occupations, States and the Healthcare Workforce",
+  "abstract": "Occupation-level estimates of exposure to automation and artificial intelligence (AI) are widely used in workforce policy, but the analyses behind them are often hard to reproduce. This paper reports a corrected, fully reproducible analysis for the United States. It combines Frey and Osborne's (2017) probabilities of computerization with Bureau of Labor Statistics wage (May 2016) and state employment data for 702 occupations (about 125.1 million jobs). The employment-weighted mean probability is 0.606, and 51.7% of jobs are in occupations with a probability above 0.7. Exposure is concentrated in large, lower-wage occupations and falls with pay (Spearman ρ = −0.54 against median wage). Across states it ranges from 0.545 (Massachusetts) to 0.665 (Nevada), with the District of Columbia at 0.445. These differences reflect only each state's occupational mix. The paper also documents a methodological lesson. The R² of 0.82 reported in the author's original MSc analysis came from target leakage, because the target was computed from two of the input features. Once this is corrected, linear regression, random forest and gradient boosting predict an occupation's probability from wages, employment and occupational group with a test R² of 0.49–0.51 on 138 held-out occupations (RMSE ≈ 0.26 against a baseline of 0.370). In healthcare, Healthcare Support occupations have an employment-weighted mean of 0.418, with 9.5% of jobs above 0.7. Information- and laboratory-processing roles score 0.89–0.92, personal care aides (about 1.49 million jobs) score 0.74, and clinical professions score very low. These probabilities describe technical feasibility of computerization, including machine learning and AI-driven technologies, as estimated in 2013, not forecast job losses.",
+  "link": "https://www.ssrn.com/abstract=7741003",
+  "score": 2,
+  "why": "US labor automation exposure, not finance",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7741423",
+  "source": "SSRN",
+  "title": "Optimal Timing of a Property Purchase Using Savings and a Loan",
+  "abstract": "This paper develops a deterministic monthly framework for choosing when to purchase property using accumulated savings and a loan. Earlier loan-financed purchases are compared with continued saving until acquisition without borrowing becomes possible. The baseline repays every loan at this common horizon and maximizes remaining cash, with equivalent property ownership and no debt across alternatives. Its ranking is equivalent to a comparison of strategy net present values. Lending and monthly budget constraints are checked separately from financial preference. Pairwise thresholds identify the ownership cash benefits or subjective value of earlier residence needed to favor an earlier purchase. An illustrative example gives a baseline optimum at month 43, while months 42-44 produce similar financial outcomes. The results also show why comparing the loan rate with property price growth alone is insufficient. Extensions address income-related growth in available funds, alternative cash-flow timing, independently chosen loan terms, prepayment, outstanding debt, and wealth objectives at several dates. Python code and numerical verification outputs support reproduction of the calculations. Generative AI disclosure: ChatGPT (OpenAI) assisted in preparing this revised English manuscript, including literature searches and synthesis; clarification and extension of the model; drafting, editing, and English translation; and generation and debugging of Python code for numerical calculations and cross-checks. The author retains responsibility for the assumptions, analysis, interpretation, and final manuscript.",
+  "link": "https://www.ssrn.com/abstract=7741423",
+  "score": 2,
+  "why": "Personal housing finance, no ML or markets",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7744398",
+  "source": "SSRN",
+  "title": "Legal Risk Management by Domain for Website Operation in the Age of AI: A Case Study of a Single Operator's Sites",
+  "abstract": "A person who runs several small websites and code repositories alone, with a language model writing much of the text and code, meets the same legal questions as a larger organisation, but without a legal department and without a lawyer. This paper studies one such operator: the author. The case set is the operator's research-side sites and repositories, read at commits pinned for this paper. For each legal domain (copyright, designs and trademarks; personal information, including the provision of issue text to a language-model vendor abroad; content submitted by others and its removal; statements about people; terms of use and contract terms; accessibility; territorial scope; and risks that come from the use of AI itself), the paper sets out the risk, what the sites do, how it is checked by machine, and what remains. The evidence is the operator's own policies, the records of legal audits, and the checks that run on every change, each cited by repository, file, commit or pull request. The 5 audit records counted here contain 685 findings, of which 410 (60%) are something other than \"no problem\". Across domains, a common method appears, which the paper calls compliance as code: statutes are quoted only from texts fetched from the government's official law database and recorded with their SHA-256; every quotation, number and citation is compared by a script with its source; each check is broken on purpose to show that it fails; and, on one site, certain changes of its policies fail a check unless they are announced a fixed number of days in advance. The paper also shows what this method cannot do. No lawyer has reviewed the sites or this paper; the author runs the sites studied; it is a single case; it is centred on Japanese law; and much of what matters in law is not a property of text that a script can compare. This paper is not legal advice.",
+  "link": "https://www.ssrn.com/abstract=7744398",
+  "score": 2,
+  "why": "Website legal risk case study, not finance ML",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7776339",
+  "source": "SSRN",
+  "title": "An Assessment of Recent Youth Labor Market Conditions: Causes and Policy Implications",
+  "abstract": "1. Since the pandemic, weaknesses in youth employment have become particularly evident in qualitative indicators, distinguishing the current period from previous downturns when labor market slack manifested primarily through rising unemployment rates—a quantitative metric. 2. This deterioration in qualitative indicators appears to reflect a growing tendency among young people to enter the secondary labor market rather than wait for primary market opportunities amid stagnant demand. 3. The stagnation of labor demand in the primary labor market—the core driver of weak youth employment—stems largely from the structural shift of the Korean economy toward IT manufacturing, an industry with limited capacity for regular job creation. 4. Weak demand for young workers in the primary labor market has been further exacerbated by the rapid adoption of AI technologies in recent years. 5. More concerningly, even if labor demand in the primary market recovers, weak youth employment could persist unless sufficient pathways are established for young workers in the secondary market to transition into primary jobs. 6. Weak youth employment thus reflects the combined effects of structural shifts in industry, advances in AI, and labor market rigidities.",
+  "link": "https://www.ssrn.com/abstract=7776339",
+  "score": 2,
+  "why": "Korean youth labor market, not finance ML",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7776402",
+  "source": "SSRN",
+  "title": "AI and Regional Labor Markets -Risks of Widening Regional Disparities and New Opportunities",
+  "abstract": "Will the diffusion of AI deepen concentration in the Seoul metropolitan area (SMA), including Seoul, Incheon, and Gyeonggi, and widen regional labor market disparities, or could it help narrow them? To address this question, we distinguish three types of AI -- generative, agentic and physical-- and, for the first time in Korea, estimate occupational and regional exposure to each type, capturing the potential for AI use. The distinction matters because the uses and effects of AI may differ by type. We then examine early evidence regarding the relationship between AI exposure and changes in regional employment indicators since AI began to spread. Occupational AI Exposure Exposure to generative AIis high amongclerks, sales workers, and professionals, whose work involves a large share of document preparation and information processing, while exposure to agentic AIwas highest among managers, followed by clerks and sales workers. In contrast, exposure to physical AIwas high among equipmentand machine operators and elementary workers. Regional AI Exposure By region, generative AIexposure was highest in Seoul, followed by Sejong, Gyeonggi, and Incheon.Agentic AI exposure was also highest in Seoul, Sejong, and Gyeonggi, followed by Daejeon.In contrast, physical AIexposurewas higher in non-SMA regions, led by Gyeongbuk, Jeonnam, Chungbuk, and Ulsan. • The SMA, where knowledge services are concentrated, has many jobs with high generative and agentic AI exposure • In contrast, non-SMA regions, where manufacturing, agriculture account for large shares of employment, have many jobs with high physical AI exposure Changes in Regional Labor Markets Employment has recently grown more in occupations with higher exposure to generative and agentic AI. The SMA has led this growth, widening its employment gap with other regions. • In the three years since 2023, when generative AI began to spread, employment in high generative AI exposure jobs rose by 247,000, of which the SMA accounted for 80.8% (199,000). Of the jobs added in high agentic AI exposure occupations during 2025 (105,000), the SMA’s share also reached 88.3% (93,000). Despite rising employment in occupations highly exposed to agentic AI, firms in the SMA reported greater labor shortages than those in non-SMA regions. Wages in these occupations have also shown signs of rising, particularly in the SMA. In contrast, among workers in their 20s, unlike for the full sample of workers aged 15~59, employment in high generative and agentic AI exposure jobs declined in both the SMA and non-SMA regions, so no clear widening of regional disparities was observed. Unlike in the case of generative and agentic AI, employment in occupations with high physical AI exposure has been on a steady, long-term decline in both the SMA and non-SMA regions. Risks ① Advances in AI may strengthen the agglomeration economies inknowledge servicesand semiconductor manufacturing , which are already concentrated in the SMA. ② Faster progress in physical AI could lead to employment losses in non-SMA regions, where exposure is higher, particularly in manufacturing, accommodation and food services, and transportation. ③ Our “AI readiness” measures, which assess regional capabilities in areas such as human capital and innovation, are much higher in Seoul and Gyeonggi than in non-SMA regions. These differences could further widen regional disparities. Opportunities ① Advances in human–AI collaboration models and in physical AI may ease the concentration of talent and R&D in the SMA. ② The equalizing effect ofAIcould deliver larger productivity gains in service industries in non-SMA regions, where human capital is scarcer, raising performance toward a higher common level. By easing supply constraints, it could also support growth in local service consumption. ③ With young people facing intense competition for jobs in the SMA following the diffusion of AI, an increase in relatively high-quality jobs in non-SMA regions could reduce youth outflows from those regions. Policy Implications Policy efforts should focus on three priorities: 1) strengthening AI education systems and supporting innovative growth to promote the specialization of regional services; 2) specializing in services linked to key regional manufacturing industries and fostering start-ups to shift regional manufacturing toward knowledge services; and 3) expanding investment based on selection and concentration to develop regional flagship universities into AI hubs",
+  "link": "https://www.ssrn.com/abstract=7776402",
+  "score": 2,
+  "why": "Korean regional AI labor exposure, not finance",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7779861",
+  "source": "SSRN",
+  "title": "Labor Market and Job Mobility of AI Professionals",
+  "abstract": "We use LinkedIn-based online profile data to comprehensively analyze the scale, wages, and mobility of AI workers in Korea. Based on data covering about 1.1 million workers with work experience in Korea since 2010 and more than 10 million job histories, we identify AI workers who possess at least one AI skill—information that is difficult to capture using more traditional labor market data—and provide a multilayered view of the AI workforce in Korea. The number of AI workers in Korea has grown rapidly over the past decade, estimated at about 57,000 in 2024. They are predominantly by highly educated workers, with master’s and doctoral degree holders accounting for 58%, and 64% of them majored in engineering. We find evidence that the AI workforce has expanded across industries and occupations, consistent with AI technology becoming increasingly general-purpose. The wage premium of possessing AI skills has trended upward and was about 6% in 2024. This suggests an excess demand for AI expertise in the Korean labor market. However, compared to major developed countries such as the United States (about 25%), the wage premium remains at a relatively low level, indicating relative weakness in attracting talent globally. AI workers are characterized by high turnover rates and persistent overseas outflows, resulting in high labor mobility. AI workers are estimated to have a 27-percentage-point higher probability of working abroad, and as of 2024, about 16% (11,000) of the AI workforce is employed overseas. Most companies (69.0% of large companies, 68.7% of midsize companies) plan to hire more AI workers, but they face difficulties in securing AI workers due to a lack of experienced workers and high salary expectations. Therefore, the wage premium of AI workers is expected to rise further in the near future as firms compete to attract AI talent. AI talent policies need to create compensation systems and research-industrial ecosystems that meet global standards to secure international competitiveness and systematically construct career development paths so that excellent talents can flow and settle in Korea.",
+  "link": "https://www.ssrn.com/abstract=7779861",
+  "score": 2,
+  "why": "AI workforce mobility, not financial ML",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7739618",
+  "source": "SSRN",
+  "title": "The Cybernetic Marketing Big Bang Model (MBBM 2.0-3.0): Dual-Barrier Resistance, Post-purchase Trust Hysteresis, Liquidity-constrained Stochastic Control, and Safe Causal Learning",
+  "abstract": "An intervention that changes purchase probability can leave the market tipping threshold unchanged. The same intervention can move that threshold when fulfillment changes how long consumers retain desire. This paper extends the Marketing Big Bang Model from need, want, and active demand to a controlled system with trust and liquid cash. Separate recognition and purchase decisions yield Hill and logistic responses in a population limit. Two conversion barriers generate a risk-dependent switch between reward policies. In the four-state system, positive fulfillment makes the Jacobian Metzler. Its characteristic polynomial excludes Hopf bifurcations, while order preservation excludes attracting cycles. A global equilibrium parametrization yields theoretical economies with three, five, seven, or nine equilibria at the same forcing level within each economy. A cash floor restricts which trust-building programs a firm can finance. In a calibrated dated offer, a unique cash balance separates immediate commitment from remaining on the low branch. Allowing the firm to save before launch changes the decision to an optimal waiting rule. A state-constrained viscosity equation characterizes stochastic value under comparison assumptions. Near a regular fold, projected escape risk motivates a precautionary buffer for an incumbent and a waiting option for an entrant. Finally, randomized exploration on certified safe actions preserves causal contrasts when the retained design has sufficient rank. All calibrations are theoretical. The proposed experiments and panel designs report no empirical estimates. Generative AI Disclosure: YU-KAI WANG is the sole human author and retains full responsibility for all content. During preparation of this working paper, Google Gemini models and OpenAI GPT-6.x (through Codex) assisted with mathematical derivations, adversarial review, notation harmonization, LaTeX typesetting, academic English editing, and Python routines for deterministic numerical verification and plotting. All calibrations are theoretical; no empirical dataset or real-world observation was generated or fabricated.",
+  "link": "https://www.ssrn.com/abstract=7739618",
+  "score": 1,
+  "why": "Marketing model, unrelated to finance",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ }
+]
