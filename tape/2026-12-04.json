@@ -1,37 +1,52 @@
 {
  "date": "2026-12-04",
- "scanned": 29,
+ "scanned": 75,
  "lanes": [
+  "arXiv",
   "SSRN"
  ],
  "items": [
   {
-   "key": "10.2139/ssrn.7740038",
-   "source": "SSRN",
-   "link": "https://www.ssrn.com/abstract=7740038",
-   "title": "Before the Close: A Pre-Registered Evaluation of a Commercial Typed-Output LLM as a Reader of Earnings Calls, against an Open-Weight Model",
-   "claim": "A commercial typed-output LLM reading earnings-call prepared remarks predicts 25.7 basis points of next-session abnormal return per standard deviation."
+   "key": "2611.37610",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2611.37610",
+   "title": "AutoAlphaBench: Can an Agent Find Alpha that Survives the Future?",
+   "claim": "Opus 5.5 drops from first to last when agents freely select hypotheses instead of testing provided ones."
   },
   {
-   "key": "10.2139/ssrn.7737700",
-   "source": "SSRN",
-   "link": "https://www.ssrn.com/abstract=7737700",
-   "title": "Benchmarking Deep Hedging",
-   "claim": "A three-parameter no-trade region performs almost identically to neural-network hedging on simulated Black-Scholes data."
+   "key": "2612.03609",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.03609",
+   "title": "From Forecast Error to Trading Outcomes: A Chronological Decision-Layer Evaluation of Frozen Models in Hourly Bitcoin",
+   "claim": "Every annual-selected Bitcoin forecast procedure loses net capital after trading costs while buy-and-hold gains 918.57 percent."
   },
   {
-   "key": "10.2139/ssrn.7743760",
-   "source": "SSRN",
-   "link": "https://www.ssrn.com/abstract=7743760",
-   "title": "Self-Evolving Trading Agents: A Constitution for Autonomous Improvement Through the Governed Challenger Loop",
-   "claim": "A governed challenger loop adopted only genuine improvements and improved in every simulated run."
+   "key": "2612.04972",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.04972",
+   "title": "Do Large Language Models Chase Trends? Evidence from Look-Ahead-Free Daily Forecasts of the Nasdaq-100",
+   "claim": "No large language model beats a no-change forecast in out-of-sample Nasdaq-100 squared-error testing."
   },
   {
-   "key": "10.2139/ssrn.7743000",
+   "key": "2612.05866",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.05866",
+   "title": "The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets",
+   "claim": "GPT-4 adoption raises digital asset flash-crash tail risk by 48.30 percent through algorithmic crowding."
+  },
+  {
+   "key": "10.2139/ssrn.7747398",
    "source": "SSRN",
-   "link": "https://www.ssrn.com/abstract=7743000",
-   "title": "What Makes XBRL Financial Reasoning Reliable? Task Heterogeneity, Source Sufficiency, and Evidence-Gated Repair",
-   "claim": "Rule-specific repair achieved 140 of 147 reference concordance on syntax-parseable XBRL practice cases."
+   "link": "https://www.ssrn.com/abstract=7747398",
+   "title": "Evaluating the Reliability of Large Language Models in Portfolio Risk Analysis",
+   "claim": "Four reasoning LLMs pass closed-form risk computations but fail volatility-window judgments in an exploratory pilot."
+  },
+  {
+   "key": "2612.02996",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.02996",
+   "title": "Valid Inference with AI-Generated Covariates in Clustered Business Panels: Informative Validation, Temporal Contamination and Stabilization",
+   "claim": "Inverse-probability weighting removes rectifier bias under informative validation while calibration-fit-only weighting does not."
   }
  ]
 }
