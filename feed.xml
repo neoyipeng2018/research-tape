@@ -6,6 +6,48 @@
   <description>A daily AI-in-finance research tape: arXiv and SSRN, six items or fewer.</description>
   <language>en</language>
   <item>
+    <title>Before the Close: A Pre-Registered Evaluation of a Commercial Typed-Output LLM as a Reader of Earnings Calls, against an Open-Weight Model</title>
+    <link>https://www.ssrn.com/abstract=7740038</link>
+    <description>A one-standard-deviation higher TypeSafe Jev reading predicts 25.7 basis points of next-session abnormal return on 2011-2024 calls.</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7740038</guid>
+  </item>
+  <item>
+    <title>Benchmarking Deep Hedging</title>
+    <link>https://www.ssrn.com/abstract=7737700</link>
+    <description>After multiple comparisons, neither fitted hedging strategy provably outperforms the other out of sample.</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7737700</guid>
+  </item>
+  <item>
+    <title>The Knowing-Using Gap and the Size of Look-Ahead Bias in LLM Financial Forecasts</title>
+    <link>https://www.ssrn.com/abstract=7751438</link>
+    <description>Propensity to use recalled values dominates memory in explaining LLM outperformance against analysts on earnings and GDP forecasts.</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7751438</guid>
+  </item>
+  <item>
+    <title>Self-Evolving Trading Agents: A Constitution for Autonomous Improvement Through the Governed Challenger Loop</title>
+    <link>https://www.ssrn.com/abstract=7743760</link>
+    <description>A governed challenger loop lets self-improving trading agents adopt only genuine improvements in simulated markets.</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7743760</guid>
+  </item>
+  <item>
+    <title>Who Gains from Generative AI in Banking?</title>
+    <link>https://www.ssrn.com/abstract=7754060</link>
+    <description>Euro-area banks using GenAI in sales gained 3.1 percentage points of credit share without lowering loan rates.</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7754060</guid>
+  </item>
+  <item>
+    <title>The Information Content of Stakeholder Cost Claims in Financial Reporting Standard Setting</title>
+    <link>https://www.ssrn.com/abstract=7781822</link>
+    <description>A one-point increase in claimed cost severity predicts 0.9 to 1.6 percent higher SG&amp;A at first standard application.</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7781822</guid>
+  </item>
+  <item>
     <title>AutoAlphaBench: Can an Agent Find Alpha that Survives the Future?</title>
     <link>https://arxiv.org/abs/2611.37610</link>
     <description>Opus 5.5 drops from first to last when agents freely select hypotheses instead of testing provided ones.</description>
@@ -739,48 +781,6 @@
     <description>One-to-two percent claim refutation still leaves 37-41% of LLM memos containing a false claim.</description>
     <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2611.04375</guid>
-  </item>
-  <item>
-    <title>The flow, not the headline: point-in-time LLM sentiment and the cross-section of cryptocurrency returns *</title>
-    <link>https://www.ssrn.com/abstract=7669918</link>
-    <description>Point-in-time LLM sentiment predicts next-day crypto returns at 21 bps daily with 2.21 Sharpe, serving as a veto not a tilt.</description>
-    <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7669918</guid>
-  </item>
-  <item>
-    <title>Monetary Policy Expectations of Sophisticated Investors</title>
-    <link>https://www.ssrn.com/abstract=7673758</link>
-    <description>Hedge fund monetary policy expectations predict yield curve moves, and funds with more accurate forecasts earn higher risk-adjusted returns.</description>
-    <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7673758</guid>
-  </item>
-  <item>
-    <title>FinForesight: A Diagnostic Backtesting Benchmark for Deep Research Systems in Financial Forecasting</title>
-    <link>https://arxiv.org/abs/2611.01621</link>
-    <description>Pretraining-era benchmark scores exceed post-cutoff scores, but tighter retrieval controls narrow the gap between backtests and live results.</description>
-    <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.01621</guid>
-  </item>
-  <item>
-    <title>The Cryptocurrency Trend Factor Revisited: Predictive Information, Portfolio Construction, and Pricing Claims</title>
-    <link>https://arxiv.org/abs/2611.01951</link>
-    <description>Comprehensive correction of the crypto trend factor eliminates its alpha and turns factor-substitution gains into significant declines.</description>
-    <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.01951</guid>
-  </item>
-  <item>
-    <title>TrackMem: Tracking Evolving Beliefs in Long-Horizon Financial Dialogue</title>
-    <link>https://arxiv.org/abs/2611.02001</link>
-    <description>A per-speaker graph memory beats existing systems on revised-figure questions, reaching 73.9% accuracy versus 69.4% for the strongest baseline.</description>
-    <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.02001</guid>
-  </item>
-  <item>
-    <title>Herding or Racing? Decomposing Cross-Account Order-Flow Persistence in On-Chain Markets</title>
-    <link>https://arxiv.org/abs/2611.02616</link>
-    <description>Most cross-account order-flow persistence on Uniswap is CEX price arbitration rather than herding, and this race flow drives most liquidity-provider losses.</description>
-    <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.02616</guid>
   </item>
 </channel>
 </rss>

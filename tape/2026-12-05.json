@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-05",
+ "scanned": 24,
+ "lanes": [
+  "SSRN"
+ ],
+ "items": [
+  {
+   "key": "10.2139/ssrn.7740038",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7740038",
+   "title": "Before the Close: A Pre-Registered Evaluation of a Commercial Typed-Output LLM as a Reader of Earnings Calls, against an Open-Weight Model",
+   "claim": "A one-standard-deviation higher TypeSafe Jev reading predicts 25.7 basis points of next-session abnormal return on 2011-2024 calls."
+  },
+  {
+   "key": "10.2139/ssrn.7737700",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7737700",
+   "title": "Benchmarking Deep Hedging",
+   "claim": "After multiple comparisons, neither fitted hedging strategy provably outperforms the other out of sample."
+  },
+  {
+   "key": "10.2139/ssrn.7751438",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7751438",
+   "title": "The Knowing-Using Gap and the Size of Look-Ahead Bias in LLM Financial Forecasts",
+   "claim": "Propensity to use recalled values dominates memory in explaining LLM outperformance against analysts on earnings and GDP forecasts."
+  },
+  {
+   "key": "10.2139/ssrn.7743760",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7743760",
+   "title": "Self-Evolving Trading Agents: A Constitution for Autonomous Improvement Through the Governed Challenger Loop",
+   "claim": "A governed challenger loop lets self-improving trading agents adopt only genuine improvements in simulated markets."
+  },
+  {
+   "key": "10.2139/ssrn.7754060",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7754060",
+   "title": "Who Gains from Generative AI in Banking?",
+   "claim": "Euro-area banks using GenAI in sales gained 3.1 percentage points of credit share without lowering loan rates."
+  },
+  {
+   "key": "10.2139/ssrn.7781822",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7781822",
+   "title": "The Information Content of Stakeholder Cost Claims in Financial Reporting Standard Setting",
+   "claim": "A one-point increase in claimed cost severity predicts 0.9 to 1.6 percent higher SG&A at first standard application."
+  }
+ ]
+}

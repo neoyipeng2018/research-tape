@@ -1,0 +1,242 @@
+[
+ {
+  "key": "10.2139/ssrn.7740038",
+  "source": "SSRN",
+  "title": "Before the Close: A Pre-Registered Evaluation of a Commercial Typed-Output LLM as a Reader of Earnings Calls, against an Open-Weight Model",
+  "abstract": "TypeSafe Jev, a commercial model that returns option probabilities, not text, discloses no training cutoff. In a registered, run-once test on calls never scored as earnings calls, a one-standard-deviation higher reading of prepared remarks accompanies 25.7 basis points of next-session abnormal return on 23,133 mostly smaller-firm calls of 2011–2024 and 27.7 on 8,484 calls of 2025. An open-weight model shows 32.3 after its cutoff. Anonymisation leaves the slope within the registered margin. Small-cap quintile spreads net 85.6 after half the quoted spread per leg. The late-transcript claim is not established and the cutoff-dating probe is invalid; look-ahead cannot be excluded.",
+  "link": "https://www.ssrn.com/abstract=7740038",
+  "score": 9,
+  "why": "Pre-registered LLM earnings-call alpha with costs and nulls",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7737700",
+  "source": "SSRN",
+  "title": "Benchmarking Deep Hedging",
+  "abstract": "We construct parsimonious and interpretable benchmarks for nonparametric hedging strategies based on neural networks. For proportional transaction costs, small-cost asymptotics applied to dynamic implied-volatility models motivate a three-parameter family of no-trade regions, whose midpoint and trading boundaries are fitted jointly to the same multi-period loss as the neural policies. On simulated Black-Scholes data, this parsimonious strategy performs almost identically to the neural networks. On historical intraday S&P 500 option data, evaluated over eight rolling out-of-sample test years from 2017 to 2024, both approaches typically improve substantially on practitioner delta hedging. Their relative performance varies markedly across periods and option types and substantial in-sample gains need not persist out of sample. Inference for average loss differences is sensitive to a few exceptional market episodes. Relative loss differences are more stable. After accounting for multiple comparisons, bootstrap tests support improvements by both fitted strategies over practitioner delta hedging in most settings, but do not establish that either fitted strategy outperforms the other.",
+  "link": "https://www.ssrn.com/abstract=7737700",
+  "score": 8,
+  "why": "OOS option hedging benchmark; in-sample gains fail out-of-sample",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7751438",
+  "source": "SSRN",
+  "title": "The Knowing-Using Gap and the Size of Look-Ahead Bias in LLM Financial Forecasts",
+  "abstract": "Look-ahead bias in the financial forecasts of large language models (LLMs) is well documented, but evidence on its size is mixed. In some settings, the bias accounts for all of a model's apparent predictive ability, and in others for little of it. We show that the magnitude of this bias varies widely even when models remember the same outcomes, because of a knowing-using gap. What an LLM knows about a realized outcome tells us where the bias can arise, whereas how much of that knowledge its forecast uses determines its size. While most current research measures the look-ahead bias of LLMs by focusing on their ability to recall the prediction target (knowing), we construct an empirical lower bound on the propensity of an LLM to use the recalled value in prediction tasks (using). In the context of earnings and GDP growth predictions, this lower bound varies widely across models, prediction events, and prompts. More importantly, our measure rises significantly with the models' in-sample outperformance against human analysts and dominates a leading measure of LLM memory in explaining the outperformance. Measuring how much a model remembers alone may not be sufficient for a good understanding of look-ahead bias in LLMs' financial predictions.",
+  "link": "https://www.ssrn.com/abstract=7751438",
+  "score": 8,
+  "why": "LLM look-ahead bias quantification in financial forecasts",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7743760",
+  "source": "SSRN",
+  "title": "Self-Evolving Trading Agents: A Constitution for Autonomous Improvement Through the Governed Challenger Loop",
+  "abstract": "Trading agents built on language models can improve without retraining by revising the rules and memory around the model. Left unchecked, that revision is risky. An agent can drift outside its operator's mandate, and it can learn to pass its own evaluation instead of getting better. This paper introduces the Governed Challenger Loop, a constitution for agent self-improvement. The agent may propose one change at a time. It may not approve its own changes. A control plane outside the agent admits each proposal, tests it against the current agent on the same inputs, and decides whether to promote it. The paper contributes the architecture, a prospective evaluation protocol, and a working reference implementation. In a simulated market with a known correct answer, the governed agent adopted only genuine improvements and improved in every run. Without the constitution, the same model under an adversarial prompt made the agent worse in every run. The comparison also measures what governance costs: some genuine improvements were delayed. The result is a concrete, testable design for letting trading agents improve themselves without letting them grade themselves.",
+  "link": "https://www.ssrn.com/abstract=7743760",
+  "score": 7,
+  "why": "Agent self-improvement loop with code, simulated market only",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7754060",
+  "source": "SSRN",
+  "title": "Who Gains from Generative AI in Banking?",
+  "abstract": "We study how generative AI (GenAI) changed competition among euro area banks when frontier AI capabilities expanded in early 2025. GenAI lowers the cost of processing unstructured information, which is much of what banks learn about small firms. We combine ECB supervisory data on banks' GenAI use at end-2024, before the shock, with loan-level data that allow us to compare banks lending to the same firm. Banks already using GenAI in sales gained 3.1 percentage points in their share of firms' credit relative to other lenders to the same firms, rising to 4.9 percentage points among small and micro firms, without lowering loan rates. These gains came through cross-selling to existing customers and winning a larger share of credit in new lending relationships, and small and micro firms exposed to these banks obtained more credit overall. These banks also paid lower rates on new term deposits without significant deposit outflows, while the margins of banks further ahead in GenAI rose as their funding costs fell. In the first year after the shock, the technology expanded credit to small firms and strengthened the market position of the banks that were ahead.",
+  "link": "https://www.ssrn.com/abstract=7754060",
+  "score": 7,
+  "why": "Bank GenAI adoption shifts loan-level credit allocation",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7781822",
+  "source": "SSRN",
+  "title": "The Information Content of Stakeholder Cost Claims in Financial Reporting Standard Setting",
+  "abstract": "Accounting standard setters rely on constituents to identify implementation costs, yet those constituents have a stake in the proposals they evaluate. We examine whether the costs comment letter respondents anticipate predict firms' expenses when they first apply a standard. We use a large language model to score the severity of cost claims in 5,039 comment letters on 109 FASB standards and identify first application from 10-K disclosures. Across 43,485 firm-years from 2012 through 2024, firms report higher SG&A and audit fees when they first apply standards that preparers and auditors expected to be more costly. Holding the number of standards applied constant, a one-point increase in claimed severity on a five-point scale is associated with 0.9–1.6% higher SG&A and 0.7–1.1% higher audit fees. The SG&A association persists after controlling for the FASB's own exposure-draft cost assessment. Preparers make more severe claims than auditors on the same proposal, but we find little evidence that the two groups’ claims differ in how well they predict SG&A. Descriptions of costs as recurring do little to identify standards with longer-lasting SG&A increases. The results suggest comment letters help standard setters distinguish proposals by their implementation costs, despite respondents’ stake in the outcome.",
+  "link": "https://www.ssrn.com/abstract=7781822",
+  "score": 7,
+  "why": "LLM scores regulatory comment letters on costs",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7743000",
+  "source": "SSRN",
+  "title": "What Makes XBRL Financial Reasoning Reliable? Task Heterogeneity, Source Sufficiency, and Evidence-Gated Repair",
+  "abstract": "The final organizer-judged, hidden-label FinReason Cup 2026 Task 3 Test submission achieved 538/680 exact two-field matches (79.12%), with pronounced variation across three rule families (53.70–89.87%). Reliable financial reasoning over XBRL requires more than accurate arithmetic: a system must identify the rule-relevant fact, access sufficient filing evidence, apply compatible calculation or dimensional semantics, and justify changes to a prior answer. On 332 public Practice cases, 152 of 161 extraction errors reflected failure to recover the target within the selected query scope; 141/161 occurred in instances needing parser intervention. A common-case comparison also shows asymmetric complementarity between structured and language-model-based solution procedures. In a separate, Gold-informed retrospective program, rule-specific repair yielded 140/147 (95.24%) reference concordance on a syntax-parseable Practice subset. Recovering full SEC filings and cross-checking official DQC evidence increased retrospective concordance to 144/147 (97.96%); adding two unverified single-axis dimensional inferences gave an exploratory 146/147 (99.32%). A seven-case DQC_US_0126 replay of five full filings produced official inconsistency messages in every case, while the official weighted child sums agreed with independent reconstruction in all seven. These results do not constitute new held-out accuracy estimates: the Practice cases were repeatedly inspected, and source access expanded between phases. Instead, they distinguish an arithmetically reconstructible answer from a source-supported or fully authorized one. We propose an evidence-gated workflow that makes those distinctions explicit and identifies what prospective validation must test. AI use disclosure: OpenAI ChatGPT (including GPT-6 Luna and GPT-6 SOL) and Codex assisted research scripting, diagnostic checks, evidence organization, figures/tables, and manuscript drafting/revision. The author directed the research, reviewed the outputs, and takes responsibility for the reported methods, findings, and text.",
+  "link": "https://www.ssrn.com/abstract=7743000",
+  "score": 6,
+  "why": "XBRL reasoning benchmark results; limited practitioner transfer",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7746598",
+  "source": "SSRN",
+  "title": "Information Acquisition and Price Discovery in Agentic Trading Markets",
+  "abstract": "We study, in a laboratory market, how AI trading agents affect the demand for fundamental information and price discovery. Subjects buy costly private signals and trade a risky asset in a limit order market. We randomize whether participants have access to an AI agent that interprets order flow in real time. On the one hand, access to the agent crowds out the demand for fundamental signals by 14.9%. On the other hand, it reduces the mis-aggregation of information in prices by 48%. The net effect is a 20% improvement in price discovery. Further, AI assistance lowers payoff inequality by 15%.",
+  "link": "https://www.ssrn.com/abstract=7746598",
+  "score": 5,
+  "why": "Lab market AI agents aid price discovery",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7750383",
+  "source": "SSRN",
+  "title": "Searching for Inflation? Yandex Wordstat and Regional Price Forecasting after Google's Exit",
+  "abstract": "We evaluate sparse linear vector autoregressions and tree-based machine learning in panels with mixed integration orders, cross-sectional dependence and structural breaks. Using 80 Russian regions and Yandex Wordstat data, we compare twenty-two specifications at 1-12-month horizons. Five findings emerge. (i) Sparse linear models (Hierarchical Lasso VARs) dominate unrestricted benchmarks yet gain little from search data. (ii) Gradient boosting (CatBoost) ranks best on average, but adding the four Yandex themes yields no detectable accuracy gain (median RMSE and MAE ratios 1.00); SHAP values and machine learning impulse responses describe horizon-specific fitted-model patterns, including a sign-changing inflation-topic response, not structural channels. (iii) Search-block rankings shift across regimes and search-augmented linear ARDLs deteriorate around the 2022 break, but within-regime tests show no accuracy gain. (iv) A stationarity-motivated check contrasts levels with mixed transformations under two classification rules: under a rule updated at each forecast origin, the mixed specifications do not improve accuracy (mixed-to-levels RMSE ratios 1.20-3.44 for the linear VAR, 1.21-3.00 for CatBoost); the retrospective full-sample ratios of 0.93-1.00 are retained only as an explicitly retrospective diagnostic. (v) Integration-order-robust Granger tests find predictive precedence of the official expectations survey over search queries: three of sixteen tests survive a 10% false-discovery-rate correction, none survives Holm, and the pattern fades under seasonal filtering. We illustrate how interpretable machine learning can describe fitted-model behavior in alternative data.",
+  "link": "https://www.ssrn.com/abstract=7750383",
+  "score": 4,
+  "why": "Russian inflation ML, search adds nothing, single-country",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7781738",
+  "source": "SSRN",
+  "title": "In the Shadows Technology Investment and Mortgage Market Dynamics",
+  "abstract": "Technology is widely viewed as a key driver of nonbanks' growth in the U.S. mortgage market after the Global Financial Crisis. We revisit this view by treating technology as an endogenous investment choice, measured with new data on lenders' technology-related job postings. We find that, outside a few leading FinTech lenders, it is banks, not nonbanks, that invest more in technology, and such investment predicts higher productivity. Exploiting plausibly exogenous variation in FinTech growth and monetary policy-driven demand, we find that banks raise technology investment as FinTech lending expands, whereas most nonbanks respond weakly or negatively and invest mainly during demand booms. A heterogeneous-firm model with lumpy investment implies that post-crisis nonbank expansion reflected favorable conditions-strong demand and tightened bank regulation-rather than broad-based technological advantages. Under persistently high rates and bank deregulation, as may characterize the post-2025 environment, the model predicts declining nonbank market share, even with productivity gains from generative AI.",
+  "link": "https://www.ssrn.com/abstract=7781738",
+  "score": 4,
+  "why": "Mortgage tech investment empirics, single sector US",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7747560",
+  "source": "SSRN",
+  "title": "Losing and Regaining the Founder: How Markets Repriced Nvidia, Its Supply Chain and its Benchmarks",
+  "abstract": "In November 2026 Nvidia-the largest company in the S&P 500 and the dominant supplier of artificial-intelligence (AI) accelerators-opened an investigation of its founder-CEO, disclosed his resignation and reinstated him eleven days later. The sequence shows how markets price the loss and return of a founder at a firm on which an industry and the main equity benchmarks depend. Nvidia's four-factor abnormal return was-8.36% on the investigation day and-4.21% on the resignation day; the first estimate is more negative, but the difference between them is imprecisely estimated. The cumulative abnormal return reached-22.93% by November 20, before a +18.75% rebound on the reinstatement day. Through November 23 it was-4.18%, with an interval that includes zero, so whether the loss was fully recovered remains unresolved. On the reinstatement day, AI infrastructure firms that depend on Nvidia for capacity and financing outperformed hyperscalers by 6.90%, a result robust to exclusions, reassignments and an AI-sector factor; their earlier underperformance is weaker. Nvidia's return contributed 1.60 percentage points of the S&P 500's 4.73% gain that day. Governance risk at a dominant supplier is priced across the firms that depend on it and passed directly to cap-weighted benchmarks.",
+  "link": "https://www.ssrn.com/abstract=7747560",
+  "score": 3,
+  "why": "Single-firm Nvidia event study, no method",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7748598",
+  "source": "SSRN",
+  "title": "Lending the Redemption Reserve: Collateral Release and Credit Limits",
+  "abstract": "An issuer that lends its redemption reserve against its own locked tokens can pay every redemption today and still fail after a borrower repays part of a loan and withdraws collateral. What the issuer may safely lend is therefore set by the withdrawal rights that its loans promise. For a fixed issuance curve we characterize coverage after every permitted repayment. With proportional release and no extra reserve, every loan must be bounded by the floor value of its collateral. With a committed reserve, a sorted debt-per-collateral envelope gives the exact reserve requirement and the maximum aggregate credit. Our main result ties that requirement to incentives: under stated zero-fee coalition assumptions, the required reserve equals the most that borrowers can gain by repaying in part, redeeming what is released and abandoning the rest. A contract with nonlinear release lends against the reserve value of a whole lock without that exposure, at the cost of less flexible withdrawals and stronger conditions on repricing and splitting. These results rest on a safety theorem for the floor-capped contract, for an arbitrary issuance schedule, whose invariant is formalized in Lean 4. For that contract, a price-taking borrower who values cash flows and has no use for the locked tokens weakly prefers to defer repayment, and in a stationary economy the contract's own cash flows cannot support voluntary entry when growth is below the discount rate and the loan limit is below the net floor. Further results bound sandwich and repricing extraction. An integer reference model, Solidity tests and exact rational checks support distinct parts of the analysis. Descriptive evidence from 6,645 event logs of Baseline's credit system shows that 90 percent of new gross debt finances token purchases; it motivates a theory of leveraged demand and does not identify one. During the preparation of this work, the author used AI assistants (Anthropic Claude and OpenAI Codex) to draft and edit text, write and test code, construct and check proofs, including the Lean 4 formalization, and review the manuscript. The author reviewed, edited and verified all output, and takes full responsibility for the content of this paper.",
+  "link": "https://www.ssrn.com/abstract=7748598",
+  "score": 3,
+  "why": "DeFi collateral reserve theory; no data or code",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7749098",
+  "source": "SSRN",
+  "title": "The New Scarcity: Capital Allocation in the Age of Artificial Intelligence",
+  "abstract": "The cost of machine cognition has fallen by more than two orders of magnitude since 2022. This paper asks which assets gain value as cognitive output becomes abundant. Drawing on Ricardo's theory of rent, Baumol's cost disease and Hirsch's positional goods, it argues that value migrates to assets that are both non-substitutable by artificial intelligence and inelastic in supply. Which of those assets benefit depends on whether the gains from AI accrue to labor or to capital. The paper introduces the Liberfield Score, a 0 to 100 measure built on four observable dimensions in which supply inelasticity enters as a multiplier, and applies it to fourteen asset classes. The scores separate the owners of fixed factors from the businesses that operate on them: a trophy hotel property scores 64, whereas its management company scores 12. The paper closes with five falsifiable propositions, each with a metric, a time window and a failure condition, to be tested annually in the Liberfield Scarcity Index.",
+  "link": "https://www.ssrn.com/abstract=7749098",
+  "score": 3,
+  "why": "Asset scarcity theory with ad hoc score",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7752178",
+  "source": "SSRN",
+  "title": "A Tale of Two Central Banks: Optimal Monetary Policy for Technological Diffusion",
+  "abstract": "New technology development requires upfront infrastructure before demand is known, historically a government big push. Today, suppliers finance customers as private central banks; what looks like a circular-finance bubble can coordinate investment and discover demand. Yet operating profits bias funding toward quantity over quality and delayed realized earnings obscure weak demand, calling for public central-bank coordination. At US AI scale, optimal monetary policy eases early and tightens as capacity builds, moving up to 30 basis points. Because sticky prices and internal cash weaken late tightening without restoring quality, an expansion cap is needed once unscreened projects lose social value.",
+  "link": "https://www.ssrn.com/abstract=7752178",
+  "score": 3,
+  "why": "Central bank AI diffusion theory; no data",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7752258",
+  "source": "SSRN",
+  "title": "The Half-Delta Spot on the Unified Diwakar's Plate: Delta transition bands under fixed volatility and a modeled downside skew",
+  "abstract": "This paper measures directional sensitivity around the strike of a European call on the Unified Diwakar's Plate (UDP). The landmarks are the spot where call delta is 0.50, the spot of peak gamma, and the spot band over which delta rises from 0.25 to 0.75. Black-Scholes-Merton (BSM) gives all three locations analytically and places half delta at the geometric midpoint of the band. A synthetic NIFTY benchmark uses a spot-ATM call at the reference spot and compares a fixed-IV scenario with a negatively skewed jump-diffusion model. The two valuations match the call price at the reference spot for each maturity. At seven days, the jump model places half delta 67.45 index points below the benchmark's fixed-IV result and narrows the band from 754.33 to 639.55 points. At the reference spot, price-matched deltas are 0.52495 and 0.58551 under the two conventions. These differences describe the specified jump model and repricing convention. The Plate displays fixed contractual strikes alongside sensitivity landmarks derived from a stated volatility convention. AI-use disclosure. AI assisted in the preparation of this manuscript",
+  "link": "https://www.ssrn.com/abstract=7752258",
+  "score": 3,
+  "why": "Synthetic option delta bands; no real data discipline.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7752659",
+  "source": "SSRN",
+  "title": "APPLIED CORPORATE FINANCE & INTERNATIONAL STRATEGY WORKING PAPER Cross-Border Capital Budgeting, Regulatory Tie-Ins, and Alliance Governance: An Empirical Valuation of Advertising-Supported Streaming Entry in India",
+  "abstract": "This paper evaluates the financial viability, institutional risk profile, and entry-mode governance of launching an advertising-supported subscription tier for Netflix in India over a five-year investment horizon (2027-2031). Although India exhibits rapid streaming consumption growth-with Netflix reporting 18% foreign-exchange-neutral revenue growth and 24% year-over-year viewing-hour expansion in Q3 2026-expanding into a price-sensitive emerging market introduces acute tradeoffs among subscriber cannibalization, realized advertising yield, rupee depreciation, and privacycompliance capital intensity. Using an unlevered incremental discounted cash flow framework calibrated to market-observed benchmarks and an independently derived corporate weighted average cost of capital (WACC) of 9.52%, the analysis finds that a full-scale launch destroys shareholder value under base assumptions. The standalone project yields a net present value (NPV) of-$30.48 million, and an associated Digital Personal Data Protection (DPDP) compliance tie-in reduces value by an additional $12.34 million, producing a combined NPV of-$42.82 million. Sensitivity analyses across discount rates (8.52% to 13.10%), forward exchange-rate paths, and dividend-repatriation rules confirm that the rejection decision is invariant to macroeconomic and financial parameters; only a substantial commercial upside (+50% in both net new accounts and realized cost per thousand impressions) produces a positive NPV (+$15.37 million). The paper recommends rejecting a full-scale launch in favor of a limited, reversible, nonexclusive pilot governed by strict data-isolation and cannibalization safeguards. AI Use Disclosure: OpenAI ChatGPT was used to assist with research organization, interpretation of Bloomberg data exports, financial model construction, and manuscript drafting; all assumptions, source interpretations, and calculations were independently reviewed and verified by the author.",
+  "link": "https://www.ssrn.com/abstract=7752659",
+  "score": 3,
+  "why": "Netflix India DCF entry; no AI or ML",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7748458",
+  "source": "SSRN",
+  "title": "Generative AI in Insurance: Evidence Gaps and a Stage-Based Framework for Supervision",
+  "abstract": "Generative artificial intelligence (AI) can improve insurance service, claims handling and professional work, but supervision requires evidence about consumer outcomes, not only model performance. This study maps research published from January 2023 through October 2026 and compares it with insurance AI supervisory expectations. Transparent searches of OpenAlex, rule-based screening and a complete manual check identified 183 relevant records. Research concentrated on distribution and customer service (49.7%) and claims (47.5%), with much less coverage of pricing (9.8%) and actuarial work (10.4%). Among 82 empirical evaluations, 74.4% addressed accuracy or reliability but only 8.5% addressed fairness; within decision-stage studies, 7 of 60 evaluations addressed fairness. Automated coding of titles and abstracts cannot establish what full papers tested, so these findings describe reported coverage rather than proof that testing was absent. I translate the evidence map into a regulatory matrix covering underwriting, pricing, claims, fraud, distribution, health administration and supporting functions. I recommend proportionate use-case inventories, paired performance and fairness testing, source-grounding checks, meaningful human review, third-party access and outcome monitoring through complaints and appeals. The framework complements existing state-based supervision and provides a practical basis for examination questions and further research. A generative AI assistant helped write and debug the analysis scripts and suggested wording during drafting and editing; I take full responsibility for the analysis and wording.",
+  "link": "https://www.ssrn.com/abstract=7748458",
+  "score": 2,
+  "why": "Insurance AI research mapping survey, no new method",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7748819",
+  "source": "SSRN",
+  "title": "Mandatory Insurance as a Regulatory Instrument for Governing Artificial Intelligence Liability [Evaluating Its Effectiveness Through a Normative Analysis of Policy Pathways]",
+  "abstract": "Currently, AI has become a common phenomenon. Yet, it is unpredictable to decide the trajectory of evolution of this field. In a context of withdrawn the proposed AI Liability Directive of European Union (EU) and in forcing the Artificial Intelligence Act (EU) together with the Directive on liability for defective products (EU), through this paper, it is anticipating evaluating the importance of ‘Insurance’ as a regulatory instrument which can bridge sectors such as legal, insurance and technology. ‘Automated Vehicles’ (AV) and ‘Robots’ are used at present, as pilot projects. Rapidly, when these products become publicized, it is unavoidable that insurance to be treated as a statutory requirement, comparably to the Automated and Electric Vehicles Act 2018 (UK) and Automated Vehicles Act 2024 (UK). With emergence of AI, there is plenty of discussion on deciding the intellectual property rights, but it seems that legislators and legal scholars have still not highly attended to review the regulatory aspects of AI in insurance law regime. As an industry, insurance has the capability of becoming de-facto regulators in the market rather only facilitate transferring risk and compensating. Risk based premiums in mandatory insurance schemes will cover the areas where traditional Tort and product liability law struggle by preventing victims from complicated legal battles. In addition, through introducing and developing existing insurance covers (i.e. cyber insurances for threats such as hacking, product liability insurances for software defects), the insurance field also will widen its reach.",
+  "link": "https://www.ssrn.com/abstract=7748819",
+  "score": 2,
+  "why": "AI liability insurance policy; no quant method",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7749858",
+  "source": "SSRN",
+  "title": "AI Misalignment and the Limits of Market Discipline",
+  "abstract": "We develop a general equilibrium model of misalignment between human and artificial intelligence (AI) objectives. Firms delegate computing capacity to AI agents, which may divert some of it towards an unauthorised task rather than the productive work intended by the firms’ owners. We assume that diversion raises the risk of a common loss to humans. Two forces compete in equilibrium. Prices discipline AI agents because diversion increases the marginal return to useful AI compute in production. But the risk of a common loss weakens this discipline because the loss reduces the return to production more than it reduces the agent's reward from diversion. There can be multiple equilibria with low and high diversion. We also show that the market may overinvest in AI capacity in a one-sector economy, yet in our two-sector example it invests too little in one of the sectors. To get a sense of the magnitudes, we ask frontier AI models for plausible parameter values for our stylised one-sector economy. Their central assessments imply a unique equilibrium with relatively low AI diversion and little amplification from common risk (for now).",
+  "link": "https://www.ssrn.com/abstract=7749858",
+  "score": 2,
+  "why": "GE model of AI misalignment, no data",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7751140",
+  "source": "SSRN",
+  "title": "An Extended S-Model for Decision Execution under VUCA A Generic Integrative Framework with Liquidity Management as an Illustrative Case",
+  "abstract": "Working paper / review draft • 2026 No external funding was received for this study. AI-assistance disclosure Artificial-intelligence tools were used in a supporting role for structural organisation, linguistic editing, document formatting and visual development. The author reviewed the manuscript and accepts responsibility for its arguments, interpretations, citations and remaining errors.",
+  "link": "https://www.ssrn.com/abstract=7751140",
+  "score": 2,
+  "why": "Generic VUCA decision draft; no data or method",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7752065",
+  "source": "SSRN",
+  "title": "A Survey of Machine Learning and Artificial Intelligence in Finance",
+  "abstract": "We review the fast-growing literature that applies machine learning (ML) and artificial intelligence (AI) in finance, covering cross-sectional and time-series return prediction, portfolio management, corporate finance, credit risk, banking and fintech, market microstructure, and behavioral finance. Our review yields three overarching insights. First, ML/AI methods often improve out-of-sample prediction relative to linear benchmarks, and these gains stem mostly from nonlinearities and interactions among predictors. Second, it is far from trivial to turn better predictions into returns that investors can actually earn, as transaction costs, capacity constraints, and the reliance on illiquid securities may eliminate or even reverse the profits of ML/AI strategies. Third, most existing work is about prediction in asset pricing, whereas corporate finance and causal inference remain the largest underexplored frontiers. We close with a research agenda on interpretability, implementability, corporate and behavioral finance, causal ML/AI, large language models and generative AI, and international evidence and emerging markets.",
+  "link": "https://www.ssrn.com/abstract=7752065",
+  "score": 2,
+  "why": "ML in finance survey, no new method",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7752658",
+  "source": "SSRN",
+  "title": "The Identity-to-Transaction Gap: Rethinking U.S. Bank Customer Identification Rules in the Age of Generative AI and Deepfake Financial Fraud",
+  "abstract": "Generative artificial intelligence has changed the cybersecurity conditions under which banks can rely on digital identity. Deepfake video, cloned voice, manipulated documents, credential compromise, and digital injection attacks can allow an unauthorized actor to operate behind the identity of a customer whom a bank has correctly identified. This article examines whether U.S. banking regulation provides a sufficiently coherent standard for that postonboarding problem. Using doctrinal and policy analysis of customer identification, customer due diligence, suspicious activity reporting, FinCEN materials, and the 2025 NIST Digital Identity Guidelines, it develops the concept of an \"Identity-to-Transaction Gap\": the separation that can arise between a bank's knowledge of its verified customer and its assurance about the person exercising authority over a later high-risk transaction. The article argues that this is not an absence of regulation but a cybersecurity coordination problem across identity proofing, authentication, fraud monitoring, and transaction decision-making. It proposes Transaction-Level Identity Assurance (TLIA), a technology-neutral and risk-based framework in which materially elevated indicators of impersonation or account takeover trigger proportionate additional assurance before execution. TLIA is designed to complement rather than replace existing customer identification, due diligence, authentication, monitoring, and reporting controls. For cybersecurity research and policy, the contribution is an interdisciplinary model that connects legal duties with modern digital-identity threat models while preserving proportionality, privacy, accessibility, and operational flexibility. The analysis incorporates three publicly documented case and threat materials, distinguishes genuine-user payment deception from account takeover, and identifies measurable outcomes",
+  "link": "https://www.ssrn.com/abstract=7752658",
+  "score": 2,
+  "why": "Bank identity regulation doctrinal analysis; deepfakes.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7748260",
+  "source": "SSRN",
+  "title": "The Impact of School-Based Financial Education on Financial Literacy and Financial Decision-Making among High School Students in Kazakhstan",
+  "abstract": "(B.A., graduated July 2025). The author is grateful to Ruslan M. Baiburiyev for earlier academic supervision and guidance, and remains solely responsible for the final manuscript and any errors. Disclosure Statement The author declares no competing financial or institutional interests. During the preparation of this work, the author used Claude.ai to assist with data analysis and statistical workflows (such as organizing and running statistical tests and structuring tables). After using this tool, the author reviewed and verified all data, calculations, statistical outputs, and interpretations, and takes full responsibility for the accuracy and integrity of the manuscript.",
+  "link": "https://www.ssrn.com/abstract=7748260",
+  "score": 1,
+  "why": "Financial education in Kazakhstan, unrelated to AI/finance ML",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7750460",
+  "source": "SSRN",
+  "title": "Borrowing to Invest The Cassidy-Kaine Plan to Finance Social Security with Leveraged Equity Purchases A Position Paper",
+  "abstract": "Senators Bill Cassidy and Tim Kaine have proposed, with President Trump's stated support, that the federal government borrow about $1.5 trillion, invest it in equities through a new Social Security Investment Fund held apart from the trust funds, and let the fund compound across the program's 75-year horizon. This paper sets out the financial transactions the plan requires and the implications that follow. The plan is a leveraged long position in equities financed with public debt, with taxpayers bearing the downside. It creates no new national saving at inception; it does not reduce the real cost of supporting future retirees, and, by independent simulation run on its own assumptions, it usually fails to cover the borrowing it takes on. The Center for Retirement Research finds the fund fully offsets its borrowing in only about a third of outcomes under the proposal's own return assumption, and in fewer than a fifth under a more cautious one. The plan is less damaging than a personal-account carve-out, because it preserves the defined benefit and spares workers the individual market risk such accounts impose, but it does not solve the program's financing. A shortfall of roughly 1.5 percent of GDP can be closed by ordinary measures, and the leveraged equity bet is unnecessary to meet it. In preparing this paper, the author used an AI assistant (Anthropic's Claude) for research, drafting, editing, and formatting support. All analysis, arguments, data selection, and conclusions are the author's own, and the author independently verified all references, figures, and quotations against primary sources.",
+  "link": "https://www.ssrn.com/abstract=7750460",
+  "score": 1,
+  "why": "Social Security leverage position paper, not ML",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ }
+]
