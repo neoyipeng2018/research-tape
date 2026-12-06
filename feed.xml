@@ -6,6 +6,41 @@
   <description>A daily AI-in-finance research tape: arXiv and SSRN, six items or fewer.</description>
   <language>en</language>
   <item>
+    <title>Weight-Space Programming in Accounting</title>
+    <link>https://www.ssrn.com/abstract=7753408</link>
+    <description>Direct weight edits reduced non-termination in small accounting language models without improving task scores.</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7753408</guid>
+  </item>
+  <item>
+    <title>When do Published Trading Strategies Lose their Edge?</title>
+    <link>https://www.ssrn.com/abstract=7753662</link>
+    <description>Most post-publication return decay occurs before publication rather than after investors copy the strategy.</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7753662</guid>
+  </item>
+  <item>
+    <title>How Artificial Intelligence Reshapes Bank Lending: Theory and Evidence</title>
+    <link>https://www.ssrn.com/abstract=7751478</link>
+    <description>AI credit scoring improves default prediction and shifts bank lending toward safer borrowers with less collateral.</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7751478</guid>
+  </item>
+  <item>
+    <title>When Do Liquidity Buffers Hide Forecast Risk?</title>
+    <link>https://www.ssrn.com/abstract=7755203</link>
+    <description>Linking payment due times and receipts raises certified cash releases in treasury liquidity management.</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7755203</guid>
+  </item>
+  <item>
+    <title>Distributionally Robust Reinforcement Learning for Dynamic Fee Mechanisms under Non-Stationary Order Flow in Automated Market Makers</title>
+    <link>https://www.ssrn.com/abstract=7755523</link>
+    <description>An on-chain polynomial fee controller for Uniswap v4 extrapolates monotonically during out-of-distribution crashes.</description>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7755523</guid>
+  </item>
+  <item>
     <title>Before the Close: A Pre-Registered Evaluation of a Commercial Typed-Output LLM as a Reader of Earnings Calls, against an Open-Weight Model</title>
     <link>https://www.ssrn.com/abstract=7740038</link>
     <description>A one-standard-deviation higher TypeSafe Jev reading predicts 25.7 basis points of next-session abnormal return on 2011-2024 calls.</description>
@@ -739,48 +774,6 @@
     <description>Replacing a few recommendation slots with decorrelated assets improves risk-adjusted return at small relevance cost after trading costs.</description>
     <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2611.05952</guid>
-  </item>
-  <item>
-    <title>Thinking Fast, Trading Late: System One Decision Models vs the Market</title>
-    <link>https://arxiv.org/abs/2611.03985</link>
-    <description>Commercial LLM news signals predict overnight moves but not post-open returns.</description>
-    <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.03985</guid>
-  </item>
-  <item>
-    <title>Beyond Anonymous Order Flow: Wallet Identity as a Feature for Short-Horizon Return Prediction</title>
-    <link>https://arxiv.org/abs/2611.05218</link>
-    <description>Wallet identity features raise one-second out-of-sample R2 from 10.88% to above 12%.</description>
-    <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.05218</guid>
-  </item>
-  <item>
-    <title>Right Model, Wrong Answer: How Missing User Context Silently Flips AI Financial Advice</title>
-    <link>https://www.ssrn.com/abstract=7677980</link>
-    <description>Omitting one user fact makes frontier AI financial advice confidently wrong 33 of 33 times.</description>
-    <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7677980</guid>
-  </item>
-  <item>
-    <title>Honest Small Decision Models for Finance: Scale, Specialization Collapse, and Mixed-Corpus Remediation</title>
-    <link>https://arxiv.org/abs/2611.03755</link>
-    <description>Fine-tuned small decision models show no edge beyond prior base rates on reality-labeled finance questions.</description>
-    <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.03755</guid>
-  </item>
-  <item>
-    <title>LENS: Reliability-Aware Stock Prediction via LLM-Extracted Priors and News-Driven Semantic Graphs</title>
-    <link>https://arxiv.org/abs/2611.04217</link>
-    <description>Reliability-weighted LLM graphs and news semantics lift S&amp;P 500 top-five ranking 16-23%.</description>
-    <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.04217</guid>
-  </item>
-  <item>
-    <title>LLM-Generated Investment Research Memos Need Validation</title>
-    <link>https://arxiv.org/abs/2611.04375</link>
-    <description>One-to-two percent claim refutation still leaves 37-41% of LLM memos containing a false claim.</description>
-    <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.04375</guid>
   </item>
 </channel>
 </rss>

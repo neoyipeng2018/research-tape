@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-06",
+ "scanned": 13,
+ "lanes": [
+  "SSRN"
+ ],
+ "items": [
+  {
+   "key": "10.2139/ssrn.7753408",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7753408",
+   "title": "Weight-Space Programming in Accounting",
+   "claim": "Direct weight edits reduced non-termination in small accounting language models without improving task scores."
+  },
+  {
+   "key": "10.2139/ssrn.7753662",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7753662",
+   "title": "When do Published Trading Strategies Lose their Edge?",
+   "claim": "Most post-publication return decay occurs before publication rather than after investors copy the strategy."
+  },
+  {
+   "key": "10.2139/ssrn.7751478",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7751478",
+   "title": "How Artificial Intelligence Reshapes Bank Lending: Theory and Evidence",
+   "claim": "AI credit scoring improves default prediction and shifts bank lending toward safer borrowers with less collateral."
+  },
+  {
+   "key": "10.2139/ssrn.7755203",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7755203",
+   "title": "When Do Liquidity Buffers Hide Forecast Risk?",
+   "claim": "Linking payment due times and receipts raises certified cash releases in treasury liquidity management."
+  },
+  {
+   "key": "10.2139/ssrn.7755523",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7755523",
+   "title": "Distributionally Robust Reinforcement Learning for Dynamic Fee Mechanisms under Non-Stationary Order Flow in Automated Market Makers",
+   "claim": "An on-chain polynomial fee controller for Uniswap v4 extrapolates monotonically during out-of-distribution crashes."
+  }
+ ]
+}

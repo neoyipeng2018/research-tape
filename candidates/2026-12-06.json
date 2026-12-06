@@ -1,0 +1,132 @@
+[
+ {
+  "key": "10.2139/ssrn.7753408",
+  "source": "SSRN",
+  "title": "Weight-Space Programming in Accounting",
+  "abstract": "In weight-space programming, a frontier large language model edits the weights of another language model directly. In mathematics, such an edit substantially reduced the reasoning loops of a small model and thereby improved its accuracy. We test whether the method helps small open-weight models, which accounting firms can run in-house, on complex accounting tasks. On 60 held-out tasks (minimum detectable difference at 80% power about 13.5 points), we evaluate Qwen3.5-0.8B, 2B and 9B and Gemma 4 E4B with and without thinking, with a public mathematics edit and with accounting edits that an editor model derives from 39 development tasks. In thinking mode, Qwen3.5-0.8B fails to terminate on 61.7% of the tasks. The pre-specified estimate, the mean over two searches, raises its score by 4.1 points (95% interval 1.7 to 6.5) but stays 4.7 points below the same model without thinking (interval −11.1 to 1.6). On this model, single edits submitted by two different editors remove most of the loops but also stay below the model without thinking. On Qwen3.5-2B, an edit lowers the share of answers at the token cap from 21.1% to 10.6% without raising the score. Of the nine tasks that did not terminate before, six now end with well-formed answers that score 10 of 100 points in the median. On the two larger models every search returned the original weights, and exploratory edits aimed at content did not reliably raise a benchmark score. The edits reduced non-termination but added no accounting knowledge. No edit scored reliably higher than the unedited model with or without thinking.",
+  "link": "https://www.ssrn.com/abstract=7753408",
+  "score": 8,
+  "why": "LLM weight editing on accounting with held-out tasks.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7753662",
+  "source": "SSRN",
+  "title": "When do Published Trading Strategies Lose their Edge?",
+  "abstract": "Published predictors of stock returns earn less after publication, and the usual explanation is that investors copy them. Using 212 published predictors with returns to December 2025, this paper finds that returns fall by about 55% of their in-sample average after publication, as McLean and Pontiff (2016) reported, but that from about a third to nearly all of that fall, depending on the measure, comes after each paper's data ends and before the paper appears. Comparing predictors in the same calendar months, publication adds little further fall on average, although designs that avoid the biases of staggered timing cannot rule out McLean and Pontiff's larger estimate. Dating each result by its first working paper, found for about half the predictors, does not uncover a larger effect once calendar time is allowed for. Returns were also lower before the original samples began, which copying cannot explain but unusually favourable sample choices can. Use of AI: The author used Claude Opus 5.5 (Anthropic), through Claude Code, to write and execute the analysis code. AI assistance was also used to improve the manuscript's vocabulary, sentence structure, grammar, and overall clarity. All revisions were reviewed by the author to ensure accuracy and preserve the intended meaning.",
+  "link": "https://www.ssrn.com/abstract=7753662",
+  "score": 8,
+  "why": "Published predictor decay; surprising pre-publication drift evidence.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7751478",
+  "source": "SSRN",
+  "title": "How Artificial Intelligence Reshapes Bank Lending: Theory and Evidence",
+  "abstract": "We study how artificial intelligence (AI) shapes banks' risk assessment and credit allocation. First, we develop a model of competitive screening in which AI sharpens information about borrower risk. Then, we test the model's key predictions using unique euro area supervisory data on banks' AI use, matched with loan-level records from the European credit register. Banks using AI for credit scoring predict defaults better, especially for borrowers with intermediate risk dispersion. They also lend more to safer borrowers, require less collateral and rely less on relationship lending. Overall, our results suggest that AI is reshaping bank lending significantly.",
+  "link": "https://www.ssrn.com/abstract=7751478",
+  "score": 7,
+  "why": "AI credit scoring with supervisory and loan-level data.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7755203",
+  "source": "SSRN",
+  "title": "When Do Liquidity Buffers Hide Forecast Risk?",
+  "abstract": "How much cash can treasury release while limiting the risk of missing a payment deadline? Linked records of due times, receipts, and settlement can answer this question even when some records are incomplete. I show how to find the largest release supported by a fixed-sample test and how much further reconciliation could add to that release. The error bound allows treasury to choose the reserve from the data and decide which records to check. I extend the rule to independent blocks of days with arbitrary dependence within a block, keeping the same daily risk target. Two published CHAPS cases illustrate why business deadlines and usable receipt times matter. In a synthetic CHAPS replay, linking due times increases the certified release by £400,000 under independent five-day blocks. About £364,000 of that gain survives if each £1 released could add up to 10p to cash need. When treasury observes only actual failures, a large buffer can hide the risk of using a smaller reserve. I show how a separate reporting threshold can reveal that risk while protection remains in place and what reliability standby funding must provide. Generative AI disclosure. OpenAI Codex assisted with coding, mathematical and statistical analysis, reference checks, and writing, including work informing the results and interpretation. The author is responsible for the manuscript’s content.",
+  "link": "https://www.ssrn.com/abstract=7755203",
+  "score": 7,
+  "why": "Treasury cash release tested via CHAPS settlement replay.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7755523",
+  "source": "SSRN",
+  "title": "Distributionally Robust Reinforcement Learning for Dynamic Fee Mechanisms under Non-Stationary Order Flow in Automated Market Makers",
+  "abstract": "Passive liquidity providers (LPs) in Automated Market Makers (AMMs) suffer persistent adverse selection, formalized as Loss-Versus-Rebalancing (LVR), when informed arbitrageurs trade against stale pool prices relative to centralized exchanges. Static fee tiers cannot resolve this trade-off: low fees bleed capital during volatility spikes, while high fees drive uninformed retail volume to competing venues. Existing dynamic fee proposals often rely on external price oracles, introducing latency and manipulation risk, or on unconstrained neural networks that saturate during out-of-distribution market crashes and exceed Ethereum Virtual Machine (EVM) gas limits. This paper develops a strictly oracle-free dynamic fee control framework for Uniswap v4 beforeSwap hooks. We embed the closed-form Karush-Kuhn-Tucker (KKT) best response of a rational CEX-DEX arbitrageur and an empirically calibrated fee-elastic retail follower inside a single-agent Robust Markov Decision Process driven solely by five verifiable on-chain observables. To guarantee monotonic out-of-distribution extrapolation, we anchor pool fees on an uncapped validation-calibrated on-chain volatility floor and train a bounded residual controller (+/-25 bps) via Joint Reward-Transition 1-Wasserstein Distributionally Robust PPO. After offline convergence, the neural actor is distilled via L2-regularized ridge regression into a deterministic 15-coefficient degree-2 polynomial executable on-chain in constant time (",
+  "link": "https://www.ssrn.com/abstract=7755523",
+  "score": 7,
+  "why": "DRRL dynamic AMM fees on real Uniswap order flow.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7755299",
+  "source": "SSRN",
+  "title": "When Do Headroom Forecasts Justify a Liquidity Intervention?",
+  "abstract": "A bridge loan can help treasury meet an early payment and leave less cash at the next deadline. I study which cash-headroom forecasts are sufficient to choose an advance and its repayment terms. With known cash-flow effects, two calculations using separate deadline forecasts identify candidate contracts. One cutoff in the probability of meeting both deadlines without borrowing selects the contract with the best worst-case payoff or the option to wait. When an early breach costs no more than a late breach, the joint forecast can change whether to borrow, and the separate forecasts determine the terms conditional on strictly preferring to borrow. When an early breach costs more, the joint forecast can change the preferred terms even when borrowing remains worthwhile. An example uses the Bank of England’s published overnight lending terms and illustrative forecasts. Under stated interiority conditions, I also derive the minimum number of independent linear reports needed to value a finite contract menu exactly. Generative AI disclosure. OpenAI Codex assisted with coding, mathematical and statistical analysis, reference checks, and writing, including work informing the results and interpretation. The author is responsible for the manuscript’s content.",
+  "link": "https://www.ssrn.com/abstract=7755299",
+  "score": 4,
+  "why": "Headroom forecast framework; illustrative forecasts, no real data.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7752478",
+  "source": "SSRN",
+  "title": "Who Is in the Loop? Disclosed versus Reported Decision Authority in AI-assisted Insurance Claims",
+  "abstract": "Organisations increasingly tell people when artificial intelligence (AI) is involved in decisions, but do people take away who actually made the decision? In an online experiment, 40 adults aged 21-29 read about a partially approved insurance claim. Each was randomly told that a human officer decided using an AI recommendation (human-in-the-loop), that AI decided and an officer briefly reviewed it (nominal human review), or that AI decided alone (human-outof-the-loop). The claim's financial impact was also varied. When asked who had made the decision, only 39.8% chose the answer matching what they had been told. \"AI with human review\" was the most common answer in every condition, and 57.0% of those told that AI decided without human review still reported that a person was involved. A response model suggested that only a small share of responses reflected the disclosure itself, although this estimate rests on assumptions about default answers. The type of oversight disclosed did not detectably change how fair people judged the process, whereas the higher-impact scenario lowered perceived fairness. What organisations disclose about human-AI decision authority and what recipients subsequently report can diverge, with implications for how human oversight is communicated and evaluated.",
+  "link": "https://www.ssrn.com/abstract=7752478",
+  "score": 3,
+  "why": "Small insurance perception experiment; not quant ML.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7750263",
+  "source": "SSRN",
+  "title": "The Post-Wage Distribution System: Transmission Imbalance, Dual-Track Wage-Equity Distribution, and Universal Share Ownership -How the Economy Operates under High AI Substitution and the Contemporary Realization of Distribution According to Contribution and Aspiration",
+  "abstract": "AI's systematic substitution of labor is simultaneously undermining the three foundations of the modern economy-employment primacy, the wage tax base, and the market-based dispersion of asset appreciation-producing a triple rupture of the income chain, the debt chain, and the asset chain: purchasing-power depletion, financial fuel accumulation, and deepening social relative deprivation. This paper develops the full chain of argument: imbalance diagnosis, operational extrapolation, institutional prescription, and civilizational vision. First, we dissect the transmission imbalance caused by AI substitution and extrapolate the high-substitution scenario: beyond a critical substitution rate, the current distribution structure locks the economy into a structural deadlock of unlimited productive capacity and ownerless purchasing power. Second, we propose the dual-track wage-equity distribution system-not only wages, but also equity: wages cover current survival, equity covers long-term accumulation, established by legal mandate, enabling ordinary people to grow together with social development through equity. Third, we present the ultimate form of the equity track-the National Equity Pool: all corporate equity gradually merges into the national pool, all human beings become shareholders of the new civilization, and distribution proceeds according to contribution and aspiration-from each according to his ability, to each according to his need and his dignity. Fourth, we demonstrate that the new system is simultaneously a financial stability device: four mechanisms-equity income replacing debt accumulation, counter-cyclical automatic purchasing, income flooring during crises, and rho-registration-resolve financial crises at their root. The paper provides complete institutional design, a four-stage transition path, and a falsification checklist: the wage system dies, distribution does not; labor exits, human beings do not.",
+  "link": "https://www.ssrn.com/abstract=7750263",
+  "score": 2,
+  "why": "Macroeconomic position paper; no data, code, or implementation.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7750399",
+  "source": "SSRN",
+  "title": "Capacity Investment Appraisal for U.S. Power Distribution Equipment Under Demand Uncertainty: A Project-Finance Approach",
+  "abstract": "U.S. manufacturers of transformers, switchgear, electrical enclosures and related power-distribution equipment are expanding domestic production in response to demand from electric utilities, data centers and industrial customers. These investments are made while order books can be exceptionally strong but the durability, timing and profitability of future demand remain uncertain. This paper applies project-finance discipline to the manufacturer's capacity decision. It treats firm, appropriately scheduled orders as a partial analogue to contracted project revenue; proposes a backlog coverage ratio (BCR) to compare qualifying orders with the revenue required to recover a capacity investment; and incorporates two factors that conventional capital budgeting can understate: unabsorbed fixed production overhead during ramp-up and customer deposits that reduce the manufacturer's working-capital requirement. An illustrative ten-year model evaluates a $100 million production line with $400 million of annual revenue capacity, a 30 percent contribution margin, $40 million of annual fixed production cost and a 10 percent discount rate. Under the stated assumptions, the base case produces an NPV of approximately $138.5 million and undiscounted payback in Year 5. If utilization falls to 50 percent from Year 4, NPV falls to approximately $12.6 million; the NPV break-even utilization for Years 4-10 is approximately 46.0 percent. These are model outputs, not forecasts for any manufacturer. The paper presents a practical decision framework for evaluating order quality, utilization downside, ramp-up economics, working capital and execution risk before committing capital.",
+  "link": "https://www.ssrn.com/abstract=7750399",
+  "score": 2,
+  "why": "Corporate project finance; off-topic for LLM quant practitioner.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7751298",
+  "source": "SSRN",
+  "title": "The Reframing of Finance: The Impact of AI+ on the Rotary Engine Model of Capital Allocation",
+  "abstract": "This article argues that advances in artificial intelligence, machine learning, planetary sensing, and large-scale data integration are beginning to challenge foundational assumptions embedded within modern financial theory and practice. Drawing on Thomas Kuhn's theory of paradigm change, it proposes that finance may be entering a period in which accumulated anomalies increasingly expose the limitations of frameworks centered on firm-level optimization, shareholder primacy, and risk-adjusted returns. To analyze this transition, the article introduces the Rotary Engine Model (REM), a conceptual architecture linking fiduciary duty, portfolio theory, and systems of measurement, reporting, and verification (MRV). It argues that these domains function as a self-reinforcing system that generates what the paper terms \"frame lock\": an epistemic condition in which inherited assumptions determine what information is considered visible, material, and actionable. Under conditions of frame lock, systemic ecological and social realities are often excluded from financial decision-making. The article then explains why this lock has proved so durable — accounting for the limited success of five decades of reform — and why it may now be weakening. Because the three domains are mutually reinforcing, each can deter or veto reform in the others. The paper contends that AI-enabled measurement (\"AI+\") disrupts this equilibrium at its point of greatest leverage, MRV, by rendering previously invisible ecological and social harms identifiable, attributable, and material at scale, and that this new visibility propagates upstream — first to portfolio theory, and ultimately to fiduciary duty. To describe where this leads, the article distinguishes three successive framings: a Narrow Frame of single-firm, shareholder-centered optimization; a Broad Frame organized around universal ownership, systemic risk, and externalities; and an emerging Integrated Frame that reconciles the two. It defines \"sustainable governance\" as the practice of managing within the Integrated Frame, and closes by setting out what such a transition would require and how it might unfold. The central claim is that the challenge facing finance is less a matter of policy than of paradigm — of changing the frame through which value itself is perceived.",
+  "link": "https://www.ssrn.com/abstract=7751298",
+  "score": 2,
+  "why": "Paradigm-shift position paper; no data or implementation.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7753381",
+  "source": "SSRN",
+  "title": "Structure Recursive Viability Dynamics (SRVD) v1.5: Information-Time-Energy Accounting for Persistent Structures",
+  "abstract": "Structure Recursive Viability Dynamics (SRVD) is a cross-scale, macroscopic, coarse-grained framework that treats crystals, living systems, AI models, civilizations, and memes as persistent structures governed by a single information-time-energy accounting. Its core measure is the viability potential, V ≈ I·T/E in the baseline case and V ∝ I^α·T^β/E^γ in general, where the three exponents form the ITE elasticity index. The framework's central move is decoder endogeneity: information has no causal value apart from a decoder that extracts it, so D → I → V. Around this core it develops a thermodynamics of persistence, a compression account of cognition, a decoder game theory for multi-agent settings, and an alignment-engineering layer. The combined edition collects the five volumes in one binding, states the ten falsifiable predictions H1-H10 with their test conditions, and pairs the dynamics with the measurement layer RIF, which defines relational information as the rarity of a reading relative to a specific decoder-holder and specifies baseline declaration, boundary identification, interval reporting, and equivalence testing.",
+  "link": "https://www.ssrn.com/abstract=7753381",
+  "score": 2,
+  "why": "Pure cross-scale viability theory; no finance data.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7755160",
+  "source": "SSRN",
+  "title": "The Interference Zone: Allocation Sovereignty and the Financing of the AI Buildout in Perez's Techno-Economic Paradigm",
+  "abstract": "The scale of the current artificial-intelligence (AI) investment boom-hyperscalers sustaining tens of billions of dollars in annual capital expenditure while their financing structures shift rapidly-resists explanation as a purely internal, technological story of diminishing returns. This paper reframes the boom as an episode within a macro investment cycle, using Carlota Perez's (2002) theory of technological revolutions. Two rival readings exist: that AI is the irruption of an independent sixth technological revolution, or that it is a phenomenon internal to the deployment period of the fifth (information and communications technology). Drawing on Perez's own account of overlapping surges, the paper dissolves this dichotomy by proposing that the boom occupies an interference zone in which a receding wave and an emerging wave coincide. Its central theoretical contribution is to define this zone precisely, not as mere overlap, but as a domain in which Perez's founding premise-the functional separation of financial and production capital-inverts: the allocative agency (here termed allocation sovereignty) that Perez assigns to independent financial capital during the installation period migrates to the production capital of the prior surge's incumbents, who fund their own successor infrastructure from operating cash flow while financial capital recedes to a passive, rentier role. Financial variables are read not as objects of corporate-finance analysis but as gauges-early-warning indicators of a paradigm transition, in the sense in which Perez frames her own model as an early-warning tool. Primary-source filing data for the four leading hyperscalers document the predicted signature: a deformation of incumbent balance sheets rather than an entrant-side equity bubble, appearing first in the firms closest to the physical compute layer. The argument is translated into six falsifiable conditions testable on public filings and market data. On public release, a closing Postscript situates this analysis as a real-time reading of one specific, transitional phase-a transience its own falsification condition (F6) had flagged-which by late 2026 began to give way to a re-coupling of incumbent production capital with external finance capital.",
+  "link": "https://www.ssrn.com/abstract=7755160",
+  "score": 2,
+  "why": "Techno-economic macro theory; no data or implementation.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7756280",
+  "source": "SSRN",
+  "title": "Negative Gearing and Housing Supply in Australia Investor lending around the 2026 tax reform",
+  "abstract": "I decompose the sharp rise in new housing's share of Australian investor lending and check whether its accompanying fall in loan numbers had occurred before the 2026 tax reform. Between June and September 2026 the share rose by 6.37 percentage points. Averaging over both orders of replacement, the drop in existing-home purchases contributed +8.03 points and the decline in new-housing commitments contributed-1.66. Four of the preceding 27 quarterly transitions also combined a higher share with fewer new-housing loans. A rising share therefore says little on its own about additional construction. I show how other property income and the time until a deduction can be used change the value of a rental loss to an investor. I then propose a Greater Sydney study linking pre-reform exposure and serviced development capacity to tenure transfers, new-lease rents and completions net of removals. The lending evidence covers the announcement period. The new loss rules take effect in July 2027, and the supply response remains an open question. Keywords negative gearing, housing supply, home ownership, rental affordability, capital gains tax, Australia JEL classification H24, R21, R31, R38 AI disclosure I used OpenAI's ChatGPT for literature discovery, development of the framework and proposed research design, drafting, editing, and preparation of the calculations, figure and replication workbook. Responsibility for verifying the final text and its interpretation rests with me.",
+  "link": "https://www.ssrn.com/abstract=7756280",
+  "score": 2,
+  "why": "Australian housing tax reform; single-country sector empirics.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ }
+]
