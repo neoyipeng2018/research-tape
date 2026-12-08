@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-08",
+ "scanned": 59,
+ "lanes": [
+  "arXiv",
+  "SSRN"
+ ],
+ "items": [
+  {
+   "key": "2612.10511",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.10511",
+   "title": "Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?",
+   "claim": "Frontier models score below 40 on practitioner financial hard gates even with detailed playbooks."
+  },
+  {
+   "key": "2612.10760",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.10760",
+   "title": "Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX",
+   "claim": "QBX matches free-form signal quality at lower cost but fails to transfer gains to unseen stocks."
+  },
+  {
+   "key": "10.2139/ssrn.7756621",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7756621",
+   "title": "Time-Series Foundation Models and Econometrics in Volatility and Tail-Risk Forecasting",
+   "claim": "Adjusted foundation models beat unadjusted benchmarks but keep only a 1-3% edge over adjusted rivals."
+  },
+  {
+   "key": "10.2139/ssrn.7796581",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7796581",
+   "title": "Seen Before the Test: How Class Balancing Put Credit Defaulters into a Tabular Foundation Model's Pretraining Data",
+   "claim": "TabDPT pretraining contains most credit defaulter test rows, yet no inference premium is detected."
+  },
+  {
+   "key": "2612.07148",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.07148",
+   "title": "FinJev: A System One Model for Multi-Task Financial Risk Scoring",
+   "claim": "FinJev raises macro ROC-AUC to 0.7805 and recall to 38.5% under a 10% review budget."
+  },
+  {
+   "key": "2612.08834",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.08834",
+   "title": "QuantCrew: Multi-Agent Replication and Claim Verification in Quantitative Finance",
+   "claim": "Role-separated agent gates make quantitative finance paper-to-code replication more reliable than single-agent baselines."
+  }
+ ]
+}

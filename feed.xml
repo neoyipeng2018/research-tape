@@ -6,6 +6,48 @@
   <description>A daily AI-in-finance research tape: arXiv and SSRN, six items or fewer.</description>
   <language>en</language>
   <item>
+    <title>Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?</title>
+    <link>https://arxiv.org/abs/2612.10511</link>
+    <description>Frontier models score below 40 on practitioner financial hard gates even with detailed playbooks.</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.10511</guid>
+  </item>
+  <item>
+    <title>Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX</title>
+    <link>https://arxiv.org/abs/2612.10760</link>
+    <description>QBX matches free-form signal quality at lower cost but fails to transfer gains to unseen stocks.</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.10760</guid>
+  </item>
+  <item>
+    <title>Time-Series Foundation Models and Econometrics in Volatility and Tail-Risk Forecasting</title>
+    <link>https://www.ssrn.com/abstract=7756621</link>
+    <description>Adjusted foundation models beat unadjusted benchmarks but keep only a 1-3% edge over adjusted rivals.</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7756621</guid>
+  </item>
+  <item>
+    <title>Seen Before the Test: How Class Balancing Put Credit Defaulters into a Tabular Foundation Model&#x27;s Pretraining Data</title>
+    <link>https://www.ssrn.com/abstract=7796581</link>
+    <description>TabDPT pretraining contains most credit defaulter test rows, yet no inference premium is detected.</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7796581</guid>
+  </item>
+  <item>
+    <title>FinJev: A System One Model for Multi-Task Financial Risk Scoring</title>
+    <link>https://arxiv.org/abs/2612.07148</link>
+    <description>FinJev raises macro ROC-AUC to 0.7805 and recall to 38.5% under a 10% review budget.</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.07148</guid>
+  </item>
+  <item>
+    <title>QuantCrew: Multi-Agent Replication and Claim Verification in Quantitative Finance</title>
+    <link>https://arxiv.org/abs/2612.08834</link>
+    <description>Role-separated agent gates make quantitative finance paper-to-code replication more reliable than single-agent baselines.</description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.08834</guid>
+  </item>
+  <item>
     <title>Weight-Space Programming in Accounting</title>
     <link>https://www.ssrn.com/abstract=7753408</link>
     <description>Direct weight edits reduced non-termination in small accounting language models without improving task scores.</description>
@@ -732,13 +774,6 @@
     <description>Users place substantial weight on chatbot financial advice but suffer more behavioral bias under misleading framing.</description>
     <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7681824</guid>
-  </item>
-  <item>
-    <title>FINCOSMOS: An Open-World Evaluation Paradigm for Agents in Finance</title>
-    <link>https://arxiv.org/abs/2611.07464</link>
-    <description>No agent passed FINCOSMOS even when the simulated user signed off on its strategy.</description>
-    <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.07464</guid>
   </item>
 </channel>
 </rss>

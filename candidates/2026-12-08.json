@@ -1,0 +1,592 @@
+[
+ {
+  "key": "2612.10511",
+  "source": "arXiv",
+  "title": "Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?",
+  "abstract": "As frontier AI agents advance on financial QA and structured workbook tasks, maintaining benchmark headroom while staying grounded in real-world economic work remains a central challenge; we show that forward, first-principles construction -- faithfully reproducing core institutional assignments -- naturally yields deeply unsaturated evaluations. We introduce Finance Last Exam, a benchmark of 28 long-horizon tasks (1,346 atomic checks, including 89 hard red-line gates) across five verticals -- PE & Fundamental Research (7), Investment Banking (3), Asset Management & Risk (6), Strategy Consulting & Commercial Due Diligence (6), and Insurance & Actuarial (6) -- spanning seven global and China markets. Co-created via value-chain decomposition and ~40 Task-World-Rubric interviews with senior practitioners from leading buy-side mega-funds, bulge-bracket banks, top-tier strategy consultancies, asset managers, and global insurers, each task pairs a terse Brief dispatch with a Detailed playbook over realistic offline data rooms (1-587 files), tagging checks across five capability dimensions and Mechanical vs. Judgment mode. Across eight frontier models graded by a blind three-family sandbox jury (< 0.5 pp net bias; zero false kills across 3 gold packages / 14 gates), hard gates cut Brief scores by 19.8-24.8 points (49.8 to 27.6; 0/8 >= 40/100), Detailed playbooks add +12.2 to +23.8 points, and full 28-task attribution exposes a +10.5 pp Brief scissors gap separating Mechanical (59.3%) from Judgment (48.8%) execution. We welcome contributions and collaboration from financial practitioners to expand the benchmark to additional verticals and core workflows; project overview and live leaderboard: https://financelastexam.ai/.",
+  "link": "https://arxiv.org/abs/2612.10511",
+  "score": 9,
+  "why": "Practitioner-built long-horizon financial agent benchmark.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.10760",
+  "source": "arXiv",
+  "title": "Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX",
+  "abstract": "Benchmarks of LLM alpha mining score one dimension: the quality of the signal an agent ends with. How the agent got there is rarely recorded: what it tried, what failed and why, what it cost, how much was repeated, how the winner was chosen, and whether the winner can be executed again. QBX, a typed research API, makes every mining step a validated, content-addressed record, and a staged referee adds frozen nominations, an independent confirmation stage and separate tests on later dates and on unseen stocks. On this record we define a benchmark of eleven measures in three groups: process, integrity and outcome. We run it on Chinese A-share limit-order-book data with a QBX arm and a free-form Python control at a matched budget of 180,000 weighted tokens per run: 16 runs, 2,086 candidates and twelve non-adaptive reference models. We detect no difference in quality (QBX minus free-form, unseen-stock rank IC: +0.0035, 95% interval [-0.0023, +0.0102]; no equivalence is claimed), and QBX is cheaper (62% less CPU, 37% fewer tokens per distinct prediction). The harness rejected 37 free-form candidates whose predictions depended on other rows, and three nominated free-form models failed replay; the QBX arm has neither. Boosted-tree models are 15% of QBX candidates but 7 of 8 final nominations, while unseen-stock IC stays flat. Gains over a fixed ridge hold on the research stocks later in time (+0.012 IC) and not on unseen stocks. The QBX record does not find better signals or prevent this overfitting; it reaches signals of indistinguishable quality for less compute, in a form that can be verified, and it shows where the search concentrates while the gains fail to transfer. We report rank IC before costs and make no claim of tradable alpha.",
+  "link": "https://arxiv.org/abs/2612.10760",
+  "score": 9,
+  "why": "Alpha mining benchmark, null result, LOB data",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7756621",
+  "source": "SSRN",
+  "title": "Time-Series Foundation Models and Econometrics in Volatility and Tail-Risk Forecasting",
+  "abstract": "The study investigates if pretrained time-series foundation models forecast financial volatility without estimation, or they forecast it on the wrong scale. We evaluate zero-shot Chronos-Bolt (small, tiny) and TimesFM 2.5 against eight econometric benchmarks, from a random walk to GJR-GARCH, for 45 exchange-traded funds and cryptocurrencies at daily, weekly and monthly horizons. The findings show that raw foundation-model forecasts do not significantly perform better than Log-HAR in pooled tests, but the deficit is largely a level bias that Log-HAR shares. We adjust every model's forecasts by the same simple correction, using only past information and settings fixed on the first half of the data. On the second half, the foundation models then beat the unadjusted traditional benchmarks. Against a traditional model that gets the same adjustment, their edge is only 1-3%. It appears mainly for TimesFM and disappears for monthly forecasts. In volatility targeting, the foundation models beat Log-HAR but not GJR-GARCH or the ex-ante best econometric model. We find no evidence of leakage and no liquidity or crisis penalty is detectable. It finds that a pretrained model is a strong, free input to a forecast combination, but not a replacement for a leverage-aware econometric model.",
+  "link": "https://www.ssrn.com/abstract=7756621",
+  "score": 8,
+  "why": "Foundation-model volatility forecasts; small OOS edge after adjustment.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7796581",
+  "source": "SSRN",
+  "title": "Seen Before the Test: How Class Balancing Put Credit Defaulters into a Tabular Foundation Model's Pretraining Data",
+  "abstract": "On two of TabArena's three credit tasks, most defaulter test rows were in the pretraining data of the tabular foundation model TabDPT v1.1: 83.4% on GiveMeSomeCredit and all of them on Taiwan, against 6.0% and 28.7% of the non-defaulter test rows. The cause is a routine preprocessing step: a widely used benchmark suite balanced these two tables by keeping every complete defaulter and a seeded random draw of nondefaulters, and rerunning it with its seed reproduces, among rows with a unique source match, the sampled rows of all 7 copies of the suite's classification tables among TabDPT's 123 pretraining tables. TabArena's list of tasks shared with Tab-DPT names neither task, and removing the seen rows leaves no comparable unseen test set: Taiwan keeps no unseen defaulters, and GiveMeSomeCredit only defaulters with missing values. Within the randomly drawn class, we compare Tab-DPT's advantage over a synthetic-data reference on seen and unseen rows and detect no premium under full-context inference: the 95% interval is [-1.23, +0.26] millinats per row on GiveMeSomeCredit and [-1.34, +1.24] on Taiwan, and the test on HELOC defaulters is inconclusive. This negative result cannot be read as proof that exposure has no effect, since the test's sensitivity to memory in the weights is not established, and the effect of exposure on the benchmark score is not identified. Credit benchmarks should report exposure by class and the unseen test set that remains.",
+  "link": "https://www.ssrn.com/abstract=7796581",
+  "score": 8,
+  "why": "Credit model pretraining leakage; negative OOS result",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.07148",
+  "source": "arXiv",
+  "title": "FinJev: A System One Model for Multi-Task Financial Risk Scoring",
+  "abstract": "Large language models offer an effective way to assess financial cases in context by combining world knowledge with customer profiles and activity records. One promising application is financial risk scoring to assist analysts' review. For example, when analysts can examine only a fraction of financial cases, risk scores help determine which cases to review first. However, financial risk assessment still lacks domain-specific decision models that reliably generalize across different tasks and accurately estimate event probabilities. To close this gap, we present FinJev, a System One language decision model that returns event probabilities as risk scores. First, we construct JevFinBench, a unified benchmark with 39,914 test cases across 31 financial risk tasks, covering binary and ordered outcomes in a common case-and-question format. Second, we jointly fine-tune Clef-Flash (9B) across these tasks using tailored losses of event probabilities and distributions over ordered risk levels. Impressively, FinJev improves macro ROC-AUC from 0.6449 to 0.7805 and macro recall at a 10% review budget from 22.5% to 38.5% relative to Clef-Flash, the second-best decision model baseline. It also exceeds task-specific XGBoost by 2.98 percentage points in macro ROC-AUC. Moreover, the recall gains extend to two additional held-out tasks. Together, these results demonstrate that FinJev provides a System One model for financial risk scoring.",
+  "link": "https://arxiv.org/abs/2612.07148",
+  "score": 8,
+  "why": "LLM financial-risk scorer with 31-task benchmark.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.08834",
+  "source": "arXiv",
+  "title": "QuantCrew: Multi-Agent Replication and Claim Verification in Quantitative Finance",
+  "abstract": "Empirical claims in data-intensive science frequently weaken under replication, carrying asymmetric costs when false positives misdirect downstream decisions, yet large language model agents prioritize task completion over evidentiary reliability. On time-indexed data, underspecified methods, temporal leakage, omitted domain frictions, and mismatched dataset scopes let error-free scripts yield invalid verdicts. The challenge is particularly exemplified in quantitative finance. In this work, we build QuantCrew, a three-role agentic system with role-specific skills, inter-agent gates, and finance-specific safeguards for auditable paper-to-code replication of published quantitative-finance studies. On QPaperBench, our five-study benchmark spanning online portfolio selection, factor asset pricing, and stock-movement prediction with alternative data, QuantCrew reconstructs primary results, surfaces empirical failures, and withholds unsupported verdicts whenever sample dates, protocols, or data scopes diverge. On Cover's Universal Portfolios, workflow ablations and a single-agent baseline show that reliable replication depends on independent role separation, bidirectional protocol clarification, runtime-feedback repair, explicit safeguards, and sufficient compute and reasoning headroom. Together, these results show that role-separated verification makes AI-assisted empirical research more reliable and auditable, informing the design of multi-agent systems for data-science automation.",
+  "link": "https://arxiv.org/abs/2612.08834",
+  "score": 8,
+  "why": "Quant finance claim replication agents, benchmark",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.07186",
+  "source": "arXiv",
+  "title": "NovaHarness: Recursive Self-Improvement of Financial Agent Harnesses",
+  "abstract": "Financial agents are increasingly critical for real-world financial analysis. Their performance depends heavily on the harness orchestrating retrieval and reasoning, but effective harnesses are hard to design by hand. This has motivated recursive self-improvement (RSI) to evolve agent harnesses automatically. Existing harness RSI mostly targets coding, where binary, verifiable outcomes provide a clear feedback signal. However, financial tasks lack such a signal and exhibit high execution variance: across repeated runs of the same task, scores average a 10-point standard deviation, and runs with identical scores differ in token usage by up to 9.24x. This variance complicates attribution and substantially raises the cost of evaluation. To address these challenges, we introduce NovaHarness, evolved financial agent harnesses and the RSI framework that produces them. To diagnose failures, the framework turns this variance into signal by contrasting high- and low-scoring runs of the same task along a financial evidence chain to pinpoint where the harness breaks down. To lower evaluation cost, it tests candidate changes jointly in a randomized on/off pool, randomly toggling each on or off with per-task balance, ideally reducing evaluation runs for K candidates from O(K) to O(1) and deciding eight changes in 62.2% less time than one-by-one testing. Evolved independently on FrontierFinance, FinFIRST, and Hedge-Bench, NovaHarness outperforms Self-Harness by 13.4% on average and surpasses the hand-engineered Finance Agent v2 on all three benchmarks. Beyond benchmark gains, these runs distill actionable takeaways for financial agent harness design. Code is available at https://github.com/NashnovaResearch/NovaHarness .",
+  "link": "https://arxiv.org/abs/2612.07186",
+  "score": 7,
+  "why": "Financial agent harness RSI, eval variance",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.07863",
+  "source": "arXiv",
+  "title": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
+  "abstract": "Large language models (LLMs) have emerged as promising data annotators, yet their reliability and robustness for (i) subjective tasks such as emotion annotation, which often lack a gold standard because multiple reasonable interpretations exist for the underlying data, and (ii) high-stakes, domain-specific settings remain underexplored. Leveraging GPT-4o, this work develops and evaluates an explanation-driven framework for emotion annotation in financial earnings calls, using a two-stage prompt that first summarizes prepared remarks and then conditions on this summary to label each utterance while generating a natural-language explanation. Across ten system configurations, acoustic features are incorporated into prompts and the temperature parameter is varied to characterize the trade-off between model determinism and output diversity. Annotations are characterized by reliability, measured as internal consistency across repeated responses, together with explanation consistency and grounding, treating model-generated explanations as observable diagnostic signals. Findings indicate that low-temperature systems yield stable, grounded outputs and that, within fixed configurations, explanation consistency co-varies weakly but consistently with label agreement. In a crowdsourced preference study, graduate students with domain expertise showed a small, order-confounded preference for the low-temperature system and no reliable preference between prompts with and without acoustic features. Directional patterns are examined in two additional models, Llama 3.3 and Claude Sonnet 4.6, at a low temperature and the highest supported under the deployments used. These results characterize how prompt design and temperature shape the reliability and explanation consistency of LLM annotations in a subjective, domain-specific task, offering an evaluation protocol for settings without a gold standard.",
+  "link": "https://arxiv.org/abs/2612.07863",
+  "score": 7,
+  "why": "LLM emotion annotation in earnings calls",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.08332",
+  "source": "arXiv",
+  "title": "From Safety Signals to Enterprise Actions: A Deployed Responsible AI Policy-Decision Layer and Guardrail Calibration Method",
+  "abstract": "AI service providers supply safety and security signals, but enterprise agentic applications must decide how those signals translate into actions consistent with each product's scope, escalation policy, and risk tolerance. We present a Responsible AI policy-decision layer deployed in two financial-services products. The layer separates detection from decisioning, evaluates safety signals against configurable severity thresholds, aggregates prior session violations, and maps them to four product-owned actions: Allow, Safety Escalation, Block, and Terminate Session. We calibrate Product A's policy layer using 297 cross-functionally labeled prompts concentrated near the Allow / Block boundary and a deterministic cyclic coordinate ascent search that evaluates 178 unique configurations. The selected policy configuration improves macro-F1 from 0.4150 to 0.8920 and accuracy from 0.6498 to 0.8923, compared to the initial pre-tuned policy used before launch. Five-fold cross-validation and paired testing support the stability of this improvement. Comparisons with zero-shot Llama Guard 3 and HarmBench, together with Product B feedback, diagnostics, and load testing, provide complementary evidence about moderation behavior, scope refusals, cross-product diagnosis, and operational performance. These results show how a configurable decision layer and product-specific boundary cases can turn heterogeneous safety signals into calibrated, auditable enterprise actions.",
+  "link": "https://arxiv.org/abs/2612.08332",
+  "score": 7,
+  "why": "Deployed AI guardrails in financial products",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.08821",
+  "source": "arXiv",
+  "title": "Scale, Timing, and Structure Outside the Experts: Auditing Expert Specialisation in a Financial Mixture-of-Experts",
+  "abstract": "Claims that mixture-of-experts models develop specialised experts usually rest on per-expert statistics that are rarely tested against targeted controls. We audit four such probes on 100 independently trained mixture-of-experts portfolio networks allocating Taiwanese equities. Every signal the probes report is removed by a control aimed at a specific alternative explanation, shown not to depend on the routed experts, or smaller than a size fixed in advance as negligible. The conventional statistic for whether experts respond to market conditions mostly measures how much the experts' outputs differ in size. Once that difference is removed, a small residual remains, and it no longer passes the significance threshold when market conditions are measured strictly before the returns they are meant to explain. We also plant specialisations of known form and size and check whether the probe finds them, which indicates roughly how large an effect the probe could have missed; a planted change in which stocks an expert favours goes undetected at every strength tested. Independently trained runs agree on which stocks each expert holds no more after training than before. Finally, the strongest causal evidence for specialisation, that removing an expert hurts the portfolio most in the conditions it favoured, persists when the routed experts, the router or the rest of the network is re-initialised, so that signal is not evidence about what the experts learned. Re-initialising the whole network instead, the common control, reverses the direction of the main statistic. We describe five ways these probes can report specialisation that is not there, and a cheap control for each.",
+  "link": "https://arxiv.org/abs/2612.08821",
+  "score": 7,
+  "why": "MoE portfolio audit, negative result, finance",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.09851",
+  "source": "arXiv",
+  "title": "One Order, One Vote: How GRPO's Reward Normalization Reweights an Execution Desk, Measured Exactly",
+  "abstract": "Reinforcement learning is widely used in quantitative finance, from execution and market making to hedging and LLM agents. Group Relative Policy Optimization (GRPO) standardizes rewards within each training instance before every update. We show that this default quietly changes what a trading desk optimizes. An execution desk cares about total, dollar-weighted cost, so large and risky orders should dominate training. GRPO's update is invariant to each order's cost scale: every order gets one vote, resembling inverse-volatility (naive risk-parity) weighting. We make this precise in the Almgren-Chriss model of optimal execution, where the expected cost, gradient, variance, and optimal schedule are available in closed form. In a noise-free benchmark where one schedule model serves every order, the exact GRPO limit costs the desk 5.0% more than its optimum, and trained GRPO raises total risk-adjusted execution cost by 12.7% (95% CI 4.6-19.6%) relative to an unbiased estimator (RLOO). The loss falls on the three most urgent orders, which carry half of the desk's cost, while the average order does no worse. The theory identifies which orders pay (correlation 0.998, or 0.993 without the three largest losers). Its prediction holds at practical group sizes, though trained GRPO overshoots it on the most urgent orders. With market price noise, the effect shrinks to +2.1% (not significant), consistent with the exact prediction of +2.6%. Normalizing once across the whole book removes the effect, and pass/fail execution benchmarks largely neutralize it. Whether execution quality is judged per order or per dollar is a business decision; it should not be made silently by an optimizer default.",
+  "link": "https://arxiv.org/abs/2612.09851",
+  "score": 7,
+  "why": "GRPO execution desk cost, exact result",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.10349",
+  "source": "arXiv",
+  "title": "Bounds on Trading Exposure in Event Contracts: Position Limits, Accountability Levels, and Incentives to Influence Outcomes",
+  "abstract": "A trader's expected settlement gain from influencing the outcome of a binary event contract depends on the number of contracts held. An exchange may instead express its position controls in dollars at risk. We compare published controls and derive the quantities permitted by stake and contract-count limits calibrated to the same worst-case winning profit. Using public executions and open interest, we bound the acquisition cost and face amount of a fully funded position. In one presidential speech market, a word contract carried more than USD 86,000 in closing face amount on the YES side, while all YES purchases together cost about USD 952. In an initial sample of 520 earnings-call word contracts, reported purchases ruled out the ordinary USD 25,000 per-strike accountability level on both sides under the acquisition-cost interpretation. For a second sample of 174 contracts, the test specified in a timestamped protocol left one YES side unresolved. A post hoc bound on simultaneously outstanding contracts, checked against minute observations and executions, ruled out a position of that size there as well. Account ownership and the effect of a speaker's actions on settlement probabilities remain unobserved.",
+  "link": "https://arxiv.org/abs/2612.10349",
+  "score": 7,
+  "why": "Event-contract position limits with real market data.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.10884",
+  "source": "arXiv",
+  "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+  "abstract": "We present a large-scale study of agentic memory on $\\textbf{DejaVuBench}$, our new benchmark of six ultra-long-horizon task suites spanning data science, financial and API workflows, operational ticketing, algorithmic optimization, and software engineering. We evaluate two forms of experience transfer: $\\textbf{continual learning}$ across streams of related tasks that process 6--35M new tokens per run (far exceeding a 1M-token context window), with mid-stream policy changes and irrelevant interruptions; and $\\textbf{self-improvement}$ through repeated attempts at the same task. We compare in-context learning against external memory systems across nine frontier and open-weight models. Our findings are sobering. $\\textbf{The memory mechanisms that we evaluated are unreliable for long-running task streams}$: success rates vary widely across seeds, as differences in retained lessons lead to persistent performance gaps across runs. External memory reduces exploration cost but does not consistently improve task success. And $\\textbf{memory-based self-improvement is not guaranteed}$: retaining experience does not consistently outperform independent sampling, and its benefits depend on model capability and on the detail and frequency of verifier feedback.",
+  "link": "https://arxiv.org/abs/2612.10884",
+  "score": 7,
+  "why": "Agent memory benchmark, null result, finance",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.09376",
+  "source": "arXiv",
+  "title": "Structural Attention and Sentiment",
+  "abstract": "Using more than 500 million posts from Guba and Xueqiu, two major Chinese investor platforms, we decompose attention and sentiment into characteristic-explained and residual components. Attention is strongly correlated across platforms, both across firms and within firms over time, whereas sentiment exhibits nearly zero correlations. A set of 415 firm characteristics and estimated firm fixed effects explains nearly half of attention variation but less than one-tenth of sentiment variation out of sample, a contrast that holds across machine-learning models. Yet explained variation and incremental return predictability diverge. Characteristic-explained attention adds little predictive power beyond characteristic-based return forecasts. By contrast, although the models explain little of sentiment variation, characteristic-explained sentiment remains strongly predictive of future returns, negatively on Guba and positively on Xueqiu. Residual sentiment predicts higher returns on both platforms. The opposing return implications of characteristic-explained sentiment are associated with differences in how investor communities weight firm characteristics, particularly profitability and investment. These findings suggest that sentiment's asset-pricing content depends on how investor communities interpret observable firm information: similar expressed evaluations can embed different characteristic weights and carry different implications for subsequent returns.",
+  "link": "https://arxiv.org/abs/2612.09376",
+  "score": 6,
+  "why": "Chinese social-media attention and sentiment; single country.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.10174",
+  "source": "arXiv",
+  "title": "Two-Stage Classification of Bank Transaction with Decision Trees and MLP-Mixer",
+  "abstract": "Automatic classification of bank transactions is essential for understanding customer behavior and enabling fraud prevention, risk reduction, and tailored financial services. However, this task faces significant challenges including numerous categories and varying vocabularies across companies. A single shared model cannot handle company-specific distribution shifts, while separate models per company lead to poor performance for companies with limited data and high maintenance costs. We propose a practical two-stage model that combines lightweight, company-specific decision-tree rules with a single, shared MLP-Mixer model. For each company, we train a decision tree and convert root-to-leaf paths into candidate rules, retaining only those above an accuracy threshold. At inference, transactions matching a rule are labeled immediately; others fall back to the shared MLP-Mixer. Evaluated on a large private multi-company dataset and the public MoneyData corpus, our approach delivers strong accuracy with improved interpretability and lower inference cost. On the private dataset, the two-stage model outperforms both single-model baselines across all company groups. On MoneyData, while the shared MLP-Mixer achieves highest accuracy, the two-stage model reaches comparable performance while being significantly faster. These results show that combining company-level rules with a shared model offers a favorable balance among accuracy, speed, interpretability, and operational cost.",
+  "link": "https://arxiv.org/abs/2612.10174",
+  "score": 6,
+  "why": "Bank transaction classification, practical method",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.08253",
+  "source": "arXiv",
+  "title": "Implementing Portfolio Weights Across Time Scales: A Spectral Multiresolution Framework for Strategic and Tactical Sleeves",
+  "abstract": "We develop a framework for implementing a desired portfolio path across temporal scales and strategic and tactical sleeves. Rather than decomposing portfolio construction inputs (returns, risks, or signals), we take the target portfolio as given and apply a linear multiresolution decomposition to the portfolio weights. This decouples portfolio construction from implementation: any upstream method can supply the desired path. In the quadratic benchmark, the full-path implementation problem is solved exactly in the Fourier (spectral) domain. For a fully invested portfolio, a constant-preserving decomposition places the net budget in the slow component, while finer components represent zero-budget reallocations. Quadratic trading costs impose the exact frequency penalty $4\\sin^2(ω/2)$, so optimal implementation acts as a low-pass filter. The zero-frequency mode carries the net budget and is held by the strategic sleeve. When sleeves differ in holding and adjustment costs, joint optimization determines both the implemented amplitude of each zero-budget temporal mode and its allocation across sleeves. Under an economically interpretable ordering of costs, the model yields a closed-form crossover frequency where the dominant allocation switches from strategic at lower frequencies to tactical at higher frequencies. A dyadic band structure maps this crossover to the scale decomposition, as demonstrated through a synthetic illustration. Because the decomposition is exact and linear, the same representation supports retrospective attribution of return, risk, and turnover across scales and sleeves. We also discuss connections to transient impact, nonlinear costs, portfolio constraints, and state-space feedback control.",
+  "link": "https://arxiv.org/abs/2612.08253",
+  "score": 5,
+  "why": "Portfolio implementation spectral method, no data",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.08778",
+  "source": "arXiv",
+  "title": "Risk Budget Allocation: Does the Risk Metric Matter?",
+  "abstract": "Given a reference risk measure, risk budgeting allocates exposures so that each asset contributes a predetermined amount to total portfolio risk. This allocation rule has become very popular among academics and practitioners alike due to its numerical stability and consistent out-of-sample performance. In this paper, we study risk budgeting portfolios under different risk measures-Standard Deviation ($\\text{STD}$), Value-at-Risk ($\\text{VaR}_{95}$, $\\text{VaR}_{99}$), Expected Shortfall ($\\text{ES}_{95}$, $\\text{ES}_{99}$), and Expectiles ($\\text{EXP}$)-to determine whether its key properties depend on the reference risk measure or are intrinsic to the allocation rule. First, we show that allocation stability is an intrinsic property of the allocation paradigm and does not depend on the choice of the reference risk measure. Second, we show that portfolio composition is only marginally dependent on the choice of risk measure. Finally, through an out-of-sample experiment, we show that the allocation differences resulting from the choice of risk the measure, which may appear relevant in-sample, lead to statistically non-distinguishable out-of-sample performance. Overall, our results highlight that in risk budgeting allocations, the outcomes depend only marginally, if at all, on the choice of the reference risk measure.",
+  "link": "https://arxiv.org/abs/2612.08778",
+  "score": 5,
+  "why": "Risk budgeting across measures, generic",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.08801",
+  "source": "arXiv",
+  "title": "RAIL-GAD: Relation-Aware Inconsistency Learning for Cross-Domain Zero-Shot Node Anomaly Detection on Multiplex Graphs",
+  "abstract": "Multiplex graphs represent real-world systems in which nodes interact through multiple types of relations. Multiplex graph anomaly detection (MGAD) aims to identify nodes that exhibit anomalous behavior within individual relations or inconsistent behavior across relations, with important applications in financial fraud detection, cybersecurity, and other risk-sensitive domains. However, existing MGAD methods typically require retraining on each target graph, limiting their generalization to unseen domains. We argue that a generalizable MGAD model should learn a transferable criterion of relational consistency, both within individual relations and across relations. Based on this insight, we propose RAIL-GAD, a Relation-Aware Inconsistency Learning framework for cross-domain zero-shot node Anomaly Detection on multiplex Graphs. RAIL-GAD employs a complementary dual-expert architecture. The relation expert captures inconsistencies across relations for each node, while the neighborhood expert captures discrepancies between nodes and their neighborhoods within each relation. Moreover, a collaborative objective encourages the experts to specialize in different anomaly patterns, and their scores are combined for direct inference on unseen graphs without target-domain adaptation. Experiments on four multiplex graphs demonstrate that RAIL-GAD consistently outperforms existing baselines in zero-shot cross-domain settings. Further analyses validate the effectiveness of its inconsistency modeling and adaptive dual-expert integration.",
+  "link": "https://arxiv.org/abs/2612.08801",
+  "score": 5,
+  "why": "Graph anomaly detection, finance as app",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.08878",
+  "source": "arXiv",
+  "title": "Event-driven state-adaptive spiking GNNs for sparse temporal graph forecasting",
+  "abstract": "Empirical studies in asset pricing indicate that the impact of market events on asset prices propagates along the correlation structure in a discontinuous, pulse-like decaying manner, information intensity diminishes exponentially with graph distance, and the propagation speed shifts dynamically with market regimes. However, existing graph neural networks model information as continuous, smooth diffusion over graphs, which not only contradicts the above empirical regularities but also introduces redundant per-time-step updates during event-sparse intervals. This paper proposes the Event-driven Spiking Heterogeneous Graph Neural Network (ESHGNN), a framework for temporal graph modeling tasks involving multiple relation types and sparse event inputs, with asset pricing as the primary validation scenario. Specifically, the multiple inter-asset correlations are decomposed into three orthogonal dimensions, fundamentals, tail risk, and attention, whose dominance is adaptively modulated by macro-state-driven coordination weights. Node dynamics are constructed using leaky integrate-and-fire (LIF) neurons, where both the time constant and the firing threshold are sensitive to market volatility and exhibit an antagonistic synergy that maintains a bounded signal-to-noise ratio in high-volatility regimes. A state-adaptive graph convolution reweights node structural centrality via spike activation levels, enabling event-driven influence redistribution. Theoretical analysis establishes the model's permutation equivariance, bounded membrane potential, and exponential decay of information diffusion. In empirical evaluations covering complete bull-bear cycles of the CSI-300 and S&P-500, the proposed method achieves predictive accuracy and portfolio returns superior to baselines, with effective update steps accounting for only 18.7%.",
+  "link": "https://arxiv.org/abs/2612.08878",
+  "score": 5,
+  "why": "Spiking GNN for asset pricing; no OOS evidence.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.08991",
+  "source": "arXiv",
+  "title": "What Would a Specification Have Caught? An Empirical Census of Degenerate-State Defects in a Quant Library",
+  "abstract": "Quant libraries test pricing code against reference values on generic states, which systematically misses degenerate inputs. We ask how many historical defects a specification-first property list (domain totality, consistency limits under parameter degeneration, model-free bounds, monotonicity) would have flagged. A retrospective census of the merged pull requests of QuantLib (2016-2026; 1,821 merged at harvest) classifies 274 real behavior-affecting bug fixes. In the least-biased seed batch, 29.4% (37/126; 95% CI 22-38%) are of a kind a specification-level property flags (27.9%, 34/122, before a completeness audit added four rows; 25.7%, 29/113, if the rows the census labels as memory defects are excluded); pooled batches give 53.6%, an upper bound only, since three batches oversample boundary-shaped defects. A second classification of 290 defects by detection method (two LLM rater sessions of one model, $κ= 0.784$) finds that in the P1 batch only 4.0% needed a non-trivial mathematical derivation, while the largest catchable bucket (23.0%) is branch/domain coverage of the kind property-based testing targets. A live audit of the current tree with the same property list ledgered 30 findings, 16 of which have a merged upstream fix (as of 2026-12-03). The census yields a defect taxonomy, a detection-economics matrix and a reusable review checklist, to be made available as an artifact.",
+  "link": "https://arxiv.org/abs/2612.08991",
+  "score": 5,
+  "why": "QuantLib defect census, quant infra",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.09638",
+  "source": "arXiv",
+  "title": "Option Pricing and Market Calibration of Merton-Garman Stochastic Volatility via Feynman Path Integrals and Neural Surrogates",
+  "abstract": "We develop a hybrid path-integral and neural-surrogate framework for option pricing and market calibration under the Merton-Garman stochastic volatility model. Building on a Hamiltonian formulation and Feynman path integrals, we derive a semi-analytical pricing method that analytically integrates over the asset-price path, reducing the original path integral to a lower-dimensional numerical problem involving only the stochastic volatility process. We benchmark this approach against standard Monte Carlo simulation and show that, for comparable statistical accuracy, it delivers a 3.7- to 15-fold speedup while reducing memory usage by approximately 50%, with the largest gains for deep out-of-the-money options and long maturities. A systematic sensitivity analysis further reveals how the model parameters shape the implied volatility surface. To accelerate market calibration, we train neural-network surrogates that emulate the pricing operator, replacing computationally expensive forward evaluations with a single network inference while providing closed-form Greeks through automatic differentiation. Applying this framework to sixteen trading days of S&P 500 index option data, we compare four calibration objectives reflecting the priorities of market makers, risk managers, structurers, and exotics desks. We show that the choice of calibration objective materially influences which regions of the implied volatility surface are fitted most accurately. Together, these results demonstrate that combining semi-analytical path-integral pricing with neural surrogates provides a scalable framework for fast option valuation, real-time market calibration, and application-aware fitting of stochastic volatility models.",
+  "link": "https://arxiv.org/abs/2612.09638",
+  "score": 5,
+  "why": "Neural-surrogate option calibration; speedup, no trading test.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.10372",
+  "source": "arXiv",
+  "title": "Cost-aware inventory control in RFQ markets",
+  "abstract": "Inventory intervention links a dealer's current exposure to future quoting opportunities and trading costs. We develop a self-financing framework that treats inventory as a controlled walker and evaluates partial exchange resets through continuation values. We then isolate the contribution of the intervention rule by matching predictive information, quote-price rules, parameter packages, and admissible inventory against a conventional basis-aware band. The prospectively specified synthetic study uses an offline RFQ execution engine, equal 24-package tuning budgets, independent validation, two held-out opponent structures, and \\FinalPaths{} independent price/customer paths. Across \\FinalSessions{} policy executions, the primary mean PnL is \\PrimaryBandMean{} for the conventional controller and \\PrimaryResetMean{} for the reset controller. The paired difference is \\PrimaryGap{} currency units per session, with a stratified path-bootstrap 95\\% interval [\\PrimaryLow{}, \\PrimaryHigh{}]. The conventional controller earns more mean PnL in this comparison, while the reset controller pays lower fees, carries lower squared inventory and loading-exposure proxies, and achieves a less negative descriptive fifth PnL percentile. The analysis derives the self-financing reduction, finite-model improvement conditions, Brownian diagnostic costs, and conditional response bounds. By retaining earlier positive comparisons alongside the matched-package results, the study shows how parameter selection and exposure affect the interpretation of apparent reset gains. The resulting benchmark provides a reproducible way to distinguish intervention performance from advantages elsewhere in the trading policy.",
+  "link": "https://arxiv.org/abs/2612.10372",
+  "score": 5,
+  "why": "RFQ inventory control; results masked by placeholders.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7757559",
+  "source": "SSRN",
+  "title": "How do Investors Measure the Performance of their Impact Investments? Empirical Evidence from AI Benchmarked Direct Job Creation Impact Metrics",
+  "abstract": "Impact investors report social outcomes that outsiders cannot easily verify. We ask how investors measure impact performance, specifically on direct job creation, and how the metrics that they disclose relate to their own characteristics and to the quality of their disclosure practices. We adopt an approach that relies on AI to collect impact investors' reports, to extract the direct job creation impact metrics from these reports and finally to benchmark these impact metrics. Benchmarking direct job-creation metrics against intentionality, measurability, feasibility, incrementality and comparability criteria, we find that impact performance measurement is an emerging practice: direct job creation metrics are quantified and computable; yet often only loosely are they tied to the intended effect, and rarely comparable or corrected for organic growth. The most salient finding is that the impact investors' measurement practices are fit for impact reporting but are still lagging when it comes to assessing the impact performance of investments on direct job creation. Finally, impact performance measurement's robustness rises neither with these investors' assets under management nor with the financial granularity of their portfolio reporting, while investors citing an established impact reporting standard disclose their metrics less rigorously.",
+  "link": "https://www.ssrn.com/abstract=7757559",
+  "score": 4,
+  "why": "AI impact measurement; not core quant work",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7760139",
+  "source": "SSRN",
+  "title": "The Valuation Hierarchy: Why Some Sectors Command Premium Multiples",
+  "abstract": "Why does a dollar of earnings from a software company sell for more than a dollar of earnings from a construction contractor? This paper argues that most cross-sector valuation premiums are not premiums at all, but differences in business economics that surface in the choice of multiple. I derive a log decomposition that splits a gap in revenue multiples into a margin component and a pricing component, and apply it to twenty large US firms in AI/frontier technology and civil infrastructure. AI firms trade at 7.5 times the aggregate EV/revenue multiple of infrastructure firms, yet 92% of that gap (in logs) is explained by EBITDA margins alone; per unit of EBITDA the premium is only 17%. At the market level, the S&P 500 Information Technology sector ended 2026 trading at a lower forward P/E (17.3) than Industrials (21.7) or Consumer Staples (23.7), a reversal driven by a 33.6% rise in index earnings estimates rather than a fall in prices. I connect these findings to the stock market through the harmonic-mean structure of index multiples, the duration of growth sectors, and the two ways a premium can close: through prices or through earnings.",
+  "link": "https://www.ssrn.com/abstract=7760139",
+  "score": 4,
+  "why": "Sector valuation empirics, no ML method",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.07500",
+  "source": "arXiv",
+  "title": "Three Types of Cost-Aware LLM Routing",
+  "abstract": "Achieving comparable or higher levels of intelligence with fewer resources is a central goal of cost-aware artificial intelligence. Large language model (LLM) routing offers a simple and economical way to pursue this goal through dynamic model selection, exploiting heterogeneity in model capabilities and inference costs without modifying model parameters. However, existing cost-aware routing methods often address different economic needs but are described in similar terms and evaluated using similar metrics, making fair comparisons between methods difficult. Here, from an economic perspective, we identify three fundamental types of cost-aware LLM routing according to how inference resources are valued, constrained, and allocated: marginal-cost routing (MCR), individual-cost routing (ICR), and aggregate-cost routing (ACR). MCR weighs quality gains against additional costs, ICR seeks the best response quality within individual budgets, and ACR allocates a shared budget across queries to achieve the best overall response quality. We establish a unified evaluation framework that considers prediction accuracy, quality--cost trade-offs, and metrics tailored to each routing type. Through systematic experiments with eight routing methods using financial costs and estimated energy consumption, we show that methods with similar quality--cost frontiers can differ considerably in how well they meet specific cost objectives. We further characterize the mathematical properties and relationships of the three routing types, identify their conditions of equivalence, and analyze how prediction errors affect routing decisions. Our work aims to restructure the field of cost-aware LLM routing by clarifying its fundamental problems and guiding the design, selection, and evaluation of routing methods according to real-world needs.",
+  "link": "https://arxiv.org/abs/2612.07500",
+  "score": 4,
+  "why": "General LLM cost routing; not finance-specific.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.07502",
+  "source": "arXiv",
+  "title": "Beyond classical diffusion: Do quantum walks improve the characterization of option prices?",
+  "abstract": "Accurate long-term option pricing is crucial for the reliable valuation and risk management of options with extended times to expiration spanning several months or years. It is commonly assumed that option prices can be modeled using classical Gaussian dynamics for the temporal evolution of the underlying asset price. In a detailed data analysis, we explore whether discrete-time quantum walks can improve the modeling of option pricing curves. To this end, the quantum walk model is fitted to 612 option pricing curves across 49 assets, with times to expiration ranging from 1 to 920 days. For times to expiration exceeding 200 days, the quantum walk model outperforms its classical counterpart in 67.72% of the analyzed cases. At shorter times to expiration, quantum walks do not provide a substantially improved framework over their classical counterpart. The increasing entropy of entanglement at longer times to expiration further suggests that the improved performance may be associated with stronger correlations between the modeled price dynamics and the internal coin dynamics. These results indicate that discrete-time quantum walks provide a promising framework for long-term option pricing and motivate further investigation of their use in financial modeling.",
+  "link": "https://arxiv.org/abs/2612.07502",
+  "score": 4,
+  "why": "Quantum walks option pricing, no ML",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.07868",
+  "source": "arXiv",
+  "title": "BATTLE: Belief-Augmented Two-Timescale Learning Algorithm for General-Sum Stochastic Games and its Application in Algorithmic Collusion",
+  "abstract": "We propose a belief-augmented two-timescale learning (BATTLE) algorithm for general-sum multi-agent reinforcement learning. Rather than solving a Nash equilibrium each episode as in the traditional Nash Q-learning, our approach combines a perturbed best-response rule, a fictitious-play belief estimator that requires observing only rivals' actions, and a two-timescale schedule that updates Q-values faster than policies and beliefs to tame non-stationarity. We prove that, from any initialization in the basin of a Lyapunov-stable rest point, the process converges with high probability to an $ε$-Nash equilibrium, without the global-optimum or saddle-point conditions the literature typically imposes. Applying BATTLE to the numerical examples of Bertrand oligopoly and algorithmic market making, we find that collusion is contingent, not universal. We isolate several decisive factors behind collusion formation. Initial policies and agents' patience determine which equilibrium the market reaches. Explicit belief modeling separates robust reward-punishment collusion from fragile pseudo-collusion. In market making, we identify adverse selection as a novel disciplining force-as informed trading intensifies, learned quotes retreat toward the competitive benchmark, so tacit collusion is likeliest in markets dominated by uninformed liquidity traders.",
+  "link": "https://arxiv.org/abs/2612.07868",
+  "score": 4,
+  "why": "MARL collusion theory, numerical examples",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.09034",
+  "source": "arXiv",
+  "title": "Verbind: A Universal Spatial Client and Consent-Gated Runtime for ECMA-430 NLIP Agents",
+  "abstract": "The growing number of AI agents available for travel, finance, and other high-impact tasks has become a significant coordination concern. Users often copy and forward the results of these agents across separate applications to complete a task that crosses organizations. Proactively connecting agents in one client can encourage users to review what each agent receives. In this study, we adopted the Natural Language Interaction Protocol (NLIP, ECMA-430 to ECMA-434) to design a universal client for automatically connecting independent NLIP agents on a canvas, Verbind. Verbind accounts for the transport and format of each agent to connect independent agents and their results, and only sends the fields approved by the user. Following principles of the NLIP standards, we rigorously evaluated Verbind with protocol unit tests, an end-to-end interoperability suite, and latency benchmarks. The results indicated that Verbind operates with the official nlip_server without modification to its code. We demonstrated the practical utility through a use case by connecting nine vendor agents from a flight disruption.",
+  "link": "https://arxiv.org/abs/2612.09034",
+  "score": 4,
+  "why": "NLIP agent client; not finance-specific.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.09652",
+  "source": "arXiv",
+  "title": "Environmental, Social, and Governance-aware portfolio investing in the presence of the risk-free asset and cardinality constraint",
+  "abstract": "In the financial research community, the need to consider more aspects than return and risk, such as dividends, liquidity, and social responsibility, was noticed early. In particular, the popularity of environmental, social, and governance responsible investment has considerably increased over the past several decades. To measure how much such a responsibility is accounted for in portfolio investments, combinations of environmental, social, and governance factors in the aggregated form of composite indices are assigned to assets. Therefore, incorporating such indices into the Markowitz problem, resulting in tri-objective optimization problems, is natural, and such extensions are present in the literature. However, all of them consider only continuous variables, which results in smooth efficient frontiers. When the portfolio cardinality constraint and constraints on the lower and upper limits for asset fractions in the portfolio are considered, as we do, which necessitate the use of discrete variables, some of the findings reported become irrelevant. We provide an analysis for the case with both types of constraints and propose an adequate investment scheme. The scheme covers the option to include shares of the risk-free asset in portfolios. We illustrate the operation of this scheme with realistic data.",
+  "link": "https://arxiv.org/abs/2612.09652",
+  "score": 4,
+  "why": "ESG portfolio optimization, traditional",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.10101",
+  "source": "arXiv",
+  "title": "lightRF: Accelerating Random Forests with Continuous Optimization",
+  "abstract": "Random forests (RF) are among the most popular off-the-shelf machine learning algorithms for tabular data, with wide applications in fields such as neuroscience and finance. However, they can be computationally expensive for massive datasets. Existing works such as ranger have improved the speed of RF by compactly representing the data, but its advantage remains somewhat limited to cases where the features have low cardinality. For RF with high cardinality and continuous features, the computational bottleneck remains an open problem. Building on a premise that the split criterion for classification and regression trees (CART) can be approximated well by a smooth function for very large data sets, we propose lightRF, an algorithm that replaces the exhaustive search by a fast gradient descent optimization for large nodes. Our core premise of local smoothness of CART split criterion in massive data enables integrating ideas from optimization literature into building fast RF and may be applicable to other tree ensembles such as gradient boosting. We provide a statistical guarantee for an asymptotic version of our algorithm by observing that optimizing the CART split criterion is equivalent to estimating a single change point in mean using a cumulative sum (CUSUM) statistic. We show that the split fraction found by this search for a given node and feature is a consistent estimator of the true change fraction and that in large samples its normalized gain approaches that of exhaustive search used in CART. We compare lightRF against ranger and randomForest for classification and regression tasks on both synthetic and OpenML data sets, showing 45-82% and 64-98% reduction in runtime relative to ranger and randomForest, respectively, with broadly comparable aggregate predictive performance. Our implementation is open-sourced at https://github.com/skswaminathan/lightRF/.",
+  "link": "https://arxiv.org/abs/2612.10101",
+  "score": 4,
+  "why": "Random forest acceleration, general ML",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.10139",
+  "source": "arXiv",
+  "title": "Which Tool Writes the Bytes? Measuring How AI Agents Produce PDF Documents",
+  "abstract": "Byte-level forensics of an AI agent's PDF sees mostly its writer (library, tool or code), not the model. We ran nine models as coding agents in five sandbox images, asking for whole documents, filled templates and new or edited versions of public issuer samples. We read the writer from the bytes of 5,026 PDFs from 6,580 English agent calls. The sandbox bounds the writer: with no PDF library or registry, the three Claude models and GPT-6 Astra wrote raw PDF syntax for every whole document they delivered; in the four images with ReportLab, ReportLab wrote 81.0% (719/888) of their whole documents from non-persona prompts. In those images, the model explained more of the writer family than the image (exploratory). Asked to edit a sample, GPT-6 Astra, Kimi K3.1 Pro and MiniMax-M3 mostly changed the issuer's file; the others mostly redrew it, refused or failed; refusal ranged by model (and its CLI) from none to every call. A post hoc, in-sample writer-only check would flag ReportLab in 65.8% of financial whole documents from all five images (most framed as test or made-up data), 30.9% of new or edited samples (none that kept the file) and none of 92,024 genuine files in two in-house convenience sets, though our classifier names no writer for 87.5% of them. Checking all writers the agents used would flag 98.1% of whole documents (in-sample) but also 4.76% of genuine files (11.1% of 6,011 bank statements and pay stubs), or 0.742% without Ghostscript, which wrote 3 agent files. Generators rerunning the same four models' writers in the same images make, on compared fingerprint fields, only values the models' files show; of 387 freely chosen values, 138 appear at equivalent rates within a wide 10-point margin, 8 differ and 241 are too sparse to tell (independence assumed). Each ReportLab image ships one version by design, suggesting writer-reading detectors should track what agent sandboxes ship.",
+  "link": "https://arxiv.org/abs/2612.10139",
+  "score": 4,
+  "why": "LLM agents writing PDFs; tangential to finance.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.10937",
+  "source": "arXiv",
+  "title": "JudgeFolio: Weighting LLM Judges Like a Portfolio with Training Priors Across Labeling Budgets",
+  "abstract": "LLM judges that label items in place of human annotators are usually weighted equally, or by their accuracy on a few hand-labeled items. We cast judge weighting as a portfolio problem. Each judge is an asset whose return on an item is its correctness (1 or 0) minus the chance level. We propose JudgeFolio, to our knowledge the first method that selects and weights LLM judges by maximizing the Sharpe ratio of this portfolio, whose denominator grows when judges err together. The mean and covariance of judge returns are poorly estimated from a few labeled items, so JudgeFolio takes a training prior for each from historical tasks. The skill prior transfers only the part of a judge's historical accuracy not explained by agreement with the judges' majority vote; the correlation prior is the average correlation of judge returns. Both carry less weight as more items are labeled. JudgeFolio-1 is a simplified version with closed-form weights from first moments. With 30 frontier LLM judges, 197 training tasks, and 35 test tasks from 32 new data sources, the median Sharpe gain of both versions over equal weights, one-coin, the best single judge, and Dawid-Skene is positive at every labeling budget, and significant except against one-coin (JudgeFolio-1 significant at 17 of 19, JudgeFolio at 5). With 100 labeled items, JudgeFolio lowers the weighted-majority error rate by 11.5% relative to equal weights. Its aggregated labels then rank models at a Kendall correlation of 0.639 with the true ranking, against 0.310 for equal weights. JudgeFolio-1 matches one-coin in median Sharpe at 5, 10, and 20 labeled items with 38-43% fewer labels. With up to 50 labeled items the two versions are close; with 200 or more, JudgeFolio is significantly higher.",
+  "link": "https://arxiv.org/abs/2612.10937",
+  "score": 4,
+  "why": "LLM judge weighting, general method",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.11474",
+  "source": "arXiv",
+  "title": "Make no mistakes: Autonomous companies in the wild",
+  "abstract": "Companies run autonomously by agents are no longer hypothetical. Because compute can now multiply companies, we expect them to compete for human demand. Winning in the market then becomes a test of a model's capabilities as both a visionary and a manager. We ran seven such companies in a real market, each run by a Claude Opus 5.5 agent with full autonomy to build and run a profitable company. Within twelve days, four of the seven companies attracted 19 active, returning users and two earned recurring revenue. The agents spent most of their effort on go-to-market work and hired people to unblock themselves. We anticipate that autonomous companies will become common and that a single person will hold a portfolio of hundreds of them, with human attention as the bottleneck.",
+  "link": "https://arxiv.org/abs/2612.11474",
+  "score": 4,
+  "why": "Autonomous agents, not finance-specific",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7754658",
+  "source": "SSRN",
+  "title": "When Components Work and Systems Fail: Complexity and Systemic Risk in Hyperconnected Digital Infrastructure",
+  "abstract": "Major outages and breaches in banking, aviation, cloud services, and communications are usually explained by identifying the component that failed. This paper argues that the component is often the wrong unit of analysis. Hyperconnected digital infrastructure now behaves less like a set of discrete systems and more like a single organism, so the more important question is why small failures produce large consequences. Answering it requires a broader idea of vulnerability than the security-centered usage common in technology. Drawing on vulnerability research in the environmental sciences, the paper distinguishes security, operational, structural, and dynamical vulnerabilities, and argues that the non-security kinds are often more pervasive and more destructive. The paper then applies three bodies of mathematics to complex digital systems. Chaos theory and dynamical systems explain sensitive dependence, bifurcation, and metastable failure; why every model we hold of a system has a half-life; and why changes that increase capacity can remove friction that was holding latent defects in check. Category theory locates much systemic risk, including many security failures, in the composition of components, a problem that extends across the opaque digital supply chain between a service and its users. Generative Dynamics, a proposed framework for multiplicative complex systems, offers an account of why vulnerabilities compound instead of adding up; its multiplicative expression is presented as a reference model, not a validated one. None of these risks depends on artificial intelligence, but AI can amplify each of them, by removing the damping that human irregularity has supplied and by compressing the time available to respond. The paper proposes behavioral digital twins that model composition and distance to instability, and sets out implications for practice. The central conclusion is that we manage digital infrastructure as an inventory of separate parts while it behaves as one system, and that AI may change that behavior faster than our models of it can evolve.",
+  "link": "https://www.ssrn.com/abstract=7754658",
+  "score": 3,
+  "why": "Conceptual systemic risk; not finance ML",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7755200",
+  "source": "SSRN",
+  "title": "Does Digital Technology Make Markets Smarter or More Correlated?",
+  "abstract": "Do digital technologies make investors learn more about firms or about groups of firms? Does this shape trade and what prices reveal? Both answers depend on which side of the market technology reaches. In a noisy rational expectations model with limited attention, investors learn about assets and their categories. Attention tilts toward categories for two reasons: a category signal covers many stocks at once, and prices reveal less about what category members share. Technology expanding investors' attention capacity raises both attention types and trade and makes beliefs relatively more precise, and prices relatively more informative, about the category. Technology sharpening firm-specific signals does the opposite: attention shifts toward the firm, and prices reveal more about its fundamentals. Both shocks drive trade through one channel: more precise beliefs raise willingness to trade. We measure categorical and asset-specific attention with time-varying cashtag co-mention communities from 7 million X posts. The communities are visible outside X: member stocks comove more in returns and volume, beyond sectors and shared analysts, and EDGAR visitors, retail and institutional, co-download their filings. After commission-free retail trading arrived in 2019, an investor-side shock to attention capacity, stocks with a larger retail clientele receive more categorical attention; before the pandemic, their prices seem to anticipate more community-peer earnings news. Categorical attention also rises with a stock's algorithmic-trading salience. On the firm side, earnings announcements and analyst coverage, which sharpen firm-specific signals, tilt attention toward the firm, and firms publishing more AI research draw more asset-specific attention and volume.",
+  "link": "https://www.ssrn.com/abstract=7755200",
+  "score": 3,
+  "why": "Theoretical attention model; no data/impl",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7757242",
+  "source": "SSRN",
+  "title": "Ownership at Birth: Artificial Intelligence, the Declining Labor Share, and Corporate Equity Gifts to Children's Investment Accounts",
+  "abstract": "On November 25, 2026, SpaceX pledged one newly issued share to every active Trump Account, the federal investment accounts for U.S. children, with its chief executive matching the gift. I treat the pledge as an institutional experiment in distribution. As artificial intelligence weakens employment as a channel for sharing in growth, capital ownership becomes decisive. Drawing on institutionalist property theory and asset-based welfare research, I argue that equity gifts to universal children's accounts create an \"ownership at birth\" mechanism decoupling participation in growth from employment, deriving four propositions. A calibrated Monte Carlo simulation of balances at age 18 shows family contribution capacity dominates: even with the gift, the median balance in the top income quintile is 47 times that in the bottom. A progressive top-up of $3,200 cuts the ratio to 13; undiversified holding leaves 70 percent of gifts below initial value. The design is universal but regressive in effect.",
+  "link": "https://www.ssrn.com/abstract=7757242",
+  "score": 3,
+  "why": "Equity gift policy simulation; not trading",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7757700",
+  "source": "SSRN",
+  "title": "Visual Decision-support Components in Financial and Algorithmic Trading Systems: A Conceptual Synthesis and Taxonomy",
+  "abstract": "The growing complexity of financial data and algorithmic trading creates demand for visual decision-support systems that help users interpret analytical outputs and make informed decisions. Although financial visualization has been examined across various applications, the relationships among data, analytics, visualization, interaction, decision outputs, and human roles warrant further conceptual organization. This study develops a conceptual synthesis and taxonomy of visual decision-support components in financial trading and investment, with emphasis on algorithmic trading. It draws on a purposively assembled, non-exhaustive corpus of 44 studies comprising 365 evidence records, identified with AI-assisted literature discovery and descriptively coded across seven dimensions. Market-series data appeared in 34 studies (77%), temporal visualizations in 23 (52%), and selection-based interaction in 30 (68%). Exploration and pattern discovery was reported in 24 studies (55%), while analyst or expert interpretation appeared in 28 (64%). Evidence of human-in-the-loop analysis or refinement and operational-use or deployment feedback was limited, with each reported in only 2 studies (5%). These findings inform a conceptual taxonomy of seven components and highlight the need to distinguish visual exploration from operational trading control. The purposive, non-exhaustive corpus and descriptive coding limit the scope of inference. The taxonomy offers a basis for system specification, practitioner assessment, and future empirical research.",
+  "link": "https://www.ssrn.com/abstract=7757700",
+  "score": 3,
+  "why": "Visualization taxonomy survey; rejected category",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7760700",
+  "source": "SSRN",
+  "title": "Digital Gold or Just Another Risk Asset? Bitcoin's Institutional Coming-of-Age",
+  "abstract": "Bitcoin's development presents an important paradox for investors. The institutional acceptance that has strengthened its legitimacy has also changed the characteristics that once made it an unusually attractive speculative asset. The introduction of spot exchange-traded products, expanding institutional participation, and integration into conventional portfolios have improved market access and liquidity. At the same time, Bitcoin has become more exposed to broad financial-market conditions, including changes in risk appetite, equity-market sentiment, and monetary policy expectations. This essay examines that transition through the lenses of financialization, market structure, narrative economics, cybersecurity, and technological governance. It also considers the competitive pressure created by newer investment themes, including artificial intelligence, prediction markets, and tokenized assets. The analysis does not argue that Bitcoin is failing as a protocol or that its investment prospects have disappeared. Rather, it suggests that Bitcoin is maturing into a more institutionally integrated and macrosensitive asset, with a different risk-return profile from the one that characterized its earlier years. The distinction matters: a successful technology and a successful investment are not necessarily the same thing.",
+  "link": "https://www.ssrn.com/abstract=7760700",
+  "score": 3,
+  "why": "Bitcoin financialization essay; no method",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7760798",
+  "source": "SSRN",
+  "title": "Deep Reinforcement Learning in Market Microstructure: Market Making, Optimal Execution, and the Latency Frontier",
+  "abstract": "Market making and optimal execution sit on the liquidity-supply side of algorithmic trading: one task continuously quotes a bid and an ask against the limit order book, the other schedules a large order's execution to minimize implementation shortfall, and both operate at frequencies ranging from milliseconds to minutes. Since 2018, deep reinforcement learning has been proposed as a replacement for the strong parametric assumptions underlying classical solutions to these problems, Avellaneda-Stoikov for market making and Almgren-Chriss for execution, learning a quoting or scheduling policy directly from order book data instead. This survey synthesizes 150 papers from a systematically constructed corpus of 167 records spanning 2018 to 2026, with full-text coding of the 104 method and environment papers, and contributes four things no prior survey of this literature combines. The first is a structured taxonomy of how the corpus formulates state, action, and reward around limit order book representation and the tension between spread capture and inventory risk. The second is a systematic analysis of reward design and cost modeling, including whether any fee or rebate term enters the objective at all-for a liquidity provider, the maker rebate is frequently the entire margin. The third is a critical audit of evaluation practice, grounded in measurements this survey introduces: only 8.0% of method papers report their trained policy's inference latency, only 2.3% both model latency in their training environment and report that figure, and only 39.6% of market-making-relevant method papers decompose reported profit into spread capture versus inventory appreciation rather than a single aggregate number that cannot distinguish genuine liquidity provision from disguised directional trading. The fourth is a research agenda built directly on the gaps this audit exposes, centered on closing the latency-reporting gap and standardizing limit order book simulators as shared benchmarks. The evidence assembled here supports a specific, qualified conclusion: deep reinforcement learning is a credible framework for market microstructure problems where classical assumptions break down, but the field's own reporting practice does not yet let a reader judge whether its published results would survive deployment at the frequencies they claim to operate at.",
+  "link": "https://www.ssrn.com/abstract=7760798",
+  "score": 3,
+  "why": "DRL microstructure survey; rejected category",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7794298",
+  "source": "SSRN",
+  "title": "Milestone Contingent Asset Valuation (MCAV) Model: A NAV anchored Framework for Calculating Pricing of Pre-Revenue Equities",
+  "abstract": "Traditional equity valuation models-such as Discounted Cash Flow (DCF) and the Gordon Growth Model-rely on dividend streams, positive cash flows, or committed backlog, making them suitable for established entities. However, those models are unsuitable for pre-revenue companies and early-stage startups. This paper introduces the Milestone Contingent Asset Valuation (MCAV) model, an analytical framework that prices pre-revenue equities around discrete operational catalysts (e.g., \"milestones\") using Net Asset Value (NAV) as a foundational balance-sheet anchor. Therefore, rather than producing a static single-point estimate, the MCAV model can evaluate two contingent states-achieving or missing the company's next material milestone-while simultaneously and explicitly accounting for potential equity dilution (if the milestone is delayed or missed). By anchoring both upside catalyst repricing and downside fallback outcomes to underlying NAV, the model generates a transparent valuation range for the balance-sheet floor value and milestone-adjusted market price. Designed for institutional analysts, traders, venture investors, finance educators and students, the MCAV app and supporting documents are publicly available via Github, Python, and Streamlit, to support empirical analysis and classroom instruction. Declaration of Generative AI and AI-Assisted Technologies in the Writing Process: This formula is an original creation of the author. During the preparation of this work, the author used Google Gemini solely to assist editing and formatting Python code for the accompanying software implementation and to draft initial descriptions and formatting layout for the white paper. All final prose, definitions, and substantive text of this manuscript, were written and edited by the author. After using this tool for code assistance, the author reviewed, tested, and verified all code and outputs, and takes full responsibility for the content of the publication and the accompanying applications set forth in sub-section 5.2 and elsewhere.",
+  "link": "https://www.ssrn.com/abstract=7794298",
+  "score": 3,
+  "why": "Pre-revenue valuation framework; no data",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.07739",
+  "source": "arXiv",
+  "title": "Perpetual Preferred Equity Against Bitcoin: A Closed-Form Structural Credit Model",
+  "abstract": "This paper develops a closed-form structural credit model for perpetual preferred equity issued against a Bitcoin reserve. The instrument is perpetual equity. It has no maturity and is not debt. Its only payment is the preferred dividend. No redemption of the notional is scheduled, and no coverage level requires it. Solvency therefore turns on coverage of the dividend payments, not redemption of the notional. The model inherits the Black and Cox (1976) perpetual-claim closed form. Two reinterpretations adapt it to the instrument. First, both structural inputs are read off the market: the reserve value observed directly, and its volatility estimable from market data. Second, breach occurs at first passage of the reserve to an exogenous coverage barrier rather than an endogenous default boundary. The model produces two outputs. The first is a closed-form price equation for the instrument across the coverage domain: the present value of the dividend payments until the reserve first reaches the barrier. Recovery is zero because the contract provides for none. The second is the Distance-to-Coverage-Breach (DCB): the vol-scaled log-distance of the current reserve from the barrier, a single scalar invariant to the discount rate and the recovery assumption. The model extends to a multi-tranche preferred stack, where seniority is priced through ordered survival rather than recovery. The coverage barrier modeled in this paper sits by convention at one year of forward coverage, well above the level at which the reserve is exhausted. Neither output estimates where distress begins. They serve as a structural reference for market pricing, coverage monitoring, and future calibration.",
+  "link": "https://arxiv.org/abs/2612.07739",
+  "score": 3,
+  "why": "Bitcoin credit structural model; theory",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.09863",
+  "source": "arXiv",
+  "title": "Spectral pricing of Parisian options under piecewise-constant local volatility",
+  "abstract": "We develop spectral methods for pricing cumulative and consecutive European Parisian options under local volatility that is piecewise constant in price and time. Exploiting the layered structure of the diffusion, we propose two constructions. For cumulative contracts, Fourier transformation in occupation time combined with multidomain Chebyshev approximation reduces the pricing problem to a family of one-dimensional problems with banded spatial systems. For consecutive contracts, spectral representations of first-passage probabilities yield a scalar Volterra equation for the barrier value. We establish a comparison principle and, for zero drift, prove well-posedness of the equation and identify its unique solution with the probabilistic barrier value. We characterize the leading square-root term at the onset of possible knockout and establish regularity of the residual. A numerical scheme treating the weakly singular kernel exhibits approximately second-order temporal convergence. Both pricing constructions accommodate nonzero drift and permit computational reuse across strikes, Parisian durations and maturities. Comparisons with finite-difference and continuous-time Markov chain implementations demonstrate the competitiveness of the cumulative method and substantial computational advantages for consecutive contracts at comparable accuracy.",
+  "link": "https://arxiv.org/abs/2612.09863",
+  "score": 3,
+  "why": "Spectral Parisian option pricing; theory",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.11507",
+  "source": "arXiv",
+  "title": "Forecasting Index Rebalancing with Private Inventories",
+  "abstract": "Index rebalancing changes the stocks in an index or their weights. In turn, funds that track it trade after the change announcement. These changes give traders a chance to profit by getting ahead of the funds. Consider two traders who trade twice and then must close their positions. Each knows its own initial holdings but learns about its rival's from observed orders. Public forecasts of index membership guide their views of future returns. We construct two perfect Bayesian equilibria. We measure forecast loss by the reduction in expected net cost when one trader corrects orders based on a wrong forecast. The rival keeps its rules for trades and for inferring holdings. As the share of price impact that lasts to the next trade nears a threshold set by costs, small errors in the current return forecast can call for large trade changes and gains in one equilibrium. The other does not show this effect. This contrast holds near the threshold under small changes in common costs or small Gaussian execution noise. We derive exact gains and the best initial trade change subject to a size limit. We test post-announcement return forecasts with estimates of MSCI flows and stock returns over fifteen US review cycles, keeping calibration fixed from training data. Daily forecasts, added over time, track cumulative returns closely.",
+  "link": "https://arxiv.org/abs/2612.11507",
+  "score": 3,
+  "why": "Index rebalancing equilibrium theory; no data",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7754041",
+  "source": "SSRN",
+  "title": "Ethics of Artificial Intelligence Use in Accounting Decision-Making and Its Implications for Corporate Governance: Systematic Literature Review",
+  "abstract": "The use of Artificial Intelligence (AI) in accounting decision-making raises ethical concerns related to corporate governance. This study employs a Systematic Literature Review (SLR) method through the identification, selection, and synthesis of relevant literature. The review focuses on transparency, accountability, algorithmic bias, data security, and human oversight. The literature indicates that AI has the potential to improve the efficiency and accuracy of accounting decisions, but also poses ethical risks to the reliability of financial information and the effectiveness of internal controls. AI implementation requires ethical policies, oversight mechanisms, and clear accountability in decision-making. Integrating AI ethics principles is essential to supporting responsible accounting practices and good corporate governance.",
+  "link": "https://www.ssrn.com/abstract=7754041",
+  "score": 2,
+  "why": "Systematic literature review; explicitly rejected",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7754078",
+  "source": "SSRN",
+  "title": "A Novel Financial Option and Its Pricing via the Cubic Spline Collocation Method",
+  "abstract": "In this paper, we introduce a novel category of derivative contracts, that we name African Options (to keep them in row with European, American, Parisian, Asian, Russian etc. ones), which maintains the European exercise characteristic while permitting the holder a finite number of occasions to dynamically adjust the strike price K before to maturity T. This characteristic addresses a key limitation of standard European options: their static payoff framework under adverse market movements. Contrary to American or Bermudan options, the African Options interdicts early exercise, by this way preserving time value. Quite, at pre-specified or optimally picked times, the holder may pay a penalty P per adjustment to reset the strike to a new level K , conditional on the underlying asset price S t. For the general situation, we give a model in the form partial differential equation and investigate this approach numerically. Pricing is performed via Cubic Spline Collocation, while a neural network is used only to learn the optimal strike adjustment policy. Utilizing backtests on SPY data from 2020-2025, we indicate that the African Options minimizes hedging error by 28.4% and ameliorates risk-adjusted returns by 22.1% compared to vanilla European options, especially in high-volatility regimes. The optimal strike adjustment policy shows a \"ratchet\" performance, clamping in gains during uphill trends while limiting downside. This contract supply a new instrument for retail and institutional shopkeepers seeking springiness without immolating the interests of European-style arrangement. We talk implementation defy, inclusive fluidity frugality by market makers and regulatory investigations for exchange standing. African options can be vending budget than standard American and European options and them initiation could variegate financial and monetary markets.",
+  "link": "https://www.ssrn.com/abstract=7754078",
+  "score": 2,
+  "why": "Pure option pricing theory, no data",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7759098",
+  "source": "SSRN",
+  "title": "Pricing Intelligence: Boiteux's Doctrine for AI Labs",
+  "abstract": "Frontier AI labs earn high margins when they answer users' requests, yet they struggle to recover what it costs to build each new model. This paper asks how a lab should set its prices so that its revenue covers both the cost of building models and the cost of the computers that run them, while losing as little value for users as possible. We start from the method Marcel Boiteux developed in the 1950s to price power supply at Électricité de France, and transpose it to AI labs. The transposition must handle three features absent from Boiteux's original setting: building a model uses the same computers as serving users; software routers send each task to whichever model is cheapest for the quality required; and a lab's quality advantage lasts only months. The analysis is normative: it derives the prices a lab should set to break even at least cost to users, in the tradition of Boiteux. The first main result is a pricing rule. Wherever no rival limits the price, each price equals the cost of serving a request at that time, raised by a single markup factor that is the same across tasks, hours and the model's life. Wherever a rival qualifies, the price is limited by a cap equal to the expected cost of the best qualifying rival. The second main result states when a model generation can be paid for from its own sales, which implies a minimum commercially viable lead over rivals. Three extensions show that the rule holds when users substitute between model tiers and when routers weigh latency and quality, and how outside finance shortens the minimum lead. The rule is illustrated by a calibration with 2026 company filings and market data. Separately, the proofs are tested by automated symbolic and numerical checks, reported in supplementary material.",
+  "link": "https://www.ssrn.com/abstract=7759098",
+  "score": 2,
+  "why": "AI lab pricing theory; off-topic",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7760164",
+  "source": "SSRN",
+  "title": "Beyond the Chasm: Market Diffusion and Strategic Viability Transferring Moore's Law and Crossing the Chasm to the Schließmann Strategy Cube and Schließmann Viability Matrix",
+  "abstract": "This paper examines how technological acceleration and the transition to the early majority change a firm's strategic position and viability. Gordon E. Moore and Geoffrey A. Moore provide the technological and market mechanisms; Schließmann's original models provide the instruments of contextual analysis. The central transfer is to investigate diffusion simultaneously as a change in relative importance, profitability and interdependencies within the relevant system. Cases involving Apple, Toyota, industrial AI, NVIDIA, Henkel, European lithography and autonomous mobility illustrate distinct strategic trajectories. The conceptual analysis explains why reaching the early majority offers economic opportunity while potentially eroding viability, why specialised firms may attain attractive strategic positions without a mass consumer market, and why changes in the strategically relevant market may produce a renewed chasm. Documented observations are distinguished from hypothetical model positions. The paper develops testable research propositions and implications for Europe's industrial transformation.",
+  "link": "https://www.ssrn.com/abstract=7760164",
+  "score": 2,
+  "why": "Business strategy framework; off-topic",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7760398",
+  "source": "SSRN",
+  "title": "The Counterflow Funnel: How Humans Move Down and Machines Build Up in AI-Mediated Markets",
+  "abstract": "This paper names and formalises the Counterflow Funnel: one funnel carrying two simultaneous flows in opposite directions, the human travelling top-down while the machine builds bottom-up. Human buyers descend the funnel from awareness towards decision because they do not know what they do not know, a constraint of human nature that the AIDA sequence (commonly attributed to Lewis, 1898) has usefully abstracted for more than a century. The algorithmic systems that increasingly mediate markets construct in the opposite direction, because a system cannot recommend what it cannot judge and cannot judge what it has not understood: identity creates the node, belief loads it, delivery activates it. The paper decomposes this dependency order as Understandability, Credibility, and Deliverability (UCD; Barnard, completed 2019) and presents two forms of evidence that the order is structural rather than narrative. First, the public-facing capability sequence. Web-search capability, as experienced by users, developed in an order that can be read as top-down: delivery at scale as the entry condition of the 1990s, then credibility approximated by the PageRank link proxy, then explicit entity understanding reached last (Knowledge Graph, 2012; Hummingbird, 2013). Each layer's limitation prompted the construction of the layer beneath, because link popularity is measured primarily at the document level while credibility must ultimately attach to entities. Second, a convergent discovery: the author reached the same dependency order by ascending it, repairing an entity-level misrepresentation problem from 2012 onwards and observing each layer make the one above reachable. Two paths, descending by failure and ascending by repair, arrive at one structure, a practice-based convergence consistent with the order being structural. The paper fixes its epistemic boundaries explicitly: it is agnostic about what the system builders privately understood, names and refuses the retrospective-coherence trap, and rests its contribution on a claim that survives every reading of intent: the prior-art search described here identified no independent prior articulation of the two opposing flows. The Counterflow Funnel supplies the architecture within which the credibility layer has already been decomposed (Barnard, TKF-14-20647932). This paper is TKF-15-20678333 in The Kalicube Framework series by Jason Barnard (Kalicube). Canonical citation identifiers for the whole research programme are maintained in The Kalicube Framework Programme Register (TKF-0): https://doi.org/10.5281/zenodo.20645889. Cite this paper as TKF-15-20678333 (Zenodo concept DOI 10.5281/zenodo.20678333).",
+  "link": "https://www.ssrn.com/abstract=7760398",
+  "score": 2,
+  "why": "Marketing funnel concept; not finance",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7793858",
+  "source": "SSRN",
+  "title": "When AI threatens encryption: Are financial institutions ready? The Two Clocks of Financial Cryptographic Risk",
+  "abstract": "On December 2, 2026, the US National Security Agency urged operators of national security systems to accelerate their transition to post-quantum cryptography (PQC), designed to resist attacks by quantum computers, after artificial intelligence (AI) companies disclosed discoveries affecting some cryptography currently in use. Two days earlier, Anthropic had published a theoretical quantum algorithm addressing mathematical problems relevant to next-generation cryptography. For financial institutions, these developments raise a question: what happens when the mathematical assumptions protecting money, payments and digital identities can no longer be taken for granted? This paper distinguishes theoretical advances from attacks that could be carried out within achievable computing limits, and actual compromise. Independent assessments indicate that Anthropic's published November algorithm does not present a practical threat to current postquantum standards. The government's separate announcement, however, leaves uncertainty about the undisclosed findings. Building on established quantum risk research, the paper proposes the Two Clocks of Financial Cryptographic Risk: the time available to protect information and replace vulnerable cryptographic methods under both quantum-computing and AI-enabled threats, and the time required to stop affected financial transactions from proceeding unsafely when cryptographic trust becomes unreliable. Evidence from the Bank for International Settlements' Project Leap illustrates the operational challenges of migration. The paper argues that post-quantum migration is necessary but insufficient on its own. Capabilities for replacing cryptography quickly, containing disruption and regularly reviewing systems that depend on it must become integral components of enterprise risk management.",
+  "link": "https://www.ssrn.com/abstract=7793858",
+  "score": 2,
+  "why": "Post-quantum crypto risk; off-topic",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.07824",
+  "source": "arXiv",
+  "title": "(Convex) order restored: Gatheral's conjecture in uncorrelated models",
+  "abstract": "In this work we consider the Gatheral's conjecture for uncorrelated stochastic volatility models, namely the models in which the variance process is independent of the spot Brownian motion. For these models the implied volatility is U-shaped in log-forward moneyness. Somewhat surprisingly, this is not necessarily the case for the corresponding local volatility. Under mild regularity conditions, the Gatheral's conjecture holds if, at almost every maturity, the local volatility slice is U-shaped for every rescaling \\(αV\\), \\(α>0\\). This shape condition is equivalent to \\(\\E[V_t\\mid I_t=i]\\) being nondecreasing in integrated variance \\(i\\) at those maturities. We illustrate the result with the Heston model under the Feller condition and shed more light on the counterexample of Beiglböck, Friz and Sturm.",
+  "link": "https://arxiv.org/abs/2612.07824",
+  "score": 2,
+  "why": "Pure stochastic volatility theory",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.08464",
+  "source": "arXiv",
+  "title": "AI Versus Hackers in Sustained Offensive Cyber Engagements",
+  "abstract": "The financial and human resources required to execute cyberattacks have historically constrained their frequency and scale, but large language models are now rapidly reshaping the field of cybersecurity. However, there is still limited insight into how AI agents compare to human ethical hackers in realistic scenarios. We evaluate three large language model agents in a sustained offensive cyber engagement on a custom cyber range with 20 scored objectives along branching attack chains across 140 runs over 4,054 hours. We compare their performance to 1,266 participants spanning 133,460 hours of self-reported work. We also introduce seven informational assistance conditions to assess how performance depends on external guidance, and evaluate the agents' operational security. We find that GPT-5.6 Sol matches the score of high-performing participants while completing the engagement substantially faster and at a lower cost, even when provided with less starting information than the participants. GLM-5.3, an open-weight model, roughly matches the average participant, but minimal guidance is enough to take it from limited progress to reliably executing the full attack path. DeepSeek-V4-Flash falls below the average participant, needing substantial assistance for modest progress. Notably, all three models demonstrated poor operational security. By combining a large-scale human reference with repeated, long-horizon AI-driven hacking engagements under controlled conditions, this study shows how informational assistance, evaluation budgets, and performance metrics such as operational behavior shape the assessment of AI agents' autonomous offensive cyber capabilities.",
+  "link": "https://arxiv.org/abs/2612.08464",
+  "score": 2,
+  "why": "Cybersecurity LLM agents; off-topic",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.08823",
+  "source": "arXiv",
+  "title": "Context Trading in the G20 Context",
+  "abstract": "The paper contains a productive application of original concept for world trading description. The comprehensive model created on this ground with the criterion of complete market clearing, a constructive description of all equilibrium states, an original algorithm for finding equilibrium with the smallest excess supply and a method of coordinating the structures of demand and supply, under which international trade is fair, was used to analyze the trade of China with main European productive economies. We present the results of the dynamics analysis for 2019--2022.",
+  "link": "https://arxiv.org/abs/2612.08823",
+  "score": 2,
+  "why": "International trade equilibrium model; off-topic",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.09428",
+  "source": "arXiv",
+  "title": "Gluon W: A Cryptocurrency Stabilization Protocol",
+  "abstract": "This paper introduces Gluon W, a novel stablecoin protocol inspired by nuclear physics and named after the particle responsible for the stability of matter in the universe. The key idea in Gluon W is to split (as in nuclear fission) an existing volatile asset into its stable and unstable components. These components can be merged back (as in nuclear fusion) into the original asset or transmuted into each other (as in nuclear beta decays). The stable component is a senior claim on a reserve of the volatile asset, and the unstable component is a junior, leveraged claim that absorbs the reserve's volatility. We explain how the protocol allocates volatility between the two components, characterize the states in which the stable component remains pegged, and state the assumptions of our analysis explicitly. Under these assumptions, various stability theorems are proven and their proofs are formally verified using the interactive proof assistant Rocq. Finally, the protocol is compared with related stablecoin designs and with structured finance.",
+  "link": "https://arxiv.org/abs/2612.09428",
+  "score": 2,
+  "why": "Stablecoin protocol theory; no data",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.10106",
+  "source": "arXiv",
+  "title": "A High-Order Compact ADI--IMEX Penalty Method for American Put Option Pricing under the Bates Stochastic Volatility Jump-Diffusion Model",
+  "abstract": "We develop a high-order compact ADI-IMEX penalty method for pricing American put options under the Bates stochastic-volatility jump-diffusion model. After applying a logarithmic transformation in the asset price and reversing time, the pricing problem is formulated as a two-dimensional obstacle partial integro-differential equation. The local differential operator is discretized by a fourth-order compact finite-difference scheme, while time integration is implemented through a Douglas-type ADI splitting for the directional local terms. The nonlocal jump term is explicitly treated and the early-exercise constraint is enforced through a monotone Moreau-Yosida-type penalty formulation. At the theoretical level, we establish a conditional $\\varepsilon$-convergence result for an auxiliary one-step penalized problem with fixed data, under an explicit $M$-matrix assumption on the discrete local operator. An independent smooth-function test illustrates the fourth-order spatial accuracy of the local compact operator. European Bates prices are compared with Fourier-inversion reference values, while American Heston and American Bates prices are examined through grid refinement. The results reveal grid sensitivity and small violations of finite-penalty obstacles. They do not establish a general convergence order for the complete Douglas ADI-IMEX penalty scheme.",
+  "link": "https://arxiv.org/abs/2612.10106",
+  "score": 2,
+  "why": "PDE American option pricing; theory",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.10829",
+  "source": "arXiv",
+  "title": "Optimal Dynamic Prevention in the Classical Risk Model",
+  "abstract": "We consider a Cramér-Lundberg risk model in which an insurer can invest part of its premium income in preventive measures that reduce claim frequency and severity. In contrast to existing static models of prevention in ruin theory, the prevention level is not fixed in advance, but adjusted dynamically and it may reduce the frequency and the size of claims at the same time. In the resulting control problem we prove the existence of a prevention strategy that minimizes the ultimate probability of ruin. Moreover, we show that this optimal strategy is of feedback type and that the associated HJB equation has a unique solution under the appropriate boundary condition. When prevention affects only claim frequency, the optimal strategy is constant, and admits an explicit characterization, which coincides with the optimal static prevention level. When prevention affects both claim frequency and claim severity, the optimal strategy is in general state-dependent. In the case of light-tailed claim size distributions, for large capital, the optimal feedback map converges under mild assumptions to the maximizer of the adjustment coefficient. Numerical examples illustrate the resulting prevention strategies and their impact on the probability of ruin.",
+  "link": "https://arxiv.org/abs/2612.10829",
+  "score": 2,
+  "why": "Insurance ruin theory, pure theory",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7753240",
+  "source": "SSRN",
+  "title": "The Silent Loan: Comprehension Debt and Its Affective Invisibility in AI-Assisted Software Creation",
+  "abstract": "Deskilling describes a familiar risk of automation: people can lose the ability to do work they delegate. What happens when someone builds software with generative AI and has never known how to code? We studied this practice, known as vibe coding, through six online communities (41,073 posts and comments coded by two models), a confessional autoethnography of the sixteen months the first author spent building a commercial platform without programming training, and fourteen critical-incident interviews. Creators generally welcomed handing over the work. In community comments, anxiety about competence was most closely associated with admitting difficulty understanding the code. It was more common in the community where members appeared to expect to understand it. We call this condition loaned competence: with AI, creators can build software they lack the skills to produce independently. The gap between what creators understand and what they need to know to explain, maintain, or repair their software is comprehension debt. Drawing on the phenomenology of breakdown, we suggest that a working application directs attention to the task. A failure can make missing knowledge apparent. Reflection can do so too, although most interviewees who recalled an episode of limited understanding felt comfortable both then and later. This distinction between producing software and understanding it has implications for end-user development, AI-assisted knowledge work, and the digital divide.",
+  "link": "https://www.ssrn.com/abstract=7753240",
+  "score": 1,
+  "why": "Not finance; vibe-coding software creation.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7754103",
+  "source": "SSRN",
+  "title": "Education and Skill Diplomacy: Toward a TICE Framework for Talent, Innovation, Capital and Entrepreneurship - Skilling as National Strategy, Economic Capability and International Outreach",
+  "abstract": "This paper advances a preliminary proposition: for large-population and developing nations, skilling should be understood not only as an education or employability intervention but as an instrument of national strategy, economic competitiveness and international diplomacy. It introduces TICE Diplomacy-Talent, Innovation, Capital and Entrepreneurship-as an integrated framework through which countries can connect human capability with industrial development, investment, technology absorption, enterprise creation and cross-border cooperation. The paper argues that talent and skills can function as diplomatic outreach assets when governments, businesses, universities, training institutions and international employers build durable relationships around capability development. It examines five connected areas: skilling as a national development strategy; talent partnerships as instruments of diplomatic and commercial engagement; industry-linked skilling associated with technology transfer and investment or offset arrangements; ethical cross-border placements and talent circulation; and artificial intelligence (AI) skills as a nation-building and international cooperation priority. It proposes a preliminary Industry-Skilling-Technology Transfer architecture through which significant foreign establishments may contribute to local capability development through training, apprenticeships, supplier development, technical academies and knowledge partnerships. It also identifies policy directions, including campus-to-corporate bridges, modular credentials, mutual recognition, responsible talent mobility and a proposed TICE measurement architecture. India is used as an illustrative case, while the framework is intended to invite discussion among developing nations and Global South partners. The paper is conceptual and exploratory: it does not claim empirical validation or prescribe a universal policy model. Its purpose is to establish a research and policy agenda for connecting skills to national capability, business continuity, shared prosperity and international relationships.",
+  "link": "https://www.ssrn.com/abstract=7754103",
+  "score": 1,
+  "why": "National skills policy position paper.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.08284",
+  "source": "arXiv",
+  "title": "Volume-Adaptive Machine Learning Framework for Dynamic Nurse Staffing in Emergency Department Surge Periods",
+  "abstract": "Emergency department operations face critical challenges in aligning nursing capacity with volatile patient volumes, particularly during unanticipated surge events. This study introduces a two-tier predictive analytics architecture that forecasts demand at both long-range (base) and short-notice (surge) decision points, enabling real-time staffing optimization. A machine learning-driven decision support tool was deployed over a four-month pilot in a high-volume adult ED, integrating live census data and historical patterns to generate actionable nurse staffing recommendations. The framework achieved a 34% improvement in workload-staffing alignment and reduced hourly labor costs by $162 while preserving patient throughput metrics, demonstrating that algorithmic surge staffing can simultaneously enhance cost efficiency and care continuity. The implementation infrastructure, evaluation protocol, and tradeoff analyses provide a replicable model for data-driven workforce management in acute care settings.",
+  "link": "https://arxiv.org/abs/2612.08284",
+  "score": 1,
+  "why": "Hospital nurse staffing; off-topic.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.11467",
+  "source": "arXiv",
+  "title": "Can Area and Delay Feedback Improve Four-Run Logic Synthesis?",
+  "abstract": "A designer with four synthesis attempts can commit to four recipes in advance or use the first two outcomes to choose the last two. We tested both strategies on mapped area-delay product (ADP). We fitted the policies on 19 OpenABC-D circuits and evaluated them on 23 circuits from 12 held-out groups. Relative to a fixed portfolio, the mean ADP gain from using separate area and delay changes was -6.77% (97.5% paired interval [-18.47,+4.94]%). Relative to a policy using only the change in ADP, the gain was -0.81% ([-2.40,+0.78]%). Both intervals were inconclusive under the prespecified $\\pm 1\\%$ decision rule. For the second comparison, the upper bound excludes a 1% mean benefit under the group-level assumptions, while the lower bound permits a practical loss. The extra coordinate changed the final recipe pair on eight circuits and improved the winner on one of them. The fixed portfolio had the smallest observed mean gap to the best of 1,500 archived recipes (45.60%). On four external circuits, all 100 attempts passed equivalence checking. Both adaptive policies retained a winner from their first pair on every circuit. Each live timing describes one invocation per setting on a shared WSL2 host.",
+  "link": "https://arxiv.org/abs/2612.11467",
+  "score": 1,
+  "why": "Chip logic synthesis; off-topic.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ }
+]
