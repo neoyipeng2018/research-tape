@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-09",
+ "scanned": 48,
+ "lanes": [
+  "arXiv",
+  "SSRN"
+ ],
+ "items": [
+  {
+   "key": "10.2139/ssrn.7758639",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7758639",
+   "title": "Intraday Characteristics and the Cross-Section of Intraday Stock Returns",
+   "claim": "Gradient-boosted trees beat linear models with a 1.12% out-of-sample R2 on five-minute returns."
+  },
+  {
+   "key": "10.2139/ssrn.7758678",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7758678",
+   "title": "LLM-Assisted Trading Strategy Search: Validation and the Limits of Automated Alpha Discovery",
+   "claim": "On meaningless features, an LLM detects signal at the same threshold as mechanical search."
+  },
+  {
+   "key": "10.2139/ssrn.7763038",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7763038",
+   "title": "Do Large Language Models Suffer from Accrual Fixation? A Strictly Post-Cutoff and Double-Entry Counterfactual Audit of LLM Financial Statement Analysis",
+   "claim": "All evaluated LLMs underperform simple leak-free accounting heuristics in directional earnings accuracy on post-cutoff SEC filings."
+  },
+  {
+   "key": "10.2139/ssrn.7764398",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7764398",
+   "title": "How Much Does Shuffled Validation Hide? Look-Ahead Bias and Label Delay in Cryptocurrency Anti-Money-Laundering Models",
+   "claim": "Shuffled validation overstates AUC and average precision for every cryptocurrency anti-money-laundering model tested."
+  },
+  {
+   "key": "10.2139/ssrn.7765341",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7765341",
+   "title": "When Does Deep Reinforcement Learning Beat Closed-Form Market Making? Misspecification, Competition, and a Bitcoin Replay",
+   "claim": "PPO matches but never beats the closed-form optimum when the market-making model is correctly specified."
+  },
+  {
+   "key": "2612.12087",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.12087",
+   "title": "Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework",
+   "claim": "Mamba reduces toxic order-fill cost more than GRU, Transformer, or GRU-Transformer in live limit-order backtests."
+  }
+ ]
+}

@@ -6,6 +6,48 @@
   <description>A daily AI-in-finance research tape: arXiv and SSRN, six items or fewer.</description>
   <language>en</language>
   <item>
+    <title>Intraday Characteristics and the Cross-Section of Intraday Stock Returns</title>
+    <link>https://www.ssrn.com/abstract=7758639</link>
+    <description>Gradient-boosted trees beat linear models with a 1.12% out-of-sample R2 on five-minute returns.</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7758639</guid>
+  </item>
+  <item>
+    <title>LLM-Assisted Trading Strategy Search: Validation and the Limits of Automated Alpha Discovery</title>
+    <link>https://www.ssrn.com/abstract=7758678</link>
+    <description>On meaningless features, an LLM detects signal at the same threshold as mechanical search.</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7758678</guid>
+  </item>
+  <item>
+    <title>Do Large Language Models Suffer from Accrual Fixation? A Strictly Post-Cutoff and Double-Entry Counterfactual Audit of LLM Financial Statement Analysis</title>
+    <link>https://www.ssrn.com/abstract=7763038</link>
+    <description>All evaluated LLMs underperform simple leak-free accounting heuristics in directional earnings accuracy on post-cutoff SEC filings.</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7763038</guid>
+  </item>
+  <item>
+    <title>How Much Does Shuffled Validation Hide? Look-Ahead Bias and Label Delay in Cryptocurrency Anti-Money-Laundering Models</title>
+    <link>https://www.ssrn.com/abstract=7764398</link>
+    <description>Shuffled validation overstates AUC and average precision for every cryptocurrency anti-money-laundering model tested.</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7764398</guid>
+  </item>
+  <item>
+    <title>When Does Deep Reinforcement Learning Beat Closed-Form Market Making? Misspecification, Competition, and a Bitcoin Replay</title>
+    <link>https://www.ssrn.com/abstract=7765341</link>
+    <description>PPO matches but never beats the closed-form optimum when the market-making model is correctly specified.</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7765341</guid>
+  </item>
+  <item>
+    <title>Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework</title>
+    <link>https://arxiv.org/abs/2612.12087</link>
+    <description>Mamba reduces toxic order-fill cost more than GRU, Transformer, or GRU-Transformer in live limit-order backtests.</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.12087</guid>
+  </item>
+  <item>
     <title>Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?</title>
     <link>https://arxiv.org/abs/2612.10511</link>
     <description>Frontier models score below 40 on practitioner financial hard gates even with detailed playbooks.</description>
