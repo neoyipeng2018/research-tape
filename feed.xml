@@ -6,6 +6,34 @@
   <description>A daily AI-in-finance research tape: arXiv and SSRN, six items or fewer.</description>
   <language>en</language>
   <item>
+    <title>Can AI Read the News? A Reasoning Model Spots the Stocks to Avoid</title>
+    <link>https://www.ssrn.com/abstract=7801838</link>
+    <description>o3&#x27;s predicted probabilities identify news-driven stocks that underperform, with bottom-decile avoidance generating significant alpha.</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7801838</guid>
+  </item>
+  <item>
+    <title>FINCH 2.0: Knowing When Not to Answer in Conversational Financial Text-to-SQL</title>
+    <link>https://arxiv.org/abs/2612.14463</link>
+    <description>Open-weight financial text-to-SQL models refuse bad questions but rarely ask for clarification, underperforming simple always-answering baselines.</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.14463</guid>
+  </item>
+  <item>
+    <title>When Does Hindsight Supervision Help Commodity Futures Forecasting? Evidence from Matched Neural Controls, Latent Factor Audits, and Signal-to-Noise Transitions</title>
+    <link>https://arxiv.org/abs/2612.14486</link>
+    <description>Persistence forecasts dominate hindsight-supervised neural commodity forecasters across historical and transfer markets.</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.14486</guid>
+  </item>
+  <item>
+    <title>Towards Training Compact Encoders on Large Language Model Annotated Labels to Check Disclosures in Financial Reports</title>
+    <link>https://arxiv.org/abs/2612.14819</link>
+    <description>Supervised contrastive training with hard negatives lets compact encoders match German financial disclosure duties at near-perfect sensitivity.</description>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.14819</guid>
+  </item>
+  <item>
     <title>Intraday Characteristics and the Cross-Section of Intraday Stock Returns</title>
     <link>https://www.ssrn.com/abstract=7758639</link>
     <description>Gradient-boosted trees beat linear models with a 1.12% out-of-sample R2 on five-minute returns.</description>

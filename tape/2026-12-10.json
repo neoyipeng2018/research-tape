@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-10",
+ "scanned": 27,
+ "lanes": [
+  "arXiv",
+  "SSRN"
+ ],
+ "items": [
+  {
+   "key": "10.2139/ssrn.7801838",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7801838",
+   "title": "Can AI Read the News? A Reasoning Model Spots the Stocks to Avoid",
+   "claim": "o3's predicted probabilities identify news-driven stocks that underperform, with bottom-decile avoidance generating significant alpha."
+  },
+  {
+   "key": "2612.14463",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.14463",
+   "title": "FINCH 2.0: Knowing When Not to Answer in Conversational Financial Text-to-SQL",
+   "claim": "Open-weight financial text-to-SQL models refuse bad questions but rarely ask for clarification, underperforming simple always-answering baselines."
+  },
+  {
+   "key": "2612.14486",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.14486",
+   "title": "When Does Hindsight Supervision Help Commodity Futures Forecasting? Evidence from Matched Neural Controls, Latent Factor Audits, and Signal-to-Noise Transitions",
+   "claim": "Persistence forecasts dominate hindsight-supervised neural commodity forecasters across historical and transfer markets."
+  },
+  {
+   "key": "2612.14819",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.14819",
+   "title": "Towards Training Compact Encoders on Large Language Model Annotated Labels to Check Disclosures in Financial Reports",
+   "claim": "Supervised contrastive training with hard negatives lets compact encoders match German financial disclosure duties at near-perfect sensitivity."
+  }
+ ]
+}

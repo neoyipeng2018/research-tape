@@ -1,0 +1,272 @@
+[
+ {
+  "key": "10.2139/ssrn.7801838",
+  "source": "SSRN",
+  "title": "Can AI Read the News? A Reasoning Model Spots the Stocks to Avoid",
+  "abstract": "Each morning I give OpenAI's o3 yesterday's Reuters stories on each US stock in the news, one at a time, and ask for the probability that it rises over six horizons to one year. All 565 decision days (August 2024 to October 2026) postdate its training cutoff. The probabilities predict excess returns at every horizon, and the bottom decile does the work: it loses 0.36% more than the average news stock that day (t = 4.7), while the top decile barely beats it. The one-day decile long–short portfolio has a six-factor alpha of 111% a year before costs (t = 4.0). The bottom decile is mostly earnings misses and share offerings announced after the close; they open lower, then keep falling. The effect survives controls for the opening gap, persists after o3's release, and is concentrated in small, low-priced stocks. o3 is a good judge of which stocks in the news to avoid.",
+  "link": "https://www.ssrn.com/abstract=7801838",
+  "score": 8,
+  "why": "Post-cutoff o3 news-to-returns OOS evidence.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.14463",
+  "source": "arXiv",
+  "title": "FINCH 2.0: Knowing When Not to Answer in Conversational Financial Text-to-SQL",
+  "abstract": "Large language models perform well on single-turn text-to-SQL but degrade on multi-turn, ambiguous, or analytically complex questions. Existing benchmarks test these capabilities separately, and none combines a per-turn decision to answer, ask for clarification, or refuse with compound queries and adversarial variants of the same turns. We address this gap in finance. A seeded planner fixes each conversation's structure over 43 protocols in six series before an LLM writes any text, yielding FINCH 2.0: 16 databases in 7 financial verticals, with 469 tables, 3,674 columns, 13,024 conversations, and 176,860 turns, of which 158,118 are answerable question-SQL pairs. Automated checks validate every turn, and seven domain experts rate 86.0% of 1,287 sampled turns fully correct (95.7% in the test split). On a 2,400-conversation test split, three open-weight models refuse unanswerable questions reliably (recall 89.5-95.3%) but ask on only 34.9-57.7% of turns that need clarification; all fall below the 94.0% Action Accuracy of always answering; on turns a text-only classifier misjudges, ASK recall drops to 20.1-48.8%. SQL quality falls from 0.53-0.57 on easy queries to 0.28-0.33 on hard ones.",
+  "link": "https://arxiv.org/abs/2612.14463",
+  "score": 8,
+  "why": "Financial text-to-SQL benchmark with refusal.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.14486",
+  "source": "arXiv",
+  "title": "When Does Hindsight Supervision Help Commodity Futures Forecasting? Evidence from Matched Neural Controls, Latent Factor Audits, and Signal-to-Noise Transitions",
+  "abstract": "Training a neural forecaster with a hindsight teacher -- refining a sparse latent code from realized future targets while an amortized encoder predicts it from history -- instantiates privileged-information learning in time series. We test whether this improves deployed commodity futures forecasts or yields valid latent factors across 15 public daily futures markets (2007-2026; 3 development, 12 transfer) using purged splits, matched direct controls, and exact diagnostics. On copper, WTI, and gold, revealing targets cuts reconstruction RMSE by 67.6-74.8% (within 1.22-1.47% of the convex optimum). At deployment, matched direct supervision beats the compact teacher in 8/9 historical cells, persistence beats both in all 18 historical and 2026 cells, and zeroing the code lowers error in 7/9 historical and 9/9 later cells. Benchmark choices reverse rankings: the teacher beats joint-channel patch attention in 9/9 cells but loses to channel-independent patches in 9/9, and expanding the Ridge grid flips wins from 4/9 to 0/9. Factor audits fail out of sample (axis r=0.166-0.189; WTI inventory r=0.079, [-0.033, 0.191]; sign flips across refits). Across 12 transfer markets (756 fits), a +0.25% edge vanishes under shrinkage (-0.004%), trailing persistence by 6.16%. In a 421,075-parameter dual-LSTM, a +22.22% WTI gain flips to -4.71% under amplitude matching; joint calibration leaves +8.30% in WTI but -0.31% across 216 transfer fits. On 5,472 protected 2026 outcomes, a pooled model (+0.19% excess RMSE) and Chronos-Bolt-Tiny (+8.22%) trail persistence, and Hansen's MCS eliminates both compact arms and Chronos-Bolt-Tiny (p=0.0070). A synthetic experiment reconciles these results via SNR reversal below R^2_true approx 0.01 and parallel-bypass starvation alongside a 75-89% oracle mirage.",
+  "link": "https://arxiv.org/abs/2612.14486",
+  "score": 7,
+  "why": "Null hindsight-supervision result in futures.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.14819",
+  "source": "arXiv",
+  "title": "Towards Training Compact Encoders on Large Language Model Annotated Labels to Check Disclosures in Financial Reports",
+  "abstract": "When auditors review the notes to a German annual financial statement, they check each statutory disclosure duty of the Commercial Code (HGB) against the text of the report. We describe a pipeline that uses large language models (LLMs) offline, to write the list of duties and to label which report elements satisfy which duty, and then trains a compact sentence encoder that does the matching at inference time without any LLM calls. From the third book of the HGB we derive a 646-item checklist through LLM generation, validation and cross-model review. GPT-4.1 then labels 23,225 elements from 65,221 parsed Bundesanzeiger paragraphs and tables against the 101 notes-related duties, separating complete (strong) from partial (weak) matches. On this data we compare ten multilingual encoders under a common protocol. Untuned encoders do worse than a constant prediction of the five most frequent duties. TSDAE pretraining with a GPT-2 decoder raises every encoder above that baseline, and supervised contrastive training with two or three retrieved hard negatives brings Sensitivity@5 to 0.98--0.99. Synthetic paragraphs generated from the duty combinations seen in real data trail real data by 0.053 on average when weak labels are included, but by only 0.015 when training and evaluation use strong labels",
+  "link": "https://arxiv.org/abs/2612.14819",
+  "score": 7,
+  "why": "LLM-labeled disclosure checker with compact encoder.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.14298",
+  "source": "arXiv",
+  "title": "Understanding Stablecoin Depegging through Role-Aware Fund Flow Analysis",
+  "abstract": "Stablecoins support trading and settlement on blockchains, yet can lose their pegs during periods of stress. While price deviations reveal this instability, the fund movements preceding depegging remain poorly understood. We propose a role-aware measurement framework that examines fund flows involving exchanges and issuers based on participants' prior transfer activity. The resulting flow and activity measures are compared against recent historical baselines. We apply this framework to 45,996,223 USDT and USDC transfer events above minimum value thresholds on Ethereum from May 2022 to June 2023, covering USDT stress during the TerraUSD collapse and USDC depegging following the Silicon Valley Bank failure. Both episodes exhibited heightened transfer activity despite opposite exchange net flow directions. Large-transfer and unidentified-transfer count anomalies were more frequent before depegging than outside event windows. Participant-level analysis revealed offsetting exchange flows and identified established whales as the dominant contributors to issuer-directed net inflows across both episodes. Overlap analysis further showed that some aggregate and role-specific measures captured largely the same anomalous activity. These findings provide a more interpretable view of emerging stablecoin stress through role-aware fund flow analysis.",
+  "link": "https://arxiv.org/abs/2612.14298",
+  "score": 6,
+  "why": "On-chain stablecoin flow de-peg measurement.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7766858",
+  "source": "SSRN",
+  "title": "How Do Corporate Narratives Enter Stock Prices? Evidence from AI Category Comovement and Thematic Repricing",
+  "abstract": "We identify AI disclosure (Talk) at the sentence level in the annual reports of Chinese A-share listed firms, measure actual AI activity (Walk) with AI patents, AI job postings, and R&D personnel input, and measure Excess AI Talk (ExTalk) as the part of Talk that cannot be explained by Walk and firm characteristics. We use these measures to examine how corporate narratives affect stocks' category membership and pricing. Our empirical analysis shows that stocks with higher ExTalk exhibit stronger return comovement with the AI category, and this comovement is not accompanied by earnings comovement. After the release of ChatGPT, a one-standarddeviation increase in pre-shock ExTalk corresponds to 0.26 percentage points higher monthly returns. This repricing does not take the form of a stable average premium, and the stock price response to earnings does not strengthen with ExTalk. The evidence indicates that Excess AI Talk is linked mainly to stocks' category membership and thematic exposure rather than conveying fundamental information.",
+  "link": "https://www.ssrn.com/abstract=7766858",
+  "score": 5,
+  "why": "Chinese AI-talk stock comovement, single market.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.14020",
+  "source": "arXiv",
+  "title": "Semantic Dispersion in Earnings Conference Calls and Stock Market Reactions",
+  "abstract": "Earnings conference calls are an important channel through which firms can reduce information asymmetry between managers and investors. However, managers may not always use these calls to provide a clear and transparent representation of the firm's current situation, particularly when disclosing unfavorable news. In this context, not only the content of the information disclosed matters, but also the way in which such information is communicated to the market. Ambiguous or opaque messages may impair investors' ability to correctly interpret the underlying information. In this paper, we examine the relationship between semantic dispersion in earnings conference calls and subsequent cumulative abnormal stock returns over 1, 30, and 60 trading-day horizons. Semantic dispersion is measured using cosine similarity across sentences within each call. We find that higher levels of semantic dispersion predict lower cumulative abnormal stock returns over the subsequent 30 trading days.",
+  "link": "https://arxiv.org/abs/2612.14020",
+  "score": 5,
+  "why": "Earnings-call semantic dispersion vs returns.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.14586",
+  "source": "arXiv",
+  "title": "Portfolio Risk Measurement and Optimization Based on Gaussian Mixture Models",
+  "abstract": "In this paper, we propose a joint input modeling and computation approach in risk measurement and portfolio optimization. We propose to use the Gaussian mixture model (GMM) to learn the randomness of the asset returns. We show that under GMM, the moments, the conditional value-at-risk (CVaR) and the entropic risk measure (ERM) have analytical structures. Based on the structures, we study how to reduce the stochastic problems to deterministic ones for risk measurement and portfolio optimization. We build interesting connection between using Gaussian kernel density as input distribution and imposing $l_2$ regularization in portfolio optimization models. We also relate the results to the well known CVaR approximation and Bernstein approximation of chance constrained programs. We test our approach via a number of numerical experiments.",
+  "link": "https://arxiv.org/abs/2612.14586",
+  "score": 5,
+  "why": "GMM portfolio risk, numerical experiments only.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7764221",
+  "source": "SSRN",
+  "title": "Analytical Compatibility and Investment Belief Revision",
+  "abstract": "We study how analytical compatibility with one's information environment relates to belief revision under disagreement. We examine 50,754 stock discussion entries using nearly four million LLM-classified messages. Among initially dissenting entrants, a late view matching the pre-entry prevailing view is observed about one-third more frequently among those sharing the prevailing analytical approach (fundamental or technical) when market-relative returns contradict their initial views. Frequencies are similar under confirming feedback. Much of this pattern reflects opposite views accompanied by the initial reasoning style. More frequent revision is not accompanied by clear evidence of better alignment with subsequent returns.",
+  "link": "https://www.ssrn.com/abstract=7764221",
+  "score": 4,
+  "why": "LLM-classified chat; revision fails to improve returns",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7772558",
+  "source": "SSRN",
+  "title": "Do Firm AI Capabilities Improve Accounting Comparability?",
+  "abstract": "We examine whether firms' artificial intelligence (AI) capability improves their accounting comparability. Using Google's November 2015 open-source release of TensorFlow as a plausibly exogenous shock to the value of pre-existing AI capability, we find that U.S. firms with greater pre-release exposure to AI, measured by the share of their 2014 job postings requiring AI skills, experience larger increases in accounting comparability relative to firms with lower pre-release exposure to AI. The effect is stronger for mature firms with limited growth options and firms with weaker managerial risk-taking incentives. Mediation tests suggest that the relationship between AI capability and accounting comparability is at least partly driven by improved financial reporting as captured by accruals quality. The results show that the technology firms use to produce accounting information affects how similarly they report, with implications for investors, analysts, and standard setters, who rely on comparable information.",
+  "link": "https://www.ssrn.com/abstract=7772558",
+  "score": 4,
+  "why": "AI jobs and accounting comparability, not LLM text",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7764839",
+  "source": "SSRN",
+  "title": "Explainable Artificial Intelligence for Startup Screening and Simulated Capital Allocation in South Asia",
+  "abstract": "The inequality of knowledge, deficient financial data, and inconsistent documentation hinder the prediction of early-stage investment in young entrepreneurial ecosystems. The project analyzes if apparent venture traits predict reported external finance, are generalizable across nations, and improve simulated selection using explainable machine learning in South Asia. We evaluate regularized logistic regression, Random Forest, and XGBoost with repeated stratified and leave-one-country-out cross-validation, SHAP attributions, and top-30% simulated selection on 53 Bangladeshi companies. We evaluate 188 startups (2010-2023) from Bangladesh (89), India (58), and Pakistan (41), including 129 with disclosed funding and 59 without. Neutral features exhibit poor pooling discrimination (AUC 0.58-0.65) and inconsistent cross-national transfer without sector characteristics, with held-out India performing near to random (0.44-0.57) relative to Bangladesh (0.58-0.64) and Pakistan (0.69-0.73). When sector and business-model variables are included, the pooled AUC increases to 0.83-0.85 (sector-only 0.84-0.86), but these improvements are heavily confounded by source-dependent sampling discrepancies, rather than demonstrating superior investment screening efficacy. Nonlinear models are not statistically significantly better than logistic regression (paired differences from-0.01 to +0.07; all 95% confidence intervals include zero). In the Bangladeshi subsample, founder education is positively associated with reported investment (odds ratio 2.19 per standard deviation), but serial entrepreneurship adds little and additional predictive power is questionable. When removing the STEM-founder indicator to resolve complete-case sampling separation, founder attributes add only +0.026 to +0.041 in AUC over venture controls (confidence intervals spanning zero), confirming that the apparent founder signaling gain is an artifact of directory provenance. SHAP-filtered and unfiltered XGBoost obtain simulated funding hit rates of 0.87 in the full specification, but this advantage disappears when country-year macro variables (GDP growth and inflation) are removed, dropping to 0.80 and matching prestige heuristics and logistic regression. Crucially, at the pre-specified threshold of 0.40, the SHAP filter proved nearly inert-altering only 1 out of 300 selections across 20 iterations-meaning that firm-level bootstrap intervals across the 53 Bangladeshi firms confirm the filtering mechanism is essentially uninformative regarding XAI-driven selection efficacy. The study underlines the sensitivity of sampling design, the fragility between countries, and the tension between explainability and decision-support benefits, distinguishing between revealed funding and confirmed financing, and venture success and investment returns.",
+  "link": "https://www.ssrn.com/abstract=7764839",
+  "score": 3,
+  "why": "South Asia startup screening; tiny simulated sample",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7768098",
+  "source": "SSRN",
+  "title": "Horses for Courses: Equity Research in the Age of AI",
+  "abstract": "Equity research analysts now have access to AI tools, but the evidence does not support leaving the generation of entire equity research to AI. This paper argues that humans and AI can produce better equity research by working together. It makes this argument in two ways. The first is \"horses for courses\": tools, metrics, and valuation methods should fit the task and the business instead of being used in the same way for every case. The second concerns the limits of AI: its output can be similar across reports and, in some situations, cautious about losses. This may cause it to understate turnaround and expansion stories that require human judgment. The paper explains three practical ways to bring these ideas together: a Markdown record, a SKILL.md instruction file, and a staged workflow. It also outlines a randomized study that could test the argument. The paper is conceptual: the study has been proposed but not conducted, and the paper makes no claim of investment outperformance.",
+  "link": "https://www.ssrn.com/abstract=7768098",
+  "score": 3,
+  "why": "Conceptual human-AI equity research, no results.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7770960",
+  "source": "SSRN",
+  "title": "Inflation Forecasting in Turbulent Times: Combining DSGE Models and Machine Learning",
+  "abstract": "Recent inflation episodes have highlighted the difficulty of forecasting in environments characterized by large shocks, structural change, and statedependent dynamics. This paper combines an estimated Markov-switching DSGE model with machine learning to forecast U.S. inflation. Simulated histories generated from the model of Bianchi and Ilut (2017) provide a training sample in which monetary-fiscal policy regimes and shock volatility alter the propagation of macroeconomic disturbances. Machine-learning models are trained exclusively on these simulated histories and subsequently transferred to U.S. data to produce direct forecasts at horizons of three to twelve months. Forecast performance is evaluated against empirical, structural, and institutional benchmarks, including the generating DSGE model itself. Machine learning achieves the lowest pseudo-out-of-sample RMSE at all four horizons, with gains relative to the generating model statistically significant at most horizons. Its relative performance strengthens during the COVID-19 shock and remains competitive during the subsequent inflation surge, when historical forecasting relationships were generally unstable.",
+  "link": "https://www.ssrn.com/abstract=7770960",
+  "score": 3,
+  "why": "DSGE-plus-ML US inflation forecasting.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.13894",
+  "source": "arXiv",
+  "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+  "abstract": "As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that currently require human oversight, improved capability does not override two fundamental principles: (1) human practitioners remain accountable for the correctness of the final artifact, and (2) justified confidence in a system requires genuine comprehension of it. Yet the volume and speed of agent-generated code make thorough human review prohibitively slow, and short-term financial and academic incentives do little to reward the effort. To begin addressing this gap, we present git-signoff, a harness-agnostic protocol that inverts the review relationship, requiring the reviewer to demonstrate what changed and why. Prior to merging, the agent interviews the human across four fixed axes: mechanics and intent, trade-offs and edge cases, boundary conditions and failure loudness, and ownership. If all axes are passed, the agent creates a Git Signoff Attestation (GSA): an empty, optionally signed commit mirrored into refs/notes/signoff. Its trailers bind the reviewed commit and tree, a transcript digest (when available), interviewer metadata (harness, model, and profile), the confirmed reviewer identity, and the trade-offs and risks the human accepted. We report deployment observations from a scientific analysis repository and state what attestation commits do and do not prove.",
+  "link": "https://arxiv.org/abs/2612.13894",
+  "score": 3,
+  "why": "Agent code-review protocol; not finance-specific",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.14213",
+  "source": "arXiv",
+  "title": "TESS: Template-Enhanced Speculative Sampling for High-Performance LLM Inference",
+  "abstract": "The autoregressive decoding process of large language models leads to high costs and slow inference speeds. Speculative sampling is a common way to speed up these models, but many current methods require training a separate draft model and using extra GPU memory. These requirements make it hard to quickly deploy models in many specific industries. In this paper, we propose TESS (Template-Enhanced Speculative Sampling), an approach that speeds up inference without any extra training or memory overhead. We observed that in many fields, such as finance and medicine, a large portion of the output is fixed and follows a specific template. TESS uses these fixed sections as draft tokens and verifies them in a single forward pass with the target model. Additionally, its matching-based design naturally provides users with the flexibility to define custom suggested tokens, extending acceleration to partially predictable outputs. We implemented TESS within the vLLM engine to provide a simple solution that works alongside existing tools. Experiments on Llama-3.1, DeepSeek R1, and Qwen3 show that TESS achieves a speedup of 1.1x to 4.6x. The acceleration improves as the template contains more fixed content. On general benchmarks like SOB, TESS provides a basic speed increase of about 50\\%. In cases with a low ratio of fixed content, TESS is not as fast as EAGLE-3, but it still maintains a close level of performance. However, as the number of fixed fields increases, TESS significantly outperforms EAGLE-3. This makes our approach a low-cost and useful tool for improving model speed in production environments.",
+  "link": "https://arxiv.org/abs/2612.14213",
+  "score": 3,
+  "why": "Generic LLM speculative sampling, finance mentioned.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7763838",
+  "source": "SSRN",
+  "title": "From Statistical Predictability to Investable Returns: A Source-auditable Critical Review of Pakistan Stock Exchange Research (2000-2026)",
+  "abstract": "This source-auditable critical review evaluates empirical research on market efficiency, calendar anomalies, cross-sectional factor pricing, return forecasting, and simulated trading at the Pakistan Stock Exchange (PSX, formerly Karachi Stock Exchange) from 2000 through October 2026. Rather than pooling heterogeneous statistical tests into a binary efficiency verdict, we reconstruct the working literature archive (311 cataloged entries; 238 unique reconstructible studies on disk-comprising 187 archived multi-page PDFs, 2 recovered publisher PDFs, and 49 catalog-only records-alongside 73 unpreserved historical records of unknown relevance) and screen 206 eligible studies (146 Core returnevidence studies and 60 Contextual studies). Empirical claims are classified across a Four-Stage Evidence Ladder: explanatory association (Stage A), chronological out-of-sample forecasting (Stage B), costed portfolio simulation (Stage C), and independent replication (Stage D). Separating Internal Methodological Validity (conditional on each study's stated objective), Investment Relevance, and Verification Confidence (V1-V6) across a deterministic five-state rubric, we audit 55 full-text Core studies (28 Core exemplars + 27 additional audited studies) while marking 91 uninspected Core records (V1-V2) as Not assessed. Within the 55 audited Core studies, internal validity yields 2 Low risk (both descriptive weak-form efficiency tests), 36 Moderate risk (including historical factorpricing and accuracy-only studies not penalized for omitting trading rules), and 17 High risk; across the 55 audited Core studies, 3 pass joint-hypothesis (GRS) testing while 0 pass formal multiple-hypothesis correction or backtest-overfitting control, and zero are conclusively verified as leak-free Stage B out-of-sample or Stage C costed-simulation evidence at Low risk. Source-table audits document 18 discrepancies across 14 distinct studies (7 confirmed source-reporting errors, 6 unresolved methodological concerns, 4 review-stage corrections, and 1 source-access limitation). We conclude that statistical predictability in PSX studies does not establish generalizable net-of-cost investment profits and propose a binding disclosure, timing, and execution-cost standard grounded in PSX's 2026 T+1 settlement and 10% circuit-breaker microstructure. AI-Use Disclosure: Large-language-model and automated Python parsing tools were used to assist with PDF text extraction, bibliographic metadata normalization, table-to-prose arithmetic cross-checks, and manuscript copyediting; all screening decisions, methodological appraisals, source-discrepancy verifications, and interpretive conclusions were human-directed and verified against original source documents.",
+  "link": "https://www.ssrn.com/abstract=7763838",
+  "score": 2,
+  "why": "Single-country stock-exchange literature survey.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7765098",
+  "source": "SSRN",
+  "title": "Thermodynamic Active Risk Management: Managing Non-linear Tail Risks in AI-enabled Complex Organisations",
+  "abstract": "Risk Management still largely treats risk as linear, static and controllable through registers and periodic testing. This paper proposes a different view: keeping an organisation in order has a continuing cost. Complexity, change and cultural misalignment consume capacity as systemic heat, leaving less for the simplification and repair that hold complexity and latent fragility in check. The paper connects complexity science and the safety research of Perrow and Reason through this organisational energy budget, and distinguishes the complexity a firm faces from the complicatedness it creates. A simple, uncalibrated dynamic model shows that the loop can produce a tipping point, after which removing the original pressure may not restore stability, and that later intervention costs more. AI can accelerate the loop and act within the failure chain. It can also raise the pruning floor, although the benefit depends on verification cost, the structure AI adds and the capacity reserved to sustain it. Five historical cases illustrate parts of the mechanism without testing it. The paper sets out a governance framework, relates it to the EU AI Act, DORA and the BCBS Principles for Operational Resilience, and offers board messages on change, culture and complexity. It identifies culture feedback loops as the next modelling step and proposes an empirical research path.",
+  "link": "https://www.ssrn.com/abstract=7765098",
+  "score": 2,
+  "why": "Conceptual organizational risk, uncalibrated, no data.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7766121",
+  "source": "SSRN",
+  "title": "The Numbers Were Correct. The Decision Was Wrong. Teaching Financial Judgment across Finance and Economics under the Aden Effect",
+  "abstract": "When a finance student earns full marks for verifying a calculation, the mark is evidence that the calculation was verified. This paper asks how much more lecturers believe such a mark means, and how that belief can be tested. It opens with a cross-border tuition payment in which an AI comparison of two transfer channels is accurate for the question it answers, two students add correct financial and economic analysis, and the recommended channel still cannot credit the payment by the deadline. Drawing on the Aden Effect framework, the paper argues that the difficulty is not that analysts are unaware that feasibility precedes ranking, but that no participant owns the question of feasibility when the relevant facts are divided between a student, a payment provider, a university office and an AI-generated comparison. It proposes a criterion for financial judgment under these conditions: whether a learner can tell when new evidence changes the numbers, when it changes which, options exist, and when it changes nothing, and can then decide whether the change alters the decision. The paper develops a teaching design in which mixed finance and economics pairs, given equal time with comparison pairs, are required to name an assumption on which a partner's advice depends; an individual assessment, one week later, in which each student faces five short hedging decisions that require both revising and holding; and a factorial design whose interaction term tests the distinctive claim that structured challenge is worth more across disciplines than within one. The paper is conceptual. It specifies in advance the results that would count against it, and it supplies a complete teaching pack, answer key and marked scripts so that other lecturers can run the design.",
+  "link": "https://www.ssrn.com/abstract=7766121",
+  "score": 2,
+  "why": "Pedagogical judgment framework, no data or code.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7771020",
+  "source": "SSRN",
+  "title": "Neutral Network Decision Support Systems for Strategic CSR Fund Allocation in MSMEs",
+  "abstract": "Purpose - The study uses Corporate social responsibility organisational, operational and financial challenges faced by Micro, small, and medium sized enterprise due to lack of directional with long-term strategic sourcing for improvised procedures using artificial neutral network for decision -support system (DSS) to maximize strategic CSR budget allocation within MSME’s. Research Design/ Methodology -Experimental validation demonstrated ANN-based improved resource allocation in their enterprise which enhances the stakeholder satisfaction on strategic investment when compared to traditional linear allocation. CSR outcome data is often a synthetic data using causal methods to the fairness and bias in the rural and urban industries. By inculcating the fairness – aware model for the utilization of the CSR allocation. Where adopting initiative for subsidies changes the outcomes for economic upliftment of environmental commitment. Objectives -The study objective is to know the neural -guided optimization. Multi -perception allocation to know the primary desirability bias through data-driven system for ESG towards sustainable developmental goals and to identify the key factors such financial ,social, regional and governance indicators to know the effectiveness of CSR funding in MSME’s to develop a neural network model which predicts its impact as a outcomes using MICMAC analysis. A PRISMA-guided systematic review with a narrative a thematic synthesis in more realistic. Findings – Corporate Social Responsibility influences the environmental sustainability of MSMEs through observational by providing formal finance through guarantee systems for poorly administered financial Infrastructure. Practical Implications – MSMEs learn by formalization , Udyam registration, and green Management practices which encourages better data on woman -led enterprises and SHG’s that informal network. By implementing government policy MSMEs can get support from the bodies of clustered development agencies through CGTMSE and SIDBI state MSME to prioritize the one district one product (ODOP) which determines the short-term and long term financial survival of business enterprise of UN Sustainability goals of 8,9,and 12.",
+  "link": "https://www.ssrn.com/abstract=7771020",
+  "score": 2,
+  "why": "Synthetic CSR allocation, off-topic.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7346820",
+  "source": "SSRN",
+  "title": "Artificial Intelligence, Corporate Governance, and Systemic Risk: Legal Regulation of Algorithmic Capital Markets",
+  "abstract": "This article examines a structural mismatch between the temporal assumptions embedded in corporate fiduciary oversight doctrine and the operational tempo of algorithmic systems now used to allocate capital, execute trades, and manage liquidity inside regulated financial institutions. Delaware's duty-of-oversight jurisprudence, together with its sectoral analogues in securities and markets regulation, presupposes that a board can discharge its monitoring function through periodic, retrospective review. Autonomous trading and capital-allocation systems operate continuously, adjust their own parameters within pre-authorized bounds, and can materially alter a firm's risk profile within intervals shorter than any realistic review cycle. Using comparative doctrinal analysis across the United States, the European Union, the United Kingdom, and Brazil, the article argues that this \"supervisory desynchronization\" is not addressed by existing information-systems-based oversight standards, which ask whether a board received adequate reports but not whether the interval between report and effect remains compatible with a duty that is retrospective in structure. The article operationalizes this diagnosis as an Oversight Desynchronization Ratio and grounds it in the documented enforcement record of the 2012 Knight Capital incident, where a periodic SEC-mandated self-assessment and CEO certification process was later found not to have tested the failure mode that produced roughly $460 million in losses within forty-five minutes. It further shows that the European Union's emerging model-level systemic-risk regime for general-purpose artificial intelligence operates on a supervisory track separate from sectoral market-conduct regulation, compounding the desynchronization problem. The article proposes the Temporal Oversight Continuity Standard, requiring latency-tiered disclosure, board-level audit of algorithmic drift, and periodic re-ratification of delegated authority, and states explicit falsifiability criteria and limitations for that proposal. It concludes that corporate law's capacity to internalize systemic risk depends less on the sufficiency of information reaching the board than on whether the temporal architecture of oversight duties still matches the systems it purports to supervise.",
+  "link": "https://www.ssrn.com/abstract=7346820",
+  "score": 1,
+  "why": "Legal doctrine, no ML or finance implementation.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7764878",
+  "source": "SSRN",
+  "title": "Plain Power: AI, Communication and Participation in Pakistan's Electricity Market Transition",
+  "abstract": "Pakistan is moving from a single-buyer electricity system to a competitive wholesale market. The Competitive Trading Bilateral Contract Market (CTBCM) began commercial operations on 22 January 2026, and the first wheeling auction opened in September 2026. The National Transmission and Despatch Company has been restructured into three entities, with system and market operation now held by the Independent System and Market Operator (ISMO). Most commentary on this transition focuses on prices, stranded costs and transmission constraints. This paper argues that a second condition is just as decisive: whether the people and institutions affected can understand the market well enough to act in it. A market whose rules are legible only to a small circle of specialists will not deliver competition, accountability or public trust. The paper introduces the concept of the Comprehension Gap: the divide between actors who can read, interpret and act on market rules, and those who are subject to those rules without being able to follow them. It examines how artificial intelligence can narrow or widen this gap, from plain-language summaries and multilingual explainers to drafting and consistency checks in regulatory submissions. Using Pakistan's power sector as its reference point, the paper proposes the A4EAI Plain Power Framework, built on five dimensions: clarity, consistency, access, accountability and participation. It closes with recommendations for NEPRA, ISMO, the National Grid Company, the Power Division and development partners.",
+  "link": "https://www.ssrn.com/abstract=7764878",
+  "score": 1,
+  "why": "Electricity market public comprehension, off-topic.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7771541",
+  "source": "SSRN",
+  "title": "When the Consumer Is No Longer the Sole Evaluator: Defining the Domain of Dual Brand Evaluation and the Boundary Conditions of Consumer-Based Brand Equity",
+  "abstract": "Generative and agentic AI can move beyond organizing access to participate in brand evaluation. The shift lies not in systems' ability to make judgments, which intermediaries exercise, but in when algorithmic evaluation becomes embedded in the market's evaluative architecture. This challenges CBBE's consumer-centric premise without invalidating its account of value formation in consumers' minds. It distinguishes access organization from evaluative participation, identifying computational representability as an enabling but insufficient condition. High intensity of algorithmic mediation does not necessarily entail dual brand evaluation, which becomes structural when algorithmic evaluation is recurrently embedded in market processes. It identifies and delineates the domain of dual brand evaluation, specifies CBBE's boundary conditions, and proposes research on theoretical foundations, human-algorithmic evaluative interactions, competitive effects, and measurement and operationalization.",
+  "link": "https://www.ssrn.com/abstract=7771541",
+  "score": 1,
+  "why": "Brand-evaluation marketing theory; off-topic",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.13783",
+  "source": "arXiv",
+  "title": "Correlated Risk in Agentic Liability",
+  "abstract": "Insurance finances evidence from premium savings. We price claims and producer compensation jointly for a fixed covered portfolio under Knightian uncertainty. As the assessed tail narrows, the affordable unit cost of enforceable evidence falls at an inverse-logarithmic rate. Nonnegative compensation and a uniform cost-reduction bound give a linear upper bound on private production; an example attains this rate. An expected-loss threshold extends the bound to unequal means. Common-loss ambiguity exhausts the evidence budget before filling the tail. Under CARA participation, the procurement ceiling has a positive interior maximum and tends to zero at high risk aversion. A finite comparison bounds the affordable fee for enforceable delivery.",
+  "link": "https://arxiv.org/abs/2612.13783",
+  "score": 1,
+  "why": "Pure insurance liability theory.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.14238",
+  "source": "arXiv",
+  "title": "Hierarchical Rank Aggregation: A Unified Framework for Conformal Prediction",
+  "abstract": "We propose Hierarchical Rank Aggregation (HRA), a rank-based framework for multivariate conformal prediction. Classical score-based methods compress multidimensional structure into scalar summaries. This distorts geometry, reduces dimensional adaptivity, and risks covering zero-density regions. HRA instead builds valid prediction sets through layer-wise rank consensus. It applies localized discrepancy operators across sequential coordinate tiers, combining the distribution-free robustness of ordinal ranking with the geometric clarity of metric evaluations. Theoretically, HRA achieves envelope fidelity and local ordinal stability. This circumvents the rank volatility implied by Arrow's Impossibility Theorem under sample augmentation. The resulting prediction regions are decoupled, geometrically transparent hyper-rectangles. Moreover, the hierarchical design prevents over-expansion into empty domains, regardless of the discrepancy metric used. Experiments on synthetic vector distributions, functional trajectories, and satellite remote sensing benchmarks show that HRA produces compact, adaptive prediction sets with exact finite-sample coverage.",
+  "link": "https://arxiv.org/abs/2612.14238",
+  "score": 1,
+  "why": "Pure conformal-prediction rank theory",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.14872",
+  "source": "arXiv",
+  "title": "Poisson optimal stopping and its high-intensity limit",
+  "abstract": "We study optimal stopping for a Hunt process when stopping is restricted to the arrival times of an independent Poisson process, together with its high-intensity limit in which the Poisson arrival rate diverges. Our approach requires only resolvent integrability of the running and terminal rewards, and uses neither generator equations nor smooth fit. First, for a given Poisson arrival rate, we show that the optimal value is the unique fixed point, in a natural function class, of the Poisson optional stopping times (POST) operator, defined through the resolvent. The fixed point also yields an optimal policy among all history-dependent and randomized policies: stop at the first Poisson arrival for which the state lies in the stopping set. Second, as the arrival rate tends to infinity, the Poisson values increase to the high-intensity limit, which we characterize as the least function whose difference from the value of continuing forever is supermedian, allowing for infinite values, and which majorizes the terminal reward up to resolvent-null sets, that is, sets in which the process spends no time. Finally, we show that the high-intensity limit equals the value of the classical (unrestricted) stopping problem if and only if the high-intensity limit majorizes the terminal reward pointwise. A sufficient condition for this is Poisson lower semicontinuity of the reduced reward, a new regularity condition that can hold even when classical conditions such as lower semicontinuity and Shiryaev's small-time condition fail. When the classical value is finite, any of these regularity conditions also yields a generalized Dynkin least-excessive-majorant characterization with a running reward. Together, these results provide a unified theory of Poisson optimal stopping and its high-intensity limit.",
+  "link": "https://arxiv.org/abs/2612.14872",
+  "score": 1,
+  "why": "Pure optimal stopping theory.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.15085",
+  "source": "arXiv",
+  "title": "An Axiomatic Characterization of Risk in Markov Decision Processes",
+  "abstract": "In Markov decision processes (MDPs), the standard goal is to determine a policy that minimizes the expected cost or maximizes the expected reward. Policies based on optimizing expectation are not risk-averse, calling for the use of risk measures. However, it is unclear which of the many available risk measures are suitable for MDPs, as they originate in financial risk management, behavioural economics, or decision theory. Hence, there is a need for a systematic, precise, and concise logical characterization of risk measures for MDPs. The choice of risk measure is usually justified by referring to axioms -- mathematical properties a risk measure should satisfy -- from its original field. Thus, we evaluate 21 axioms regarding their applicability to MDPs, show that 5 popular axioms from finance do not meaningfully transfer to sequential decision making, and classify each axiom as convincing, optional, or unsuitable. Further, we determine for 8 risk measures which of these 21 axioms they satisfy, compiling known results and providing rigorous proofs for combinations not covered by prior work. From this comprehensive axiomatic characterization, we derive actionable recommendations: Entropic risk is most suitable for MDPs, as it satisfies all convincing axioms. In contrast, the other risk measures should only be used when taking their axiomatic shortcomings into account, for example through multi-objective combinations.",
+  "link": "https://arxiv.org/abs/2612.15085",
+  "score": 1,
+  "why": "Pure MDP risk-axiom theory",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.15159",
+  "source": "arXiv",
+  "title": "Fairness in Cooperative Coevolution: Ownership, Order, and Share",
+  "abstract": "Many complex optimization problems decompose into coupled subproblems, and cooperative coevolution (CC) exploits this structure through decomposition and resource allocation. Contribution-based CC favors subproblems with high recent gains, although recent gain may underestimate delayed value that can disappear before it becomes observable. We use fairness in CC as an opportunity-protection principle with three dimensions: ownership, order, and share. On a constructed pseudo-Boolean family under blockwise single-bit local search with neutral acceptance, we show that self-ownership of a critical shared variable creates a scheduler-independent lock-in risk; topological victim-first sequencing protects acyclic cross-ownership under the stated defense and completion conditions; and, for the standard last-batch estimator and the broader score-dominance class analyzed, contribution-greedy scheduling requires $2^{Ω(n^{2/5})}$ evaluations, whereas a minimum-service scheduler reaches the optimum in $Θ(n\\ln n)$ evaluations with high probability using an asymptotically vanishing protected share. Controlled experiments match the predicted mechanisms. On 186 public maximum-weight independent set instances, an order-aware portfolio scheduler improves the median objective by 1.14% over full-budget contribution-greedy. A case study on a large language model (LLM)-based multi-agent system further shows that minimum-service protection improves held-out performance over recent-gain allocation.",
+  "link": "https://arxiv.org/abs/2612.15159",
+  "score": 1,
+  "why": "Pure coevolution fairness theory.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ }
+]
