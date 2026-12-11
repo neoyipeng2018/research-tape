@@ -6,6 +6,48 @@
   <description>A daily AI-in-finance research tape: arXiv and SSRN, six items or fewer.</description>
   <language>en</language>
   <item>
+    <title>Look-Ahead Bias in Large Language Models: Evidence from Venture Capital Valuations</title>
+    <link>https://www.ssrn.com/abstract=7774249</link>
+    <description>Claude Opus 5.5 prices recalled venture rounds within five percent of true valuation for eighty percent of rounds.</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7774249</guid>
+  </item>
+  <item>
+    <title>Are Off-the-Shelf PII Detectors Enough for Banking Chatbots? A Reproducible Benchmark on Financial Customer Queries</title>
+    <link>https://www.ssrn.com/abstract=7771738</link>
+    <description>Default Presidio leaks personally identifiable information in 26.8% of affected banking queries despite 85.2% F1.</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7771738</guid>
+  </item>
+  <item>
+    <title>Causal Uplift Modeling, Basel IRB Economic Optimization, and AI Governance for Debt Restructuring Portfolios</title>
+    <link>https://www.ssrn.com/abstract=7771884</link>
+    <description>CATE-optimal debt targeting adds $63.59M on Home Credit while baseline-risk targeting loses $75.63M.</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7771884</guid>
+  </item>
+  <item>
+    <title>Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains</title>
+    <link>https://arxiv.org/abs/2612.15892</link>
+    <description>ML screens for AI-agent delivery collapse from PR-AUC 0.998 to 0.518 on unseen sellers.</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.15892</guid>
+  </item>
+  <item>
+    <title>Protocol Design and the Re-pricing of Payment Firms: Heterogeneous Evidence from Six Agentic-commerce Announcements</title>
+    <link>https://www.ssrn.com/abstract=7774598</link>
+    <description>OpenAI Instant Checkout makes fintechs lose 3.60 percent over three days while card networks do not move.</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7774598</guid>
+  </item>
+  <item>
+    <title>From Monolithic Optimization to Deterministic Governance: The Main Driver and Trust Guarantee for Stably Exceeding Experts in Agentic GraphRAG</title>
+    <link>https://arxiv.org/abs/2612.16401</link>
+    <description>Deterministic governance lifts tax QA conclusion-layer accuracy from 90.9 percent to 100 percent by externalizing rules.</description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.16401</guid>
+  </item>
+  <item>
     <title>Can AI Read the News? A Reasoning Model Spots the Stocks to Avoid</title>
     <link>https://www.ssrn.com/abstract=7801838</link>
     <description>o3&#x27;s predicted probabilities identify news-driven stocks that underperform, with bottom-decile avoidance generating significant alpha.</description>
@@ -802,48 +844,6 @@
     <description>FinCut Boundary dates vary across models, and some models show clear relative declines in U.S. financial recall after the boundary.</description>
     <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2611.11588</guid>
-  </item>
-  <item>
-    <title>Direction Instability in an LLM Evidence Synthesizer: A Pre-Registered Two-Wave Study of Recorded Trading Inputs</title>
-    <link>https://www.ssrn.com/abstract=7681837</link>
-    <description>At research weight 1.0, a temperature-zero hosted LLM flips consensus on about one-third of evenly divided evidence sets.</description>
-    <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7681837</guid>
-  </item>
-  <item>
-    <title>Does a Trading Policy Need to Know What It Trades? Microstructure Invariance and Zero-Shot Transfer of Execution Policies</title>
-    <link>https://arxiv.org/abs/2611.08701</link>
-    <description>Microstructure-invariant execution inputs beat raw features by under one basis point and fail to extrapolate to unseen spread regimes.</description>
-    <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.08701</guid>
-  </item>
-  <item>
-    <title>Track or Follow? A Jev-Compatible Multi-Agent Trading System When Web News Lags the Market</title>
-    <link>https://arxiv.org/abs/2611.10414</link>
-    <description>LLM news judgments correlate with post-announcement returns but the association vanishes from the first trade after publication.</description>
-    <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.10414</guid>
-  </item>
-  <item>
-    <title>DeepFinance: Can AI Diligence a $100MM Deal?</title>
-    <link>https://arxiv.org/abs/2611.10926</link>
-    <description>The top model satisfies only 57.6 percent of diligence rubric criteria and often acts on the wrong inputs.</description>
-    <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.10926</guid>
-  </item>
-  <item>
-    <title>Code-Paper Consistency in Economics and Finance</title>
-    <link>https://www.ssrn.com/abstract=7681378</link>
-    <description>Nearly half of sampled finance papers contain at least one potentially serious code-paper discrepancy in a central result.</description>
-    <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7681378</guid>
-  </item>
-  <item>
-    <title>Counsel ex Machina: The Value and Limits of AI Financial Advice</title>
-    <link>https://www.ssrn.com/abstract=7681824</link>
-    <description>Users place substantial weight on chatbot financial advice but suffer more behavioral bias under misleading framing.</description>
-    <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7681824</guid>
   </item>
 </channel>
 </rss>

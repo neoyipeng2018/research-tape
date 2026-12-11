@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-11",
+ "scanned": 44,
+ "lanes": [
+  "arXiv",
+  "SSRN"
+ ],
+ "items": [
+  {
+   "key": "10.2139/ssrn.7774249",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7774249",
+   "title": "Look-Ahead Bias in Large Language Models: Evidence from Venture Capital Valuations",
+   "claim": "Claude Opus 5.5 prices recalled venture rounds within five percent of true valuation for eighty percent of rounds."
+  },
+  {
+   "key": "10.2139/ssrn.7771738",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7771738",
+   "title": "Are Off-the-Shelf PII Detectors Enough for Banking Chatbots? A Reproducible Benchmark on Financial Customer Queries",
+   "claim": "Default Presidio leaks personally identifiable information in 26.8% of affected banking queries despite 85.2% F1."
+  },
+  {
+   "key": "10.2139/ssrn.7771884",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7771884",
+   "title": "Causal Uplift Modeling, Basel IRB Economic Optimization, and AI Governance for Debt Restructuring Portfolios",
+   "claim": "CATE-optimal debt targeting adds $63.59M on Home Credit while baseline-risk targeting loses $75.63M."
+  },
+  {
+   "key": "2612.15892",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.15892",
+   "title": "Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains",
+   "claim": "ML screens for AI-agent delivery collapse from PR-AUC 0.998 to 0.518 on unseen sellers."
+  },
+  {
+   "key": "10.2139/ssrn.7774598",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7774598",
+   "title": "Protocol Design and the Re-pricing of Payment Firms: Heterogeneous Evidence from Six Agentic-commerce Announcements",
+   "claim": "OpenAI Instant Checkout makes fintechs lose 3.60 percent over three days while card networks do not move."
+  },
+  {
+   "key": "2612.16401",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.16401",
+   "title": "From Monolithic Optimization to Deterministic Governance: The Main Driver and Trust Guarantee for Stably Exceeding Experts in Agentic GraphRAG",
+   "claim": "Deterministic governance lifts tax QA conclusion-layer accuracy from 90.9 percent to 100 percent by externalizing rules."
+  }
+ ]
+}
