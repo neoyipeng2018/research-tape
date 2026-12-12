@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-12",
+ "scanned": 12,
+ "lanes": [
+  "SSRN"
+ ],
+ "items": [
+  {
+   "key": "10.2139/ssrn.7777558",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7777558",
+   "title": "Generative Models in Market Microstructure : Tokenising The Order-Event Stream",
+   "claim": "A single fractile map on a warped grid recovers 92 percent of aggregate order size versus 66 percent for TradeFM hybrid binning."
+  },
+  {
+   "key": "10.2139/ssrn.7774519",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7774519",
+   "title": "Shared AI Decision Interfaces and Credit Allocation in a Simulated Lending Market",
+   "claim": "A payoff-irrelevant menu order shifts net debt, leaving lever-up-first markets with 58 percent more debt than delever-first markets."
+  }
+ ]
+}

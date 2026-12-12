@@ -1,0 +1,122 @@
+[
+ {
+  "key": "10.2139/ssrn.7777558",
+  "source": "SSRN",
+  "title": "Generative Models in Market Microstructure : Tokenising The Order-Event Stream",
+  "abstract": "Generative models of order flow are built like language models, one token per event, which forces a choice text never poses: where to cut continuous delays, sizes and price distances into discrete symbols. Two events placed in one bin are the same event from then on, yet the rule that places them is rarely examined. This thesis isolates that rule. TradeFM's [Kawawa-Beaudan et al., 2026] hybrid binning rule is replaced by a single fractile map on a warped grid with one parameter, everything else held fixed: both rules cut sixteen bins per feature, so the two tokenisers share one 40,960-token vocabulary and the models trained on them one 25.19 M-parameter architecture. With no model involved, the new tokeniser returns 92 % of the aggregate order size against 66 %. Trained on Hyperliquid BTC order flow and generating on days it never saw, the model built on it produces order sizes about twice as close to the real distribution, in every run on the test days.",
+  "link": "https://www.ssrn.com/abstract=7777558",
+  "score": 8,
+  "why": "Real CLOB order-flow tokenization with out-of-sample test.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7774519",
+  "source": "SSRN",
+  "title": "Shared AI Decision Interfaces and Credit Allocation in a Simulated Lending Market",
+  "abstract": "Language-model agents can choose from a shared menu of actions. I ask whether the order of that menu, which carries no payoff-relevant information, can move credit in a market. Borrowers from three small open-weight model families operate in a simulated collateralized lending market. In each of 12 matched blocks, one market shows all borrowers the same complete action order and the other balances the six orders. An exact randomization test, hash-locked locally before the first model call, rejects the null that common-market net debt does not depend on the assigned order (two-sided p = 2/8,100). The pre-specified lever-up-first versus delever-first estimate is 1.12 units of initial unused borrowing capacity. Every lever-up-first market ended above the balanced market of its block, and every delever-first market ended below it. Exploratory counterfactuals show why the collateral cap does not undo this shock. The cap limits new borrowing, but no rule makes a borrower sell collateral. The market's rules therefore keep 41 percent of the borrowing difference and 93 percent of the repayment difference. Pool-price valuation also returns part of the screened borrowing. Exposure responds more than debt. Lever-up-first markets ended with 58 percent more debt than delever-first markets and about four times the scenario write-offs under a fixed-price shock (exploratory p = 2/8,100). Credit decisions were concentrated as well, because one model family bought 86 percent of the tokens purchased on credit. No market had a liquidation or realized bad debt.",
+  "link": "https://www.ssrn.com/abstract=7774519",
+  "score": 7,
+  "why": "LLM agent menu order causally moves simulated credit.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7776606",
+  "source": "SSRN",
+  "title": "Who Gets the Prize from the AI Race? Benchmark Leadership, Incumbency, and Buyer Sorting in Inference Markets",
+  "abstract": "What is the commercial prize for leading the AI capability frontier? We link 95 weeks of OpenRouter usage (January 2025 to November 2026) to archived price schedules, two capability benchmarks, weekly realized billing, and statutory filings. Leadership on the Epoch Capabilities Index changed hands 17 times, yet a single developer led usage valued at posted list prices in 93 of 95 weeks. The benchmark-leading model captured 12.4% of list-price-valued usage on average, and 4.3% in the weeks when OpenAI held the lead. When a challenger took the benchmark lead, its share of list-price-valued usage rose by about one to two percentage points at the median, sometimes only temporarily; when the incumbent took the lead, its share barely moved. Within firms, value concentrated in one established product line, the newest frontier model drew about one-eighth of the incumbent's value, and launches mainly resorted demand within the launching firm. These patterns are consistent with buyers sorting between proprietary leaders and an open-weight fringe that supplied most tokens but a minority of value.",
+  "link": "https://www.ssrn.com/abstract=7776606",
+  "score": 6,
+  "why": "Inference-market usage vs benchmark leadership, negative result.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7777319",
+  "source": "SSRN",
+  "title": "Source-Grounded Risk Signal Extraction: A Unified Semantic Ontology Framework for Cross-Domain Financial Regulatory Intelligence",
+  "abstract": "Financial regulators need to be able to pull out hard data signals in order to understand the growing volumes of unstructured data and comply with the federal auditability mandate. From a computer science perspective, financial risk identification involves heterogeneous data integration, schema-constrained information extraction, graph-based entity resolution, and provenance-aware result verification. Conventional rule-matching systems face difficulties in processing heterogeneous sources at scale, whereas unconstrained large language models do not inherently preserve machine-locatable evidence required for regulatory verification. To address these limitations, this study develops a unified computational framework that combines LLM-based structured information extraction, OWL 2/SHACL semantic validation, RDF knowledge graph representation, PROV-O provenance recording, and SHA-256 hash-chain verification for financial risk signal generation.A risk signal is a risk type label, a risk confidence score (which has been calculated using the framework), and a verifiable source link that forwards the user of the framework to the original data source. It penetrates the single semantic space of the financial risk ontology carrying all the anti-money laundering activities, securities market anomalies and cross-border M&A risks. The scheme has been verified in three fields. For cross-border revenue-swap risk identification, the framework achieved 94.7% detection accuracy and reduced the normalized false-positive indicator by 68% relative to the control baseline (baseline = 100; proposed framework = 32). In the case of structured disclosure data for the SEC, the framework was able to process 32,254 filings and more than 18 million facts in XBRL for the M&A event detection with a F1 score of 0.991. The structures of implicit equity, and financial statement adjustments by a variety of different U. S. GAAP, were accounted for in the context of cross-border technology M&A. These results demonstrate that AML monitoring, SEC disclosure analysis, and cross-border M&A due diligence can be organized within a common computational architecture, in which domain-specific records are mapped to shared entity and event representations and processed through unified extraction, semantic validation, and evidence-verification procedures. Firstly, the framework offers a replicable basis for regulators and financial institutions to enhance market integrity and the efficiency of compliance.",
+  "link": "https://www.ssrn.com/abstract=7777319",
+  "score": 5,
+  "why": "Regulatory KG framework, no trading baseline shown.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7811519",
+  "source": "SSRN",
+  "title": "Escaping the Gravity of the Mean: Quantile Bayesian Predictive Synthesis for Macro-Financial Tail Risk",
+  "abstract": "While central banks closely monitor downside macro-financial risks, standard dynamic forecast combination methods available to them typically optimize for average conditions rather than distribution tails. This paper introduces Quantile Bayesian Predictive Synthesis (QBPS), a dynamic framework that combines forecasts through time-varying linear weights optimized directly for specific quantiles. First, I propose a novel quantile likelihood parameterization that separates tail shocks from baseline volatility, alleviating numerical instabilities when targeting extreme distribution tails. Second, I introduce an observation-driven mechanism that adaptively regulates how quickly combination weights update, accelerating adjustments during sudden economic transitions. Applied to quasi-real-time US Growth-at-Risk forecasting using financial indicators across 1-and 4-quarter horizons, QBPS delivers competitive predictive accuracy overall, while outperforming standalone machine learning forecasts, standard mean-based combinations, and established Growth-at-Risk benchmarks during recessions. Finally, dynamic weight decompositions enable real-time risk attribution: at short horizons, the decomposition highlights intermediary leverage as the primary leading indicator for downside risk, while at extended horizons, the predictive contribution of financial indicators diminishes.",
+  "link": "https://www.ssrn.com/abstract=7811519",
+  "score": 5,
+  "why": "Macro quantile forecasting, not LLM financial text.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7773918",
+  "source": "SSRN",
+  "title": "Three Hours of Echo: Policy-message Alignment around Bank of Russia Decisions on Telegram",
+  "abstract": "In 2017 Robert Shiller proposed studying the popular narratives through which people explain the economy. We apply this idea to central bank communication and follow five messages that the Bank of Russia repeated at its key-rate decisions in 2023-2024. Two classifiers trained on language-model annotations select, among 936,208 posts of 95 large Telegram channels, the posts that address each message and code whether they align with it; we call the aligned share echo. Channels retell what the Bank says will happen and what it advises: echo is 51-74% for the messages about high rates, the inflation target, saving and subsidized mortgages. They seldom retell why the Bank acts: for the message that inflation comes from strong domestic demand, echo is 14%. This explanation holds in the channels for a few hours. Its echo is 82% in the first three hours after a scheduled release and 16% two days later, the level of the day before, and most of the decline happens within channels that keep writing on the subject. Posts coded against it most often name the exchange rate, sanctions and other cost-side causes, close to the account of inflation that interviews with Russian households have recorded. The network of forwards and copied texts shows who carries each message: banks and brokers are the source of a quarter of reuse links about saving, while reused texts about the causes of inflation come mainly from news agencies and a cluster of financial channels that copy one another. AI disclosure: Claude Haiku 4.5, Claude Sonnet 4.6 and Claude Opus 4.8 (Anthropic) generated provisional labels that were used to train the classifiers. Claude-family assistants and GPT 6.1 Sol (OpenAI) helped with code, translation, editing and consistency checks. The authors made all analytical decisions.",
+  "link": "https://www.ssrn.com/abstract=7773918",
+  "score": 4,
+  "why": "LLM-annotated central bank echo, single-country, limited trading edge.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7812378",
+  "source": "SSRN",
+  "title": "Regime-Aware Distributionally Robust Market Making in Non-Stationary CLOBs: Exact Wasserstein-1 HJB Perturbation with Bayesian Changepoint Variance Reset",
+  "abstract": "Classical stochastic control models of limit-order-book market making, including the Guéant, Lehalle, and Fernandez-Tapia (GLFT) framework, assume stationary diffusion volatility and martingale mid-price dynamics that fail abruptly during liquidity crises. Existing adaptive extensions either lag behind sudden volatility jumps via exponentially weighted moving average (EWMA) filters or rely on opaque reinforcement learning policies that lose analytical monotonicity and auditability. This paper introduces a strictly causal, closed-form Regime-Aware Wasserstein-1 Distributionally Robust GLFT (W1-BOCPD-DRO-GLFT) quoting policy. Using Kantorovich-Rubinstein duality over a 1-Wasserstein ambiguity ball of radius epsilon_t >= 0 around mid-price drift, we show that worst-case adverse order flow enters the GLFT Hamilton-Jacobi-Bellman (HJB) equation as an exact linear inventory-norm penalty -k * epsilon_t * |q| on the diagonal of the Cole-Hopf tridiagonal generator. We prove that this perturbation preserves symmetric irreducible Metzler structure, ensures strictly positive solutions, allows overflow-free O(Q^2) log-domain spectral evaluation, and yields strictly increasing zero-inventory spreads in epsilon_t for every finite horizon tau > 0 via monotone coupling of the folded Doob h-transformed birth-death chain. To operationalize the operator without look-ahead bias, we decouple rapid structural-break detection from sustained distributional shift. Bayesian Online Changepoint Detection (BOCPD) tracks standardized 1-minute log realized volatility and uses the fresh-regime posterior mass P(r_t Code and reproducibility repository: https://github.com/MehrdadDastouri/clob-w1-bocpd-dro-glft (DOI: https://doi.org/10.5281/zenodo.24700163).",
+  "link": "https://www.ssrn.com/abstract=7812378",
+  "score": 4,
+  "why": "Closed-form market-making theory, no data visible.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7775680",
+  "source": "SSRN",
+  "title": "Trust, Explainability and AI Adoption Intention in FinTech",
+  "abstract": "Although individuals' trust in AI can influence their intention to adopt AI within financial services, this may also be influenced by how well they perceive AI advice to be explained. Data from 272 retail FinTech users in India and the U.S. has been analyzed to explore adoption perceptions. Previous analyses including linear regression, multiple regression, path analysis and moderation from a wider research project are presented. Trust in AI was positively related to adoption intention (B = 0.546, p",
+  "link": "https://www.ssrn.com/abstract=7775680",
+  "score": 3,
+  "why": "Retail adoption survey, not transferable ML method.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7775880",
+  "source": "SSRN",
+  "title": "Mechanical Dicta: Provenance Failure and Cascade Dynamics in Financial Markets",
+  "abstract": "In November 2026, global equity markets suffered their worst week since 2020 while disagreeing about what was happening: the same tape supported both a mechanical liquidity crisis and a fundamental repricing, and no participant could separate the two in real time. This Article argues the disagreement was structural. The price tape is a citation system without a provenance layer: order flow generated by mechanical rules (drawdown stops, volatility targets, rebalancing formulas) enters the record indistinguishable from informed trading and is read downstream as information. Adapting a branching model built for contamination of legal precedent, the Article shows that market cascades are governed by a closed-form critical-capacity threshold; that the tape's decomposition into mechanical and informed flow is unidentified in real time as a matter of structure rather than data; and that participant-facing provenance marking restores subcriticality only as a complement to absorption capacity, all examined in a stylized agent-based simulation calibrated to selected features of the episode, under falsification criteria fixed in advance of the grid runs. The comparative analysis inverts the companion article's remedy ranking: where law can close its entry gate, markets cannot, and so must mark instead. The proposal, a real-time, classaggregated flow-provenance feed, builds on identification machinery that already exists (MiFID II's RTS 24, the Consolidated Audit Trail) in the drafting grammar of the EU AI Act's Article 50.",
+  "link": "https://www.ssrn.com/abstract=7775880",
+  "score": 3,
+  "why": "Cascade theory, no data or implementation path.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7773721",
+  "source": "SSRN",
+  "title": "From Copyright to Call Right: Human Capital, Property Rights, and the Boundaries of the Firm in the Age of AI",
+  "abstract": "A worker can leave a firm while a digital service continues to apply judgments she supplied on the job. Who may keep using that service, who may change it, and who receives payment? We define a call right as contractual permission to invoke a specified version for an agreed purpose. It permits a contributor to earn from authorized use while leaving independently developed knowledge available to others. We characterize when credible royalties elicit contributions and when a firm prefers bounded access, an editable implementation, or internal expert capacity. The decisive quantity is the frequency and nature of changes beyond the original grant. If most require fresh human judgment, a firm may move directly from buying calls to staffing the function. If more changes can be made by a successor, acquisition of the digital asset becomes attractive over a wider range, even as the need to employ its originator falls. U.S. legal examples clarify how a recurring payment can coexist with limits on exclusion. We specify the transaction records and empirical comparisons needed to test these predictions.",
+  "link": "https://www.ssrn.com/abstract=7773721",
+  "score": 2,
+  "why": "Legal property-rights theory, no finance ML implementation.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7777320",
+  "source": "SSRN",
+  "title": "FI Canadian Watch 2026: A Consolidated Annual Assessment of Cryptocurrency Laundering, Romance and Employment Fraud, and Money Mule Networks Exploiting Canadian Financial Infrastructure",
+  "abstract": "This open-source intelligence (OSINT) report consolidates and updates three earlier 2026 briefs on how organized fraud networks exploit Canada's financial system. It integrates analysis of romance and investment fraud, employment fraud and business email compromise, and money mule recruitment into a single assessment. Using the FBI Internet Crime Complaint Center's 2025 report, Canadian Anti-Fraud Centre data for 2025 and the first half of 2026, and blockchain analytics reporting, the report documents rising losses, the measurable role of generative artificial intelligence, and shared laundering pathways involving Interac e-Transfer, stablecoins and over-the-counter brokers. This report also reviews Canada's 2026 regulatory shift, including higher administrative penalties, the pending Financial Crimes Agency bill, and the FATF/APG mutual evaluation of Canada. The report assesses institutional blind spots in threshold-based AML monitoring and sets out recommendations for financial intelligence units, financial institutions, cryptocurrency platforms and prevention partners.",
+  "link": "https://www.ssrn.com/abstract=7777320",
+  "score": 2,
+  "why": "Single-country fraud report, no research method.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7774538",
+  "source": "SSRN",
+  "title": "Digital Corporate Governance and the Islamic Principle of Amānah: Rethinking Directors’ Fiduciary Duties in the Age of Artificial Intelligence",
+  "abstract": "The rapid integration of Artificial Intelligence (AI) into corporate administration and decision-making has fundamentally altered the traditional understanding of corporate governance and directors' fiduciary responsibilities. From automated financial management and predictive analytics to algorithmic recruitment, risk assessment and strategic business decisions, AI is increasingly becoming an indispensable instrument of modern corporate operations. However, its deployment raises significant questions concerning accountability, transparency, fairness and the extent to which directors can be held responsible for decisions generated or influenced by automated systems. Although , it must be admitted, contemporary corporate law imposes fiduciary obligations on directors, the adequacy of existing legal principles in addressing the ethical complexities of AI-driven corporate governance requires further examination. This paper examines the Islamic principle of Amanah (trust) as a normative framework for strengthening directors' fiduciary obligations in the digital corporate environment. Drawing upon the Qur'an, Sunnah and principles of Islamic commercial jurisprudence, particularly Adl (justice), Maslahah (public interest) and Hisbah (accountability and oversight), the paper argues that corporate authority should not be understood as a mere legal privilege but as a responsibility exercised in trust for legitimate corporate interests. Using Nigeria as its primary legal context, the paper evaluates the relevant provisions of the Companies and Allied Matters Act 2020, the Nigerian Code of Corporate Governance 2018 and the Nigeria Data Protection Act 2023. It proposes an Amanah-based framework for digital corporate governance founded on trustworthiness, transparency, accountability, fairness and responsible technological supervision. The paper concludes that Islamic ethical principles should complement, rather than displace, existing statutory fiduciary obligations, offering a valuable faith-based contribution to the development of responsible corporate governance in modern digital society.",
+  "link": "https://www.ssrn.com/abstract=7774538",
+  "score": 1,
+  "why": "Legal governance theory, no data or code.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ }
+]
