@@ -775,47 +775,5 @@
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2611.14699</guid>
   </item>
-  <item>
-    <title>BuySideFlow: A Point-in-Time Benchmark for LLM Agents in Investment Research</title>
-    <link>https://arxiv.org/abs/2611.12966</link>
-    <description>LLM agents pass result checks while violating point-in-time validity in half of audited runs.</description>
-    <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.12966</guid>
-  </item>
-  <item>
-    <title>Point-in-Time Encoders for Earnings Calls</title>
-    <link>https://arxiv.org/abs/2611.14325</link>
-    <description>PIT encoders beat general retrievers on earnings calls yet fail to forecast returns better.</description>
-    <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.14325</guid>
-  </item>
-  <item>
-    <title>How Much Sustainability is Really in Stock Prices?</title>
-    <link>https://www.ssrn.com/abstract=7683171</link>
-    <description>No sustainability model survives multiple-testing corrections across 132 specifications.</description>
-    <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7683171</guid>
-  </item>
-  <item>
-    <title>Optimal Trading Speed on Blockchain</title>
-    <link>https://arxiv.org/abs/2611.13616</link>
-    <description>Faster blockchain blocks widen effective spreads even as arbitrage profits rise.</description>
-    <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.13616</guid>
-  </item>
-  <item>
-    <title>Fine-Tuning an Order-Flow Foundation Model for Sub-Second Forecasting</title>
-    <link>https://arxiv.org/abs/2611.14117</link>
-    <description>A fine-tuned generative order-flow model beats gradient boosting on sub-second microprice returns.</description>
-    <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.14117</guid>
-  </item>
-  <item>
-    <title>Same Business, Different Books: Language Models Reveal Where Financial Reporting Comparability Breaks Down</title>
-    <link>https://www.ssrn.com/abstract=7685130</link>
-    <description>ASC 842 failed to move lease-intensive balance sheets closer to economic peers.</description>
-    <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7685130</guid>
-  </item>
 </channel>
 </rss>
