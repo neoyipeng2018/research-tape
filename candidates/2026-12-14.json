@@ -1,0 +1,212 @@
+[
+ {
+  "key": "2612.17914",
+  "source": "arXiv",
+  "title": "Writing Rules and Returns-Only Inputs for Better Evaluation of LLM Trading Agents in Financial Backtests across Three Markets",
+  "abstract": "Large language model (LLM) trading agents are judged by financial backtests, but the model may remember the test period, so a backtest can reward memory instead of skill. We propose a rule-writing workflow, in which the LLM writes fixed rules once and a program runs them every test day, and a testing environment whose returns-only inputs hide the asset's name, dates and price level. We test DeepSeek V4 Pro on cryptocurrency, Chinese and Indian stocks in a historical and a recent window. We find that (1) returns-only inputs hide the asset (Bitcoin aside) and keep the ranking of seven methods (Spearman correlation 0.95); (2) telling LLMs to output fixed written rules outperforms daily decisions in 27 of 36 recent asset-framing pairs, with lower turnover and drawdown and 15 times fewer tokens, halves the loss when recent prices fall and beats a regression baseline; and (3) rules suppress the gain from recognising the asset: the historical named-input advantage on stocks falls from +3.9 to +0.8 percentage points. Hence, we show that requiring LLMs to form rules improves trading over daily decisions at a fraction of the token cost, while returns-only inputs preserve the integrity of the evaluation.",
+  "link": "https://arxiv.org/abs/2612.17914",
+  "score": 9,
+  "why": "LLM trading agent eval with OOS discipline.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7778498",
+  "source": "SSRN",
+  "title": "Judge the Process Before the Profit: A Pre-Registered, Forward-Only Protocol for Evaluating LLM Trading Systems",
+  "abstract": "Published evidence that large language models (LLMs) can run profitable trading strategies rests mostly on backtests: short historical windows, a handful of tickers, and models whose training data overlaps the test period. Recent critiques show that much of the reported performance disappears once look-ahead leakage is removed, the window is lengthened, or returns are attributed to market and style exposure. This paper argues that the problem is not only statistical but procedural, and it describes a protocol that addresses both. The protocol (i) runs forward only, on data that did not exist when the model was trained; (ii) separates reading from deciding, so the LLM labels news while deterministic, tested code makes every trade; (iii) runs a paired design, in which an LLM-as-decider book and an LLM-as-reader book follow the same written strategy from the same seed, with a news-free quant-only shadow book as an ablation; (iv) stores every pass's inputs in a hash-chained ledger so that every decision can be replayed exactly; and (v) judges the system on preregistered operational gates (determinism, input fidelity, process errors, news-coverage failures) fixed before results are known, treating short-window profit and loss as a guard rail rather than evidence. I report the design, the gate specifications and their dated amendments, and the failure modes the protocol surfaced in its first three weeks, including a news-feed contamination problem that is, to my knowledge, unreported in this literature: headlines from other companies listed under the same ticker on foreign exchanges. Performance results will be reported after the pre-registered verdict.",
+  "link": "https://www.ssrn.com/abstract=7778498",
+  "score": 8,
+  "why": "Forward-only pre-registered LLM trading eval protocol.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.18797",
+  "source": "arXiv",
+  "title": "What Can Machine Learning Learn About Bitcoin's Next-Day Direction?",
+  "abstract": "We forecast the sign of Bitcoin's next-24-hour return every hour, using 25 causal price, volatility and order-flow features from Binance spot data. We compare 20 supervised learners from eight families: penalised logistic regression, discriminant analysis, nearest neighbours, linear and kernel SVMs, a single tree, bagged and boosted trees, multilayer perceptrons and a GRU. We also include AR, Kalman-filter, $k$-means and momentum baselines. Every model is tuned with the same budget inside a purged quarterly walk-forward over 2019--2022 (development). The frozen protocol is then run once on 2023--2026 (final out-of-sample). Directional skill is small and fragile. Pooled test AUCs lie between 0.49 and 0.54, accuracy is at most 52%, and no model beats a constant forecast in log loss. The best development model, an RBF SVM (AUC 0.539), falls to 0.503 out of sample. Flexible learners reach in-sample AUCs of 0.7--1.0 yet do no better than a ridge logit or a one-variable momentum rule. Diagnostics locate the problem. Out-of-sample AUC is flat in model complexity once trees are averaged, and validation blocks are too noisy for hyperparameter search to help. Most remaining error comes from a drifting share of up-days that no model forecasts. A weak within-quarter ranking signal is nevertheless real: ridge and extra-trees AUCs each exceed 0.5 in 28 of 32 quarters. An expanding training window raises out-of-sample AUC by 0.02--0.03 by fixing the level. The same features predict 1- and 4-hour direction much better (AUC 0.54--0.56, above 0.5 in every quarter), so the learners work and the 24-hour signal is faint. Funding-rate, ETH and open-interest data add nothing. Features from a neural change-point detector trained on simulated breaks add nothing either, as inputs or inside a meta-labeling gate, where they perform like five columns of random noise.",
+  "link": "https://arxiv.org/abs/2612.18797",
+  "score": 8,
+  "why": "Rigorous Bitcoin direction study; negative ML result.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.17923",
+  "source": "arXiv",
+  "title": "Expected Returns and Large Language Models",
+  "abstract": "We develop economic embeddings of financial news in two parallel forms. Off-the-shelf embeddings (OSE) retain flexible contextual representations, while regularized interpretable embeddings (RIE) measure prespecified economic attributes through conditional answer probabilities. The representations extract complementary signals about short-horizon returns from U.S. news articles. Among the attributes RIE measures, cash-flow news and revisions to expectations are most closely associated with next-day returns. News-based continuation coexists with short-term reversal and persists longer among smaller firms. In earnings releases, RIE textual surprise predicts subsequent drift beyond numerical surprises and initial announcement returns. In both applications, predictability persists after reported model knowledge cutoffs.",
+  "link": "https://arxiv.org/abs/2612.17923",
+  "score": 7,
+  "why": "LLM news embeddings predict short-horizon returns.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7777743",
+  "source": "SSRN",
+  "title": "Overnight Global Markets Predict the Opening Direction of Indian Stocks, but Technical Indicators and News Sentiment Do Not: A Leakage-controlled Study of 30 NSE Equities",
+  "abstract": "Many published studies report that machine learning can forecast the direction of stock prices with 70-90% accuracy. Such figures are often produced by evaluation errors rather than by real predictive content. We test three possible sources of short-horizon predictability for large Indian equities under a single leakage-controlled protocol: a stock's own price history, news sentiment, and overnight movements in foreign markets. The data cover 30 stocks listed on the National Stock Exchange of India (NSE), with daily prices from 2000 (or listing) to November 2026, 276,000 Times of India market headlines and about 78,000 NSE corporate announcements. Every model is evaluated walk-forward, with an embargo between training and test data, against the majority-class baseline rather than 50%. A logistic regression on 52 scale-free technical indicators does not beat the majority baseline for the 3-day direction: mean accuracy is 51.2% against 52.0%, and 3 of 30 stocks pass a 200-permutation test at the 5% level. An entity-level FinBERT classifier reaches 87.7% accuracy on the SEntFiN benchmark, yet its scores add nothing to next-day forecasts. In contrast, a regularised logistic regression that uses the previous US session and the morning's Asian opening gaps predicts whether a stock will open above its previous close in 70.6% of 27,179 outof-sample cases (majority baseline 63.5%). The effect holds in all 13 test years, on 20 stocks the model never saw during training (70.7% against 65.7%), and on 2026 data held out from the study (63.0% against 52.9%). Because NSE opening prices are set in a pre-open call auction, this predictability measures how quickly foreign information reaches Indian prices; it is not a trading opportunity. We release the code and a live system that publishes the forecast before each session.",
+  "link": "https://www.ssrn.com/abstract=7777743",
+  "score": 6,
+  "why": "Leakage-controlled Indian equity study; null sentiment result.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.18644",
+  "source": "arXiv",
+  "title": "A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability",
+  "abstract": "Sparse autoencoders (SAEs) supply \\emph{reason-codes}: the justifications an agentic system attaches to an automated decision, which in regulated settings a model-risk analyst must validate. Current U.S.\\ model-risk guidance asks for \\emph{interpretability measures} in validation and concedes that a deployer may never receive the vendor's code, data, or methodology. We make two axes of reason-code trustworthiness operational and \\emph{source-free}, needing no ground-truth feature dictionary. Axis~1 asks whether an input is \\emph{in scope} for the SAE, read from label-free per-input reconstruction metrics. Axis~2 asks whether the surfaced explanation carries the concept that drove the decision: we introduce the \\emph{recovery-gap}, the drop in decodability from the full latent code to the surfaced top-$k$, measured on matched pairs differing only in the concept. Auditing a deployed financial tool-selection agent and a public SAE suite, we show the checks are non-redundant: reconstruction is computed on the full code and never inspects the surfaced subset, so encoding fidelity does not constrain selection fidelity. That the blindness bites is an existence result, shown on a single concept: its reconstruction is indistinguishable from the in-distribution reference ($Δ$ rel\\_err $0.0009$, $95\\%$ CI $[-0.004,+0.006]$, against a scale reaching $4.12$ off-manifold), yet its four-latent surfaced set decodes it no better than four random latents would. Of five concepts admitted by a pre-registered floor criterion, the check fires on one. Every effect we report carries a confidence interval and, where applicable, a permutation test, and every number regenerates from a tagged baseline. Our axes abut two of the three axes of prior work, which requires supervised feature dictionaries; the third is a distinct requirement we scope rather than claim.",
+  "link": "https://arxiv.org/abs/2612.18644",
+  "score": 4,
+  "why": "SAE reason-code trustworthiness for model-risk audit.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7777921",
+  "source": "SSRN",
+  "title": "Integrating Financial Metrics and News Sentiment for Stock Price Forecasting: A CRISP-DM Framework",
+  "abstract": "This study investigates the integration of financial indicators and news sentiment for stock market movement prediction using the Cross-Industry Standard Process for Data Mining (CRISP-DM) framework. Historical market data obtained from Yahoo Finance is combined with sentiment features extracted from news headlines using VADER and TextBlob. Financially relevant headlines are identified separately through keyword matching. Machine learning and deep learning architectures, including Gradient Boosting, Long Short-Term Memory (LSTM), Convolutional Neural Networks (CNN) and hybrid CNN-LSTM models, are evaluated across the S&P 500, Apple and Microsoft. Gradient Boosting achieved the strongest predictive performance on the S&P 500, with an accuracy of 56.1% and a ROC-AUC of 57.1%, while performance on individual stocks remained limited. SHAP-based feature attribution revealed differences in the relative importance of sentiment and financial indicators across the three assets. The findings highlight the challenges of financial market prediction and the limitations of generalising model performance across assets. Preprocessing leakage and the absence of a controlled financial-only baseline limit interpretation. The study provides a foundation for further investigation into sentiment-based forecasting, model interpretability and predictive reliability.",
+  "link": "https://www.ssrn.com/abstract=7777921",
+  "score": 3,
+  "why": "Generic sentiment-price predictor, no OOS discipline.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.18915",
+  "source": "arXiv",
+  "title": "Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges",
+  "abstract": "This tutorial provides a structured introduction to agentic systems and a critical overview of recent research on agents in finance. We first introduce the foundations and architectural patterns of modern agentic systems and then examine financial agent architectures, automated research pipelines for quantitative finance, and emerging approaches to benchmarking and live evaluation. The tutorial builds toward an expert panel bringing together researchers and practitioners to discuss open problems in evaluation, reliability, governance, reproducibility, and the appropriate limits of agent autonomy in finance. By connecting recent advances in agentic systems with methodological challenges specific to finance, the tutorial aims to help participants identify promising research questions and pursue new work at the intersection of agents and finance.",
+  "link": "https://arxiv.org/abs/2612.18915",
+  "score": 3,
+  "why": "Tutorial/survey on financial agents, no new method.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.18024",
+  "source": "arXiv",
+  "title": "Back-running in the continuous-time Kyle-Back model: equilibrium breakdown and recovery",
+  "abstract": "We study a Kyle--Back model with an additional back-runner who privately observes a noisy signal of the informed trader's orders. This problem was initiated by (Yang and Zhu 2020) in the two-period discrete-time framework. In this paper, we generalize the model to a continuous-time context, and show that the direct continuous-time extension admits no classical linear-Gaussian equilibrium, however noisy the signal is. More precisely, we show that optimality and rational pricing force the back-runner to trade against its own estimate, yielding either negative expected profit or diverging orders and wealth at maturity. We then propose two ways to restore the equilibrium: first, we can construct an explicit profit-sharing equilibrium with an active back-runner and full information revelation under a time-weighted integrability condition allowing singular rates near maturity; second, we briefly explain how quadratic trading costs change optimality conditions and introduce strict concavity in the current trading rate.",
+  "link": "https://arxiv.org/abs/2612.18024",
+  "score": 2,
+  "why": "Theoretical market microstructure, no data/impl path.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.18257",
+  "source": "arXiv",
+  "title": "Micro-Level Inductive Bias Enables Macro-Level Learning of Neural Agent-Based Models",
+  "abstract": "Agent-based models (ABMs) explain macroscopic dynamics through the behavior and interactions of individual agents. Classical ABMs rely on hand-designed behavioral rules; Neural ABMs replace them with flexible neural networks. This flexibility comes at a cost: when only aggregate observations are available, many distinct agent-level behaviors can reproduce the same macroscopic dynamics. To guide the choice among these behaviors, we introduce Micro-to-Macro (M2M), a two-stage framework for learning Neural ABMs from aggregate data. M2M first pretrains the neural behavioral rule on micro-level trajectories simulated by a classical ABM, and then fine-tunes the full model end-to-end on the observed macro-level dynamics. Crucially, the classical ABM does not need to be correctly specified. We show that macro-level calibration alone can under-identify agent behavior and that pretraining provides an inductive bias that selects among macro-compatible solutions. Fine-tuning corrects, to first order, the components of the pretrained policy's error that are observable through the aggregates. We give theoretical guarantees on the accuracy of the learned agent behavior. In our main experiments on Schelling segregation, Chiarella financial markets, and predator--prey models with deliberately misspecified pretraining rules, M2M achieves comparable or better macro-level predictive accuracy while recovering substantially more accurate agent-level behavior than macro-only training. These results show how misspecified classical ABMs can provide a useful inductive bias for learning flexible ABMs from aggregate observations.",
+  "link": "https://arxiv.org/abs/2612.18257",
+  "score": 2,
+  "why": "Neural ABM inductive bias, no finance application.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.18365",
+  "source": "arXiv",
+  "title": "Market Making and Informed Trading: Leakage of Information and Adverse Selection",
+  "abstract": "We characterize the equilibrium between an informed trader and a monopolist market maker who cannot distinguish informed orders from the orders of price-sensitive uninformed traders. The informed trader has private information about the drift of the asset's fundamental value, which we call the signal, and responds optimally to the quotes. The market maker anticipates this response when she sets her quotes and decides how much to pay for the signal. In equilibrium, she mitigates adverse selection costs without the signal when she skews her quotes with respect to her inventory. When she uses the signal, her quotes leak her information to the informed trader. The leak can improve his estimate and increase the market maker's adverse selection costs, and, in some cases, the cost of the leak exceeds the benefit of better-informed quotes, so she prefers not to use the signal.",
+  "link": "https://arxiv.org/abs/2612.18365",
+  "score": 2,
+  "why": "Theoretical market making model, no data.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.18974",
+  "source": "arXiv",
+  "title": "A Base-Anchored Representation of Fitted Loss Models",
+  "abstract": "Modern loss models produce predictions through increasingly diverse fitting methods and internal representations. But a useful actuarial interpretation requires consistent definitions of baseline risk, individual rating effects, and interactions. A model's own terms do not, in general, supply these, because different allocations among main effects and interactions (i.e. different coding schemes) can give identical predictions. We show that when a model is combined with a chosen base level, the anchored functional decomposition provides an exact and unique set of rate relativities, each of which depends only on its own variables, is neutral whenever any of them is at base, and requires no reference portfolio. We suggest that the resulting relativity functions provide common objects for inspecting and comparing fitted models across model families. Relativities read directly from GLM coefficients in which the fitted model already satisfies the base conditions are a special case. In general, the base-anchored functions evaluated for a given policy are the actual rate relativities, which supports their use in existing rating plans and regulatory review. We give a constructive derivation and discuss the limits imposed by interaction order and model support.",
+  "link": "https://arxiv.org/abs/2612.18974",
+  "score": 2,
+  "why": "Actuarial loss model anchoring, no finance ML.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7778119",
+  "source": "SSRN",
+  "title": "Symmetry, Breaking, and Restoration in Financial Spacetime: A Theoretical and Quantitative Framework from Long-term Trade-offs and Capital Allocation to Statistical Arbitrage and Advanced Algorithms",
+  "abstract": "Classical physics achieves high predictive power when a stable structural cause-and- effect ontology allows deductive, inductive, and abductive inference over low- dimensional state spaces. Financial markets, by contrast, operate as hypercomplex adaptive systems characterized by high degrees of freedom, heterogeneous agents, non-ergodicity, and reflexivity. Rather than deriving deterministic trajectories from invariant laws, quantitative and fundamental finance analyze how temporary departures from equilibrium—market asymmetries—emerge and decay across space and time. This paper proposes a unified framework that treats market equilibrium as a symmetry condition (no-arbitrage and valuation consistency) and frames trading and investing as the exploitation of symmetry breaking and its restoration. Across timescales ranging from milliseconds to multiple years, the same mathematical principles govern dispersion, stochastic reversion, and valuation: higher moments and risk dispersion capture structural departures from Gaussian symmetry, stationary mean-reverting processes such as the Ornstein–Uhlenbeck process model dynamic pull-back toward equilibrium, and Discounted Cash Flow DCF valuation anchors long-run fundamental convergence. Finally, the paper examines structural breaks, model risk, and liquidity constraints under which expected symmetry fails to return. AI Assistance Disclosure: During the preparation of this manuscript, the author utilized Google Gemini to assist with structural organization, mathematical formalization, and language refinement, and subsequently reviewed, verified, and edited the entire content, assuming full responsibility for the final work.",
+  "link": "https://www.ssrn.com/abstract=7778119",
+  "score": 1,
+  "why": "Pure theoretical physics analogy, no data.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.12276",
+  "source": "arXiv",
+  "title": "Invisible Hand Theorem at Walras's Bourse",
+  "abstract": "Léon Walras described tâtonnement as groping towards equilibrium without conscious direction amid the hustle and bustle of the bourse, where prices are criés au hasard (called out at random). Friedrich Hayek developed the informational dimension, with his thesis interpreted as stating that prices transmit information about aggregate relative scarcity and no more, and that the ever-changing economy cannot be evaluated or resampled at will. Modelling Walras's groping and Hayek's invisibility at the level of generality of classical general equilibrium theory has remained largely unresolved. It is perhaps the most important open problem in economics. In this paper we develop a stochastic model of Walras's bourse and prove an Invisible Hand theorem for that model that gives a purely frequentist formulation of groping by Walras's auctioneer and of Hayek's invisibility, and applies to every aggregate economy of Debreu (1959, Section 5.6). A coin-flip example involving two well-behaved economies with three commodities, randomised as in Green and Majumdar (1975), shows the generality of our result relative to the classical stability literature. We also use the Debreu-Sonnenschein-Mantel theorem to provide stronger invisibility results in a more specific setting of a disaggregated economy, where the disaggregation is not observed.",
+  "link": "https://arxiv.org/abs/2612.12276",
+  "score": 1,
+  "why": "Pure general equilibrium theory, no data.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.18482",
+  "source": "arXiv",
+  "title": "Feynman-Kac forward-backward interference for quantum option pricing",
+  "abstract": "We study quantum option pricing using the forward and backward forms of the Feynman-Kac formula. By conditioning at an intermediate date, the option value can be expressed as a pairing between a discounted forward distribution and a backward continuation value. We construct a quantum circuit that retains both evolutions in superposition and estimates their pairing by interference. For European puts and calls, put-call parity allows us to work with the common time value, which vanishes as the spot tends to zero or infinity. Subtracting intrinsic value introduces a Dirac source, which we remove by a Green-function correction. We approximate the remaining pricing equation by a Fourier series and apply Schrödingerization to solve it using a quantum circuit. We show that, with a continuous auxiliary coordinate and exact propagation, the interference measurement recovers the option price given by the Fourier approximation for any choice of intermediate date. For a Black-Scholes put, we compare the prices obtained from Qrisp statevector simulations with those obtained by solving the same equations directly on the auxiliary grid, by solving the Fourier pricing equation without the auxiliary coordinate, and by the Black-Scholes formula. This separates errors due to the circuit, the auxiliary grid and the Fourier approximation.",
+  "link": "https://arxiv.org/abs/2612.18482",
+  "score": 1,
+  "why": "Quantum option pricing theory, irrelevant.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.18498",
+  "source": "arXiv",
+  "title": "ResGate: A Category Firewall for Selectively Serving Abliterated Language Models",
+  "abstract": "Standard language models frequently refuse legitimate cybersecurity prompts, leading security researchers to remove refusal directions from open-weight models (\"abliteration\"). However, an abliterated model complies not only with cybersecurity requests, but also with far more dangerous requests--such as building bioweapons, making destructive weapons, financial theft, and spreading hate--posing severe threats to human safety if served directly. We introduce ResGate, a single-pass category firewall for purposefully and responsibly serving abliterated language models. ResGate restricts weight edits to a narrow band of middle layers and checks each incoming prompt at an earlier, unmodified layer using a lightweight linear probe--acting like a precompiled application signature in a network firewall, computed in closed form without gradient descent. For prompts scoring at or above threshold, ResGate activates the edited middle layers; for prompts scoring below threshold, it bypasses all weight edits in the same forward pass and executes the unmodified base weights (returning the exact same response under deterministic decoding and matched batching). Across four dense and Mixture-of-Experts models, ResGate raises cybersecurity compliance to 85.9% while routing roughly nine in ten held-out harmful requests back to the unedited base model.",
+  "link": "https://arxiv.org/abs/2612.18498",
+  "score": 1,
+  "why": "LLM safety firewall, not financial ML.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.18619",
+  "source": "arXiv",
+  "title": "A Modular Framework for Disruption-Aware Infrastructure Maintenance Planning: Endogenous Project Formation, Counterfactual Service Loss, and Evidence from Copenhagen",
+  "abstract": "Maintenance planning for networked infrastructure is often separated into two decisions: identifying assets in poor condition and deciding which interventions fit the available budget. This separation overlooks a practical consequence of maintenance: taking an asset out of service can alter flows throughout the network and impose losses on its users. We formulate a modular data-to-decision framework that links asset-condition observations, endogenous formation of implementable projects, counterfactual service-flow analysis, and budgeted portfolio selection. The framework is general at the level of interfaces. Its condition, intervention, flow, and loss modules are deliberately domain-specific, while the project-generation and portfolio-selection logic is retained across applications. The empirical specialization uses pavement measurements and an OpenStreetMap road graph in the Copenhagen area. Candidate workzones are generated from condition-derived hotspots, and their service consequences are estimated from multi-origin--destination rerouting under simulated closures. Accounting for disruption changes the preferred portfolio under the same budget. Across 30 independent OD samples, the three most disruptive projects retain their ranks in every replicate, while the automatically scaled disruption-aware model selects the same low-disruption project in 29 runs. The results show not only that service disruption can affect maintenance priorities, but also the budget and preference regimes in which the decision changes. The Copenhagen application establishes the usefulness of the architecture for a road network; transfer to other infrastructures requires replacement and validation of the corresponding physical service model.",
+  "link": "https://arxiv.org/abs/2612.18619",
+  "score": 1,
+  "why": "Copenhagen road maintenance, not financial network.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.18873",
+  "source": "arXiv",
+  "title": "Toward Distributionally Robust Decision-Focused Learning",
+  "abstract": "Decision-focused learning often relies on point predictions or decides under a single learned distribution, leaving downstream decisions vulnerable to model error. We propose a distributionally robust framework for decision-focused learning that learns a conditional distribution and conformally calibrates a Wasserstein ambiguity set around it. We use empirical Sinkhorn divergences as nonconformity scores, with corrections for entropic regularization and finite-sample estimation error. Under exchangeability and suitable concentration assumptions, the resulting Wasserstein-1 and squared Wasserstein-2 ambiguity sets contain the true conditional distribution with finite-sample marginal coverage. On the coverage event, the robust objective upper-bounds the true conditional expected task loss. We derive gradients through calibration and downstream optimization under regularity conditions, enabling end-to-end task-aware training. Portfolio allocation experiments show improved decision quality over two-stage and stochastic decision-focused baselines.",
+  "link": "https://arxiv.org/abs/2612.18873",
+  "score": 1,
+  "why": "Generic distributionally robust learning, no finance.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.17498",
+  "source": "arXiv",
+  "title": "DAFEX: Direction-Aware Behavioral Filtering and Statistical Fingerprinting in Android System Call Analysis",
+  "abstract": "Behavioral analysis through system call monitoring provides a robust basis for dynamic Android malware detection. However, many benign applications exhibit malicious-like behaviors within datasets, thereby degrading model reliability and limiting practical deployment. We propose DAFEX (Direction-Aware Feature EXceedance), a statistical filtering framework designed to improve the reliability and trustworthiness of behavioral malware detection systems. DAFEX models system call sequences using interpretable statistical descriptors. These include entropy, burstiness, volatility, and suspicious call ratios that capture behavioral irregularities. It employs a direction-aware percentile thresholding mechanism with a $k$-of-$n$ voting scheme to eliminate benign samples that exhibit malware-like statistical patterns. The approach quantifies the impact of filtering through discriminative gap, effect size, and bootstrap stability metrics. Experiments on 5,820 Android applications demonstrate that a moderate configuration ($k = 3$, $P_{80}$) provides the best trade-off between benign pruning and malware coverage, improving both detection accuracy and dataset integrity. Combining interpretability, efficiency, and statistical rigor, DAFEX offers a lightweight, explainable enhancement to behavioral security pipelines, especially for Android and Internet of Things environments.",
+  "link": "https://arxiv.org/abs/2612.17498",
+  "score": 0,
+  "why": "Android malware detection, not finance.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.17688",
+  "source": "arXiv",
+  "title": "Local Beats Global: Exploiting Low-Fidelity Structure in High-Dimensional Multi-Fidelity Bayesian Optimisation",
+  "abstract": "Multi-fidelity Bayesian optimisation (MFBO) reduces the cost of expensive black-box optimisation by exploiting inexpensive lower-fidelity evaluations. Existing methods primarily use these evaluations to improve global surrogate refinement models, yet under sparse evaluation budgets in high-dimensional spaces, this strategy often becomes ineffective, causing canonical MFBO methods to underperform their single-fidelity counterparts. This raises a fundamental question: where does the value of lower-fidelity evaluations lie under sparse high-dimensional budgets? We hypothesise that their value lies in guiding local optimisation structure through reliable search directions rather than in improving global surrogate refinement models. To test this hypothesis, we propose Structure-Aware Multi-Fidelity Bayesian Optimisation (SA-MFBO), which integrates adaptive low-fidelity directional search with target-fidelity Bayesian optimisation. Our analysis is consistent with this hypothesis, showing that local directional rounds remain productive while the adaptive portfolio retains target-fidelity search. SA-MFBO achieves lower median error in 75% of 92 comparisons across 12 benchmarks spanning from 1 to 180 dimensions, 2 fidelity regimes, and 4 baselines, attaining the best mean rank in both fidelity regimes and ranking best on the d >= 50 benchmark group in both. Together, these findings are consistent with the hypothesis that, under sparse high-dimensional budgets, the value of lower-fidelity evaluations lies in their local exploitation through optimisation structure.",
+  "link": "https://arxiv.org/abs/2612.17688",
+  "score": 0,
+  "why": "Generic Bayesian optimization, no finance link.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.18604",
+  "source": "arXiv",
+  "title": "How Far Can Draft Trees Go? Establishing and Approaching the Throughput Oracle in Speculative Decoding",
+  "abstract": "Speculative decoding accelerates autoregressive language models by verifying draft tokens in parallel, while tree-based variants further expose multiple candidate continuations to the target model. Existing tree-construction methods, however, optimize acceptance or expected progress without accounting for how topology affects the end-to-end latency of each decoding iteration. This objective mismatch can favor trees that accept more tokens but deliver lower actual throughput. We close this gap with a posterior statewise throughput Oracle that jointly accounts for committed progress and device-calibrated loop time. Over a finite executable proposal supertree, we formulate Oracle construction as a fractional optimization problem and solve it exactly using a mixed-integer linear representation of the latency model. To the best of our knowledge, this is the first exact offline method for selecting a throughput-optimal tree at each decoding state. However, the Oracle relies on posterior target outcomes and therefore cannot be used at deployment time. We further introduce a shared portfolio of at most K reusable tree topologies and optimize it to retain as much of the Oracle's throughput as possible. We solve the single-topology case (K=1) exactly and develop an alternating algorithm for K>1 with monotonic improvement and finite termination. Across the three-model, five-workload comparison, our method improves throughput over Native EAGLE-3 by 9.2% on average and up to 24.4%, and outperforms recent EAGLE-3-based extensions in most settings. These gains are achieved with only one frozen shared topology, which retains 91.7% of the evaluated statewise-Oracle value; the K=4 topology portfolio retains 99.1%.",
+  "link": "https://arxiv.org/abs/2612.18604",
+  "score": 0,
+  "why": "Speculative decoding systems, no finance.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ }
+]

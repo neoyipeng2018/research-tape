@@ -6,6 +6,34 @@
   <description>A daily AI-in-finance research tape: arXiv and SSRN, six items or fewer.</description>
   <language>en</language>
   <item>
+    <title>Writing Rules and Returns-Only Inputs for Better Evaluation of LLM Trading Agents in Financial Backtests across Three Markets</title>
+    <link>https://arxiv.org/abs/2612.17914</link>
+    <description>Fixed LLM trading rules beat daily decisions at 15x lower token cost, while returns-only inputs preserve backtest integrity.</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.17914</guid>
+  </item>
+  <item>
+    <title>Judge the Process Before the Profit: A Pre-Registered, Forward-Only Protocol for Evaluating LLM Trading Systems</title>
+    <link>https://www.ssrn.com/abstract=7778498</link>
+    <description>Forward-only deterministic execution plus preregistered operational gates must judge LLM trading systems before any profit counts.</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7778498</guid>
+  </item>
+  <item>
+    <title>What Can Machine Learning Learn About Bitcoin&#x27;s Next-Day Direction?</title>
+    <link>https://arxiv.org/abs/2612.18797</link>
+    <description>No machine learner beats a constant Bitcoin next-day forecast out of sample, and directional skill vanishes beyond development.</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.18797</guid>
+  </item>
+  <item>
+    <title>Expected Returns and Large Language Models</title>
+    <link>https://arxiv.org/abs/2612.17923</link>
+    <description>Cash-flow news and expectation revisions from LLM embeddings best predict next-day returns, persisting past model knowledge cutoffs.</description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.17923</guid>
+  </item>
+  <item>
     <title>Generative Models in Market Microstructure : Tokenising The Order-Event Stream</title>
     <link>https://www.ssrn.com/abstract=7777558</link>
     <description>A single fractile map on a warped grid recovers 92 percent of aggregate order size versus 66 percent for TradeFM hybrid binning.</description>
@@ -753,27 +781,6 @@
     <description>Additional reward penalties do not consistently improve reinforcement learning trading performance.</description>
     <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7686764</guid>
-  </item>
-  <item>
-    <title>Contextualizing Corporate Governance with AI Proxy Advice: Evidence from Proxy Contests</title>
-    <link>https://www.ssrn.com/abstract=7683760</link>
-    <description>Contextual AI proxy advice outperforms traditional advisor returns by six to seven percentage points in proxy contests.</description>
-    <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7683760</guid>
-  </item>
-  <item>
-    <title>Measuring Market Rationality: The Boundaries of an Information Ecology Health Index A Three-Layer Test of Explanation, Prediction, and Early Warning</title>
-    <link>https://www.ssrn.com/abstract=7686569</link>
-    <description>The Information Ecology Health Index explains but does not predict or warn about extreme volatility.</description>
-    <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7686569</guid>
-  </item>
-  <item>
-    <title>Conformal Risk Certificates for Portfolio Optimization Under Uncertainty: A Gated Reinforcement-Learning Approach</title>
-    <link>https://arxiv.org/abs/2611.14699</link>
-    <description>Gated conformal risk control removes all out-of-sample semantic limit breaches at a 100-basis-point return cost.</description>
-    <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.14699</guid>
   </item>
 </channel>
 </rss>

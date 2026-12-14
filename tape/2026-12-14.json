@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-14",
+ "scanned": 21,
+ "lanes": [
+  "arXiv",
+  "SSRN"
+ ],
+ "items": [
+  {
+   "key": "2612.17914",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.17914",
+   "title": "Writing Rules and Returns-Only Inputs for Better Evaluation of LLM Trading Agents in Financial Backtests across Three Markets",
+   "claim": "Fixed LLM trading rules beat daily decisions at 15x lower token cost, while returns-only inputs preserve backtest integrity."
+  },
+  {
+   "key": "10.2139/ssrn.7778498",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7778498",
+   "title": "Judge the Process Before the Profit: A Pre-Registered, Forward-Only Protocol for Evaluating LLM Trading Systems",
+   "claim": "Forward-only deterministic execution plus preregistered operational gates must judge LLM trading systems before any profit counts."
+  },
+  {
+   "key": "2612.18797",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.18797",
+   "title": "What Can Machine Learning Learn About Bitcoin's Next-Day Direction?",
+   "claim": "No machine learner beats a constant Bitcoin next-day forecast out of sample, and directional skill vanishes beyond development."
+  },
+  {
+   "key": "2612.17923",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.17923",
+   "title": "Expected Returns and Large Language Models",
+   "claim": "Cash-flow news and expectation revisions from LLM embeddings best predict next-day returns, persisting past model knowledge cutoffs."
+  }
+ ]
+}
