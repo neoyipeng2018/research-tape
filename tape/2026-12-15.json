@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-15",
+ "scanned": 58,
+ "lanes": [
+  "arXiv",
+  "SSRN"
+ ],
+ "items": [
+  {
+   "key": "10.2139/ssrn.7780318",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7780318",
+   "title": "LenderBench: Benchmarking Specialized Decision Models for Private Credit",
+   "claim": "A gradient-boosted model reading full lender portfolios beats Claude Opus on lender ranking, but not on point-in-time inputs."
+  },
+  {
+   "key": "2612.21640",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.21640",
+   "title": "VIC-HTN: Verifiable Intent Compilation with LLMs as Untrusted Parsers",
+   "claim": "VIC-HTN raises transaction-argument correctness over LLM-only baselines by up to 35.1 percentage points across nine parsers."
+  },
+  {
+   "key": "2612.22068",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.22068",
+   "title": "QuantModelBench: Can AI Agents Build Financial Models That Generalize?",
+   "claim": "All five agent-model systems trail the t-statistic rule in factor timing and MLP in stock selection."
+  },
+  {
+   "key": "2612.19340",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.19340",
+   "title": "The Missing Response Rule: How AI Informed Traders Misjudge Their Own Price Impact",
+   "claim": "Reasoning models fail to anticipate price impact until told how market makers expect informed orders to vary with value."
+  },
+  {
+   "key": "2612.21344",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.21344",
+   "title": "Implied Volatility Surface Forecasting Under Earnings-Driven Distribution Shift: Transfer from Ordinary Trading Days",
+   "claim": "Event-LoRA matches full fine-tuning with 42 times fewer trainable weights and beats linear regression on earnings events by 22 percent."
+  },
+  {
+   "key": "10.2139/ssrn.7780221",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7780221",
+   "title": "When a Calibrated VaR Fails Its Backtest: Overlapping Losses and Shared Volatility Estimates",
+   "claim": "A standard independence VaR backtest rejects 16.27 percent of correctly calibrated ten-day histories, versus 5.04 percent for a Monte Carlo rank test."
+  }
+ ]
+}
