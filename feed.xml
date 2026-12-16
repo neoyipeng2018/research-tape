@@ -6,6 +6,34 @@
   <description>A daily AI-in-finance research tape: arXiv and SSRN, six items or fewer.</description>
   <language>en</language>
   <item>
+    <title>What Didn&#x27;t Work: An Autopsy of 34 Systematic Trading Strategies</title>
+    <link>https://www.ssrn.com/abstract=7788018</link>
+    <description>A centered smoothing filter inflated one strategy&#x27;s Sharpe ratio from 0.46 to 1.98 while passing every test except look-ahead detection.</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7788018</guid>
+  </item>
+  <item>
+    <title>Do Tax Signals Improve Machine-Learning Detection of Accounting Fraud? Evidence from U.S. Public Firms Using Explainable AI</title>
+    <link>https://www.ssrn.com/abstract=7785578</link>
+    <description>Tax signals add no reliable out-of-sample fraud detection power, leaving RUSBoost AUC unchanged and cutting gradient-boosted AUC.</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7785578</guid>
+  </item>
+  <item>
+    <title>Making the GRADE: A Joint Investor-AI Calibration of Disclosure Effectiveness</title>
+    <link>https://www.ssrn.com/abstract=7825698</link>
+    <description>Quantified performance explanations and consistent operating metrics carry more disclosure weight than management forecasts or readability.</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7825698</guid>
+  </item>
+  <item>
+    <title>Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review</title>
+    <link>https://arxiv.org/abs/2612.23208</link>
+    <description>High label agreement on compressed fraud models can mask review-queue changes of up to 68 percent.</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.23208</guid>
+  </item>
+  <item>
     <title>LenderBench: Benchmarking Specialized Decision Models for Private Credit</title>
     <link>https://www.ssrn.com/abstract=7780318</link>
     <description>A gradient-boosted model reading full lender portfolios beats Claude Opus on lender ranking, but not on point-in-time inputs.</description>
@@ -774,13 +802,6 @@
     <description>Compliance gates that block self-crossing orders cut agent fill rates without proving the agent follows broader trading rules.</description>
     <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2611.18493</guid>
-  </item>
-  <item>
-    <title>Tycheon: Calibrated Uncertainty, Risk Translation and Leakage-Guarded Evaluation for Financial Time-series Foundation Models</title>
-    <link>https://www.ssrn.com/abstract=7689081</link>
-    <description>No model including zero-shot Kronos-mini was statistically distinguishable from a random walk on a small synthetic benchmark.</description>
-    <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7689081</guid>
   </item>
 </channel>
 </rss>

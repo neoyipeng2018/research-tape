@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-16",
+ "scanned": 38,
+ "lanes": [
+  "arXiv",
+  "SSRN"
+ ],
+ "items": [
+  {
+   "key": "10.2139/ssrn.7788018",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7788018",
+   "title": "What Didn't Work: An Autopsy of 34 Systematic Trading Strategies",
+   "claim": "A centered smoothing filter inflated one strategy's Sharpe ratio from 0.46 to 1.98 while passing every test except look-ahead detection."
+  },
+  {
+   "key": "10.2139/ssrn.7785578",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7785578",
+   "title": "Do Tax Signals Improve Machine-Learning Detection of Accounting Fraud? Evidence from U.S. Public Firms Using Explainable AI",
+   "claim": "Tax signals add no reliable out-of-sample fraud detection power, leaving RUSBoost AUC unchanged and cutting gradient-boosted AUC."
+  },
+  {
+   "key": "10.2139/ssrn.7825698",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7825698",
+   "title": "Making the GRADE: A Joint Investor-AI Calibration of Disclosure Effectiveness",
+   "claim": "Quantified performance explanations and consistent operating metrics carry more disclosure weight than management forecasts or readability."
+  },
+  {
+   "key": "2612.23208",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.23208",
+   "title": "Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review",
+   "claim": "High label agreement on compressed fraud models can mask review-queue changes of up to 68 percent."
+  }
+ ]
+}
