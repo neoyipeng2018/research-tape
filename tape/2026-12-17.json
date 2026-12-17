@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-17",
+ "scanned": 13,
+ "lanes": [
+  "SSRN"
+ ],
+ "items": [
+  {
+   "key": "10.2139/ssrn.7794620",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7794620",
+   "title": "No Peeking: A Self-Refreshing Benchmark for Look-Ahead Bias in LLM Forecasts of Market Reactions to Corporate Filings",
+   "claim": "On post-cutoff 8-K filings, the best of 11 open LLMs forecasts market reactions no better than TF-IDF, with no significant memorization effect."
+  },
+  {
+   "key": "10.2139/ssrn.7795060",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7795060",
+   "title": "Does the Order Boundary Hold? A Pre-Registered Source Audit of Execution-Safety Semantics in Open-Source Trading Agents",
+   "claim": "At the audited commits, only 4 of 40 open-source trading agents implement idempotent order submission under a pre-registered definition."
+  }
+ ]
+}

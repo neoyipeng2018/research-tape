@@ -6,6 +6,20 @@
   <description>A daily AI-in-finance research tape: arXiv and SSRN, six items or fewer.</description>
   <language>en</language>
   <item>
+    <title>No Peeking: A Self-Refreshing Benchmark for Look-Ahead Bias in LLM Forecasts of Market Reactions to Corporate Filings</title>
+    <link>https://www.ssrn.com/abstract=7794620</link>
+    <description>On post-cutoff 8-K filings, the best of 11 open LLMs forecasts market reactions no better than TF-IDF, with no significant memorization effect.</description>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7794620</guid>
+  </item>
+  <item>
+    <title>Does the Order Boundary Hold? A Pre-Registered Source Audit of Execution-Safety Semantics in Open-Source Trading Agents</title>
+    <link>https://www.ssrn.com/abstract=7795060</link>
+    <description>At the audited commits, only 4 of 40 open-source trading agents implement idempotent order submission under a pre-registered definition.</description>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7795060</guid>
+  </item>
+  <item>
     <title>What Didn&#x27;t Work: An Autopsy of 34 Systematic Trading Strategies</title>
     <link>https://www.ssrn.com/abstract=7788018</link>
     <description>A centered smoothing filter inflated one strategy&#x27;s Sharpe ratio from 0.46 to 1.98 while passing every test except look-ahead detection.</description>

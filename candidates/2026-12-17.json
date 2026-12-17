@@ -1,0 +1,132 @@
+[
+ {
+  "key": "10.2139/ssrn.7794620",
+  "source": "SSRN",
+  "title": "No Peeking: A Self-Refreshing Benchmark for Look-Ahead Bias in LLM Forecasts of Market Reactions to Corporate Filings",
+  "abstract": "Large language models (LLMs) are increasingly used to forecast how markets react to corporate disclosures, but their pre-training corpora contain the very outcomes they are asked to predict. We introduce NoPeek-8K, a benchmark of SEC Form 8-K filings paired with the market-adjusted stock reaction that followed, built from public data by an open pipeline that extends it as new filings complete their reaction window; its headline test split only contains filings published after every model we evaluate was released. A look-ahead probe crosses the period (before vs. after the training cutoff) with the text (original vs. anonymized) and estimates memorization as a difference-in-differences (DiD). A controlled post-training study of a 0.5B-parameter student compares hindsight distillation, in which a teacher that sees the realized outcome writes the reasoning an analyst could have written beforehand, with outcome-blind rationales and direct labels on identical filings, then applies DPO and GRPO with Brier-score and grounding rewards. The primary comparisons were pre-registered. On the first release (19,783 filings), the best of 11 open models (0.5B–8B parameters) reaches an AUC of 0.531 after the cutoff, below the 0.537 of a TF-IDF classifier, and no model shows a significant memorization effect, alone or pooled (mean DiD 0.005, 95% CI [-0.008, 0.017]). Hindsight hurts: students distilled from hindsight rationales rank filings worse than those distilled from outcome-blind ones (ΔAUC -0.018 [-0.031, -0.006]) and are worse calibrated (ΔECE 0.054 [0.038, 0.069]), stating more extreme probabilities, like their teacher. DPO and GRPO change them little: the best calibrated variant (ECE 0.146) remains far from a student trained on direct labels (0.040). Code, data and rationales are released.",
+  "link": "https://www.ssrn.com/abstract=7794620",
+  "score": 8,
+  "why": "Look-ahead-clean LLM benchmark on 8-K reactions; open pipeline, DiD test",
+  "judge": "haiku"
+ },
+ {
+  "key": "10.2139/ssrn.7795060",
+  "source": "SSRN",
+  "title": "Does the Order Boundary Hold? A Pre-Registered Source Audit of Execution-Safety Semantics in Open-Source Trading Agents",
+  "abstract": "Open-source trading agents can send orders to real venues. When a request times out, a process restarts, market data ages or two decisions run at once, correct behaviour depends on code at the order boundary, not on the decision model. We audited the source code of 40 open-source trading agents that send orders from an automated decision, drawn in a pre-registered random order from a frame of 265 GitHub repositories (245 after excluding 20 pilot repositories). Each repository was coded at a fixed commit on five criteria: idempotent order submission (C1, primary), freshness of market state at submission (C2), reconciliation with the venue (C3), a durable decision record before submission (C4) and concurrency-safe limit reservation (C5). Two language models from different vendors coded all 40 repositories independently: claude-sonnet-5-5 and GPT-6.1 Terra. The registered primary hypothesis was that fewer than half of the repositories implement idempotent submission. Counting a repository as implementing C1 if either coder coded it Full, Delegated or Undetermined, 4 of 40 (10 %; 95 % Wilson interval 4.0 % to 23.1 %) did, and the one-sided exact test rejected the null hypothesis of one half or more (p = 9.3 × 10⁻⁸). Agreement on C1 met the registered rule only at its threshold: raw agreement was 0.90 with a dominant category above 85 %, while Cohen's kappa was −0.05, and the two coders did not agree on any single repository as implementing C1. Both coders coded 27 of the 40 repositories Partial on C1: a protection that is present but holds only on some paths, for some failures or in process memory. Agreement on the other criteria ranged from kappa 0.11 (C3) to 0.70 (C4). The result is a statement about what the code at the commit does under a registered definition; it is not about losses, about repositories in operation, or about venue-side duplicate rules. Both coders are language models and the study has no human coder; this is stated as the main limitation.",
+  "link": "https://www.ssrn.com/abstract=7795060",
+  "score": 7,
+  "why": "Pre-registered audit of execution-safety in real trading agents; practitioner-relevant",
+  "judge": "haiku"
+ },
+ {
+  "key": "10.2139/ssrn.7788859",
+  "source": "SSRN",
+  "title": "JevFit: A Pilot Study of Jev Demonstration Selection across Financial QA Evidence Configurations",
+  "abstract": "We asked whether changing the demonstration selector changes which evidence configuration performs best in financial question answering. We screened 876 SQLite lookup recipes on 60 TAT-QA development questions and shortlisted five route pairs. Within each pair, we held evidence and GLM-5.3-Flash settings fixed and compared lexical and Jev selection from the same candidate pool. Parallel cached context and ontology moved from fifth under lexical selection (45/60 exact matches) to first under Jev selection (51/60). One other pair tied its lexical score and three scored lower. This rank reversal supports evaluating evidence configurations with the decision policy intended for the pipeline. Its stability on unseen reports remains to be tested. AI disclosure. OpenAI Codex assisted with organizing and editing the manuscript, inspecting archived experimental records, and preparing analysis code, figures, and LaTeX. In the experiments, Jev scored candidate demonstrations and GLM-5.3-Flash generated final answers. The official TAT-QA scorer computed EM and F1.",
+  "link": "https://www.ssrn.com/abstract=7788859",
+  "score": 5,
+  "why": "LLM financial QA on TAT-QA; small pilot, rank reversal, no code cited",
+  "judge": "haiku"
+ },
+ {
+  "key": "10.2139/ssrn.7789420",
+  "source": "SSRN",
+  "title": "Does Generative AI Show Up in the Financial Statements? Evidence from Workforce Exposure",
+  "abstract": "After ChatGPT's release, firms whose employees are more exposed to generative AI displayed positive abnormal returns. These returns are widely attributed to anticipated cost savings from AI. We examine whether this workforce exposure to AI is visible in the financial statements of about 2,100 non-financial firms through mid-2026. Our results show that selling, general and administrative (SG&A) expense grew more slowly at more exposed firms than at less exposed firms in the same industry. SG&A was 2.36 percent lower per standard deviation of exposure. Revenue also grew more slowly, which accounts for about half of the SG&A difference. In further tests, we find more frequent restructuring charges at more exposed firms. We do not find changes in margins or headcount. Workforce exposure to generative AI has so far appeared as slower SG&A growth, not as lower headcount. Whether more capable AI models lead to further changes remains to be seen.",
+  "link": "https://www.ssrn.com/abstract=7789420",
+  "score": 5,
+  "why": "Solid firm-level empirics on AI exposure; no direct practitioner method.",
+  "judge": "haiku"
+ },
+ {
+  "key": "10.2139/ssrn.7794518",
+  "source": "SSRN",
+  "title": "Statistical Model Memory Selection In LSTM Neural Networks For Volatility Forecasting",
+  "abstract": "Existing LSTM applications in financial forecasting commonly treat the lookback period as a fixed implementation choice with limited justification. This paper proposes a computationally inexpensive alternative that lets the data choose the lookback, reselecting it for each asset and re-estimation window. Rather than training networks over a grid of candidate sequence lengths, we use the lag order selected by the smallsample corrected Akaike information criterion (AICc) from a linear autoregressive approximation. Using realised volatility for 27 Dow Jones constituents, we compare the AICc-guided LSTM with fixed-lookback and validation-tuned LSTMs. It attains the lowest QLIKE loss, outperforms the conventional one-month lookback at the 10% level in Diebold-Mariano tests, and matches the validation-tuned LSTM at about one-eighth of its computational cost. The selected lookbacks are short, typically 4 to 14 days.",
+  "link": "https://www.ssrn.com/abstract=7794518",
+  "score": 5,
+  "why": "AICc lookback selection for LSTM volatility; solid but incremental",
+  "judge": "haiku"
+ },
+ {
+  "key": "10.2139/ssrn.7790278",
+  "source": "SSRN",
+  "title": "The Economics of Machine Learning in Credit Scoring: Risk, Reliability, and Responsible Lending",
+  "abstract": "Credit scoring models help banks and other financial institutions identify borrowers who may have difficulty repaying their loans. However, identifying risky borrowers is not enough. Banks also need reliable estimates of the probability of repayment problems to make better lending decisions and manage financial risks. This study examines how class weighting and probability calibration affect credit risk estimates and financial decisions. The study uses the publicly available Home Credit Default Risk dataset, which contains 307,511 credit applications. Among these applications, 24,825 (8.07%) experienced repayment problems. Three machine learning models, logistic regression, random forest, and XGBoost are evaluated using five-fold crossvalidation, followed by a detailed comparison of six XGBoost configurations. The results show that class weighting has little effect on the model's ability to identify risky borrowers, with ROC-AUC changing from 0.7682 to 0.7670. However, it increases the Brier loss from 0.0671 to 0.1823 and the average predicted risk from 8.03% to 39.27%. After applying isotonic calibration, the Brier loss decreases to 0.0672, and the average predicted risk returns to 8.07%. Assuming a 45% loss given default and using the original loan amounts as estimated credit exposures, calibration reduces the total portfolio loss estimation error from 24.995 billion to 48.62 million monetary units (MU), a reduction of 99.81%. Statistical tests using bootstrap resampling support this improvement, based on the existing model predictions. The study also finds that previous credit records and external credit-related scores improve predictive performance. However, removing gender from the model does not eliminate differences in outcomes between gender groups. Under the assumed financial conditions, using a decision threshold of 0.2105 instead of 0.50 reduces the estimated cost per application from 19,901.35 to 18,094.16 MU, a reduction of 9.08% (95% bootstrap confidence interval for the difference:-1,949 to-1,657 MU). Overall, the findings suggest that financial institutions should consider not only predictive performance but also probability reliability, financial consequences, and responsible lending practices when evaluating credit scoring models. The financial results represent simulated estimates rather than actual financial savings. Results from data-selected thresholds should also be interpreted with caution because of limitations in the threshold selection process.",
+  "link": "https://www.ssrn.com/abstract=7790278",
+  "score": 4,
+  "why": "Credit-scoring calibration on public Home Credit data; familiar, little new",
+  "judge": "haiku"
+ },
+ {
+  "key": "10.2139/ssrn.7791558",
+  "source": "SSRN",
+  "title": "Hiding the Key Buys Time: Bitcoin's Quantum Exposure and the Market Reaction to an Unnamed Threat",
+  "abstract": "A quantum computer able to run Shor's algorithm would break the elliptic-curve signatures that prove ownership of bitcoin, but only where it can see a public key. This paper examines two consequences. First, it analyses key concealment, the practice of holding coins in addresses that publish only a hash of the key. Drawing on the March 2026 resource estimates of Google Quantum AI, it classifies which outputs concealment protects and which it does not, shows that published on-spend attack probabilities follow from a simple exponential model of block arrival, and explains why estimates of exposed supply range from 10,200 to 10 million BTC. Concealment protects most supply against slow quantum machines but leaves about two Bitcoin spends in five exposed to the first fast machines. Second, it presents an event study of 1 to 5 December 2026, when a US government statement that named no asset preceded a 28.6 per cent fall in bitcoin. Decomposing the fall by timing attributes about half to the statement, a fifth to macroeconomic news and the remainder to a liquidation cascade. Markets did not price exposure across chains, but appeared to reward readiness to migrate.",
+  "link": "https://www.ssrn.com/abstract=7791558",
+  "score": 4,
+  "why": "Bitcoin quantum event study; real chain data but not AI-driven",
+  "judge": "haiku"
+ },
+ {
+  "key": "10.2139/ssrn.7831918",
+  "source": "SSRN",
+  "title": "Granular Credit Registers and Machine Learning for Corporate Default Prediction: An Integrated Framework for Credit Risk Surveillance and Supervisory Stress Testing",
+  "abstract": "Bank credit-risk models see only a single institution's own loan book, and the financial-statement data they rely on is updated only once a year. Both limitations become acute after a structural break, such as a systemic non-performing loan crisis or a pandemic-era payment moratorium. Drawing on granular loan-level reporting under AnaCredit, this paper develops an integrated supervisory framework that converts system-wide borrower information into credit ratings, early-warning signals and scenario-dependent stressed default rates. It is estimated on the Greek corporate loan book, one of the most severe post-crisis settings in the euro area, combining loan-level credit data with company financial statements across more than 40,000 borrower-year observations from 2019 to 2025. Four architecturally distinct statistical and machine-learning models are benchmarked and combined. Relative to the best individual model, the resulting ensemble improves out-of-time discrimination (PR-AUC) by 23 per cent and detects 26 per cent more defaults once its classification threshold is recalibrated. An analysis of the characteristics driving each prediction identifies apparent false alarms that are financially indistinguishable from confirmed defaults, and recasts them as a priority supervisory watchlist. Estimated default probabilities are mapped to a rating scale for monitoring at system and bank level. A macroeconomic overlay, estimated by Bayesian model averaging, then translates adverse scenarios into stressed default rates that vary by rating grade, supporting top-down stress testing and providing an independent benchmark against banks' own projections.",
+  "link": "https://www.ssrn.com/abstract=7831918",
+  "score": 4,
+  "why": "Single-country Greek credit default ML; benchmarked models, transferable value limited",
+  "judge": "haiku"
+ },
+ {
+  "key": "10.2139/ssrn.7790358",
+  "source": "SSRN",
+  "title": "AI and Democratization versus Discrimination in Tournament Markets",
+  "abstract": "Generative AI lowers the cost of producing a lot of work in tournament markets, i.e., markets in which noisy evaluators allocate a fixed number of slots, such as publications in top journals, places on conference programs, and entry-level jobs in investment banking. In research, our prime example, AI substitutes for the help with coding, data work, and writing, help that elite institutions have traditionally supplied more of. We show that this need not democratize tournament outcomes. By compressing differences in execution and raising submission volume, AI lowers the signal-to-noise ratio of evaluation. Bayesian evaluators then rely more on group priors, and outsiders, whose work they read less precisely, lose slots even when AI closes the quality gap. This precision gap arises endogenously when evaluators know insiders' track records better. Using 290,174 NBER and SSRN working papers, we find that outsiders' papers have become 2.9 percentage points less likely to rank in the top decile of SSRN downloads within their posting month and eJournal, which widens the gap by more than a third. Slower outcomes, such as publication in top journals and conference programs, have not moved yet.",
+  "link": "https://www.ssrn.com/abstract=7790358",
+  "score": 3,
+  "why": "Tournament-market theory with research-publication data; little finance practice",
+  "judge": "haiku"
+ },
+ {
+  "key": "10.2139/ssrn.7791219",
+  "source": "SSRN",
+  "title": "Who Discloses Bad Safety News? Equity Sales and AI Risk Disclosure",
+  "abstract": "Why would an AI firm warn investors about its own technology just before selling them shares? Adverse safety evidence can be good news about capability because more capable systems more often behave in alarming ways. In our model, legacy owners decide whether to disclose such evidence before selling equity, and disclosure can trigger regulatory costs that are sufficiently lower for more capable firms. Once equity sales make universal silence unsustainable, only high-capability firms disclose, and a warning identifies them. As owners sell more, low-capability firms issue the same warning. Warnings become more common precisely when they become less informative with regard to capability.",
+  "link": "https://www.ssrn.com/abstract=7791219",
+  "score": 3,
+  "why": "Signaling model of AI safety disclosure; theory without implementable method",
+  "judge": "haiku"
+ },
+ {
+  "key": "10.2139/ssrn.7793519",
+  "source": "SSRN",
+  "title": "Global valuation monoculture and international financial spillovers Why lower individual prediction error can increase systemic mortgage risk",
+  "abstract": "More accurate valuation models can make mortgage credit riskier for the system as a whole. This paper shows when. In a hierarchical factor model, appraisal errors have a part specific to each loan, a part shared within a country and a part shared across countries through a common model. Expected stressed losses depend only on the accuracy of each valuation; the dependence of errors decides the tail. Five results follow. The global part of model error cannot be diversified away across countries. A more accurate technology lowers systematic error only if its accuracy gain exceeds a simple ratio of non-diversifiable error shares. A larger global share of error leaves expected loss unchanged but increases aggregate loss in the convex order, so expected shortfall and the probability of joint large losses rise. Through banks active in several countries, it also raises expected capital shortfalls and cross-border credit contraction, although no lender interacts with another. In an illustrative calibration with €10 billion of collateral in two jurisdictions, moving from local to shared AI models raises the 99% expected shortfall by 11,4% and the probability of joint large losses fourfold at equal expected loss. A shared model breaks even with a plural benchmark only if its error is below 38% of the benchmark error. These model-implied results hold with fat tails, finite portfolios and default that rises with overvaluation. The paper proposes supervisory metrics for model lineage, effective valuation diversity and cross-border concentration.",
+  "link": "https://www.ssrn.com/abstract=7793519",
+  "score": 3,
+  "why": "Mortgage valuation-model risk theory; not AI and no implementation path",
+  "judge": "haiku"
+ },
+ {
+  "key": "10.2139/ssrn.7794938",
+  "source": "SSRN",
+  "title": "Whose Agent? Loyalty, Steering, and the Market for Agentic Financial Advice",
+  "abstract": "Agentic financial advice is often defended as a remedy for the advice gap: software that costs little and reaches households whom human advisers never served. But when a product provider pays an agent for a recommendation, whose agent is it? I model advice as a routing rule that maps client circumstances to products, and loyalty as a property of that rule which a client cannot observe from a single recommendation. Under free entry, sponsored agents undercut honest ones, and honest advice survives only among clients who can verify the rule and have enough at stake to pay for it. When steering pays, the honest share of the market is bounded by the share of verifiers who can afford advice. Welfare separates into a mismatch term that payment rules can reduce and a fragility term that scales with the concentration of routing rules and that no payment rule reaches at fixed participation. A cap trades participation against match quality, a ban depends on its reach, and counterfactual-ranking disclosure escapes the trade-off when audits are cheap enough and the ranking is separable. Free advice can raise participation while widening the quality gap by stake. The analysis gives a reason to regulate the ranking an agent would have produced, even though payment disclosure is the easier rule to write.",
+  "link": "https://www.ssrn.com/abstract=7794938",
+  "score": 3,
+  "why": "Theory of sponsored agentic advice; no data or practitioner path",
+  "judge": "haiku"
+ },
+ {
+  "key": "10.2139/ssrn.7792338",
+  "source": "SSRN",
+  "title": "The Recursive Development Economy: AI Displacement, Global Equity and the Return of Work",
+  "abstract": "Uneven diffusion of cognitive and physical artificial intelligence can disrupt employment while leaving communities short of skilled services. The Recursive Development Economy links an income floor and paid cross-border placements to funded local posts, and treats the reproduction of the capacity it builds as conditional: a host may staff its services with its own people, finance them from its own budget, and supply mentors to another community. A two-region simulation, a bargaining game and scenario comparisons examine two illustrative corridors. Across 2,000 simulated worlds per corridor, a local-first rule, which funds every local post that can be staffed and sends mentors only where they are missing, improves host welfare over direct local hiring in 92% and 100% of worlds under a shared budget path, and in 84%-100% when placements are less productive or cost up to twice as much; pure placement loses its advantage once placements cost 50% more. With staffing limits, hosts deliver at most 0.63 onward mentor-years per trainee, below the replacement threshold of 1.4-1.5, yet in the low-capacity corridor onward mentors help a second host staff a service locally in year 3, against year 6 under local hiring. No host finances its services alone within thirty years, and returns from host markets and AI rent cannot fund the program, which needs a durable budget. Fixed-term projects fail when adoption comes late. As the indicators omit losses that income cannot restore, no single statistic should decide. Hosts enter voluntarily, by named service, under a published rights floor.",
+  "link": "https://www.ssrn.com/abstract=7792338",
+  "score": 1,
+  "why": "Development economics simulation; no finance or ML content",
+  "judge": "haiku"
+ }
+]
