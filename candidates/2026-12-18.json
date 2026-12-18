@@ -1,0 +1,352 @@
+[
+ {
+  "key": "10.2139/ssrn.7836058",
+  "source": "SSRN",
+  "title": "Clustered Convergence in Agentic and LLM-Generated Investment Advice",
+  "abstract": "As retail investors turn to large language models (LLMs) and agentic artificial intelligence (AI) for financial advice, recommendations from a small number of AI systems may direct many users towards the same investments. We investigate this possibility through large-scale audits, a seven-agent advisory pipeline, repeated daily runs over month, and a human subject study. In a 25,200-response factorial audit, we find that LLMs respond to investor's risk profiles with appropriate financial recommendations, but within those profiles, the same portfolios recur in what we call \"clustered convergence.\" For example, for conservative long-horizon investors, 23% of all recommendations contain exactly the same five equities; for aggressive long-horizon investors, 15% contain a di!erent set of five equities. In a follow-up audit, we show that requesting fewer securities increases concentration across recommendations. In a fully agentic financial-advice pipeline, risk-specific patterns are robust across approximately one month of daily observations. Finally, in an incentivized online experiment with 450 participants, we find that 71.3% of participants follow the financial advice of the AI agentic pipeline at baseline. When AI convergence is disclosed, 64.7% of participants follow the advice, but when we also disclose AI's historical performance range, advice-following rises to 77.3%, significantly above convergence disclosure alone. Our findings show how AI personalization may create a social dilemma: AI financial advice may be a sensible strategy to choose individually but can carry risks at the collective level and for systemic resilience.",
+  "link": "https://www.ssrn.com/abstract=7836058",
+  "score": 8,
+  "why": "Large audit shows LLM portfolio concentration surprise.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7800322",
+  "source": "SSRN",
+  "title": "Model or Objective? Foundation Models, Loss Functions, and the Economic Value of Volatility Forecasts",
+  "abstract": "Studies report that fine-tuned time-series foundation models beat econometric volatility models, but the two are usually trained on different objectives. We cross HAR and TimesFM 2.5 with three objectives and forecast the one-month variance of 18 US exchange-traded funds since 2012. The objective decides the comparison: TimesFM trails HAR by 20% under log-MSE and leads narrowly under an asymmetric QLIKE that penalizes under-prediction (difference-in-differences t = 10). An exact split of QLIKE into level and dynamics shows why. The objective moves only the level of TimesFM's forecasts, and because the fine-tuned network fits its training sample closely, QLIKE sets that level too low. Fine-tuned Chronos-Bolt shows the same reversal, and the effect shrinks for models that fit their training data less closely. Option-implied variance is the most accurate forecast. Under Basel rules, low forecasts need the least capital but put trading desks in the red zone on 6% to 8% of days.",
+  "link": "https://www.ssrn.com/abstract=7800322",
+  "score": 7,
+  "why": "Foundation-model volatility forecasts; objective mismatch reverses rankings",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.26148",
+  "source": "arXiv",
+  "title": "CAMERA: Coverage-Aware Multimodal Enterprise Risk Assessment",
+  "abstract": "Financial statements can lag behind changes in operating conditions, while news coverage may omit details relevant to corporate risk. Publicly available visual evidence, such as photographs of production facilities and warehouses, can expose physical operating conditions omitted from disclosures. Yet its practical use is constrained by two structural bottlenecks: visual coverage is very sparse and uneven across firms, and scarce risk labels preclude training multimodal semantics from scratch. We address both challenges with Coverage-Aware Multimodal Enterprise Risk Assessment (CAMERA), a framework that embeds a graph-structured low-rank adapter inside a pretrained vision-language model (VLM) to jointly reason over financial records, news, images, and directed corporate relationships. Grounded in an empirical audit of U.S. corporate archives, CAMERA introduces three targeted operators in a shared low-dimensional space: (i) selective cross-modal alignment aligns and fuses verified text-image pairs while retaining unpaired evidence; (ii) missingness-aware hierarchical aggregation pools evidence within and across observed modalities without imputation; and (iii) coverage-aware directed relation aggregation decouples neighbor pooling from channel fusion to avoid inherently favoring denser channels. CAMERA writes each updated firm state to a company token and predicts risk from a subsequent decision token. The VLM can then explain a fixed prediction using dated evidence and message-masking results. On U.S. FY2025 benchmarks, CAMERA outperforms all baselines on multiple metrics. Ablations highlight the complementary contributions of visual and textual evidence, while message masking and case studies reveal how relational information shapes predictions and supports traceable risk explanations.",
+  "link": "https://arxiv.org/abs/2612.26148",
+  "score": 7,
+  "why": "Multimodal VLM risk model with corporate graph",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.26164",
+  "source": "arXiv",
+  "title": "TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans",
+  "abstract": "Continuous-time state-space models such as TickSSM v2 learn compact representations from raw asynchronous trade streams with O(1) per-tick inference, but still need a separate downstream probe for each horizon. TickSSM 3 is a 3.54M-parameter continuous-time order-flow model (width 216, six selective layers, 192 KB constant streaming state). It adds a 16-dimensional causal microstructure stream with a fused Triton zero-order-hold scan, one anchored nested decision head that emits monotone forecasts of realized volatility, trade count, return, order-flow imbalance, and jump probability from 5 seconds to 15 minutes, and a session-local adapter that calibrates only after each horizon has elapsed. On a five-day-gap non-overlapping BTC/ETH transfer test, the zero-shot head leads on order-flow imbalance at 15 seconds, 60 seconds, 5 minutes, and 15 minutes, and on several return, trade-count, and jump targets. Under the same January 8-10, 2025 probe protocol as the tree and linear baselines, a frozen TickSSM 3 state beats TickSSM v2 on 19 of 20 targets. The paper also reports five-venue transfer, a 24-shard futures probe, strategy-coupling markouts on the held-out sessions, and a 60-day zero-shot evaluation on unseen SUIUSDT through 12 December 2026.",
+  "link": "https://arxiv.org/abs/2612.26164",
+  "score": 7,
+  "why": "Continuous-time order-flow model with out-of-sample tests",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7797440",
+  "source": "SSRN",
+  "title": "Trading Small: Efficient Systematic Strategies for Accounts under $5,000",
+  "abstract": "This paper asks which systematic trading strategy offers the most efficient growth for a very small account, on the order of $2,000, trading US exchange-traded funds (ETFs) and cryptocurrencies through a commission-free application programming interface (API) broker. \"Efficient\" is defined precisely: the highest probability of a positive, durable, after-cost edge per unit of risk, given that the account will only ever observe a short and noisy sample of its own returns. We develop the theory a small account must respect (proportional and fixed transaction costs, volatility drag, the Kelly criterion under estimation error, the statistics of the Sharpe ratio, minimum track-record length, multiple-testing corrections and the arithmetic of regular deposits) and derive from it a set of design rules. We then test fourteen published strategies on daily data from 2004 (ETFs) and 2014 (crypto), judging each only on the years it was not tuned on and charging costs at a small retail account's actual rates. Preliminary results: no active ETF rule beat holding the S&P 500 on a risk-adjusted basis after costs; trend filters reduced drawdowns but not returns. A 200-day trend filter on Bitcoin was the only rule that survived out of sample, with an annualized Sharpe ratio of 0.79 against 0.35 for holding Bitcoin and a maximum drawdown of-33% against-67%. After deflating for the seventeen crypto configurations tested, the probability that this edge is genuine is 82%, below the conventional 95% threshold. We pre-register a forward paper-trading protocol (twelve strategies, frozen rules, timestamped decisions and a broker mirror measuring real execution) together with explicit, quantitative criteria for whether any strategy should ever trade real money. A separate intraday experiment (Section 5.8) shows, in theory and on six months of minute data, that trading more often toward a daily profit target only adds cost; one intraday rule, the opening-range breakout, is pre-registered for a forward test. A strategy lab with a once-only holdout then tests new ideas: an overnight SPY rule and a Bitcoin trend ensemble pass and enter forward tests, while insider-purchase clusters, a regime switch and a split of the overnight return by trading session are rejected. Two forward-only experiments use a pinned language model to label company news while fixed rules trade the labels, one at the open and one in the 21:00 night session that US exchanges opened on December 6, 2026. A first-night survey of that session finds index funds cost about 1 bp to trade at night and the median large stock 38 bp. This version is a pre-registration: eleven hypotheses, their decision rules and their sample sizes are fixed here before the forward results exist. Sections marked [TO BE FILLED] will be completed as the forward record accumulates.",
+  "link": "https://www.ssrn.com/abstract=7797440",
+  "score": 6,
+  "why": "Cost-aware systematic backtest with OOS and multiple testing.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7798361",
+  "source": "SSRN",
+  "title": "Comparing Traditional and Machine Learning Estimators of Heterogeneous Treatment Effects: An Empirical Monte Carlo Study of Loan Covenant Violations",
+  "abstract": "Machine learning (ML) methods such as the causal forest, double/debiased machine learning (DML) and the Bayesian causal forest (BCF) are increasingly used to estimate treatment effects that differ across firms, but it is not clear when they work better than traditional methods. We compare eight estimators in an empirical Monte Carlo study of a finance example, the effect of loan covenant violations on firm investment. The covariates are real characteristics of U.S. public firms from the SEC Financial Statement Data Sets, and only the treatment and the outcome are simulated, so the true effect of every firm is known. We use six scenarios that change the amount of heterogeneity, the strength of confounding, the number of covariates, the presence of a hidden confounder and the panel structure of the data. Without hidden confounding, the ML estimators of the average effect are almost unbiased, while OLS and matching with linear controls are biased because the real covariates are skewed and the outcome is nonlinear; adding squared and interaction terms fixes this with ten covariates but not with 50. For firm-level effects, BCF and the causal forest are the most accurate. OLS with interactions performs poorly even when its linear effect model is correct, because it confuses the nonlinear baseline with heterogeneity; Linear DML, which removes the baseline with ML first, reduces its error by 30% to 60%. The ML methods also have limits: no method can handle a hidden confounder, the forest intervals undercover with 50 covariates and larger leaves make this worse, and in panel data the standard errors are too small unless the cross-fitting and the inference account for firm clustering. An application to public data on 401(k) eligibility and household savings shows the same patterns.",
+  "link": "https://www.ssrn.com/abstract=7798361",
+  "score": 6,
+  "why": "Causal ML estimator comparison on SEC firm data",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.25382",
+  "source": "arXiv",
+  "title": "Re-encoding Continuous Markowitz Portfolio Optimization as Discrete QUBO Problems",
+  "abstract": "Continuous mean-variance portfolio optimization admits closed-form or quadratic-programming solutions, but practically relevant variants with lot-size or bit-encoded weights, integer holdings, and cardinality constraints are discrete and NP-hard. We re-encode these problems as Quadratic Unconstrained Binary Optimization (QUBO) instances suitable for quantum annealers and classical samplers, and evaluate two encodings: a bit-encoded weight-discretization QUBO for mean-variance and minimum-variance objectives, and a cardinality-constrained asset-selection QUBO built on a K-medoid market-graph formulation. Cardinality selection recovers the certified best-K subset, yet the in-sample optimum does not win out of sample, so it is a modeling capability rather than an out-of-sample advantage. A quartic volatility-band constraint is handled by outer-gamma bisection over degree-2 solves, which lands in band on all tested instances, whereas single-solve quadratization is only about half cap-feasible. Both Markowitz encodings are convex-cored and near-degenerate, leaving classical solvers little optimization gap for quantum hardware to exploit. The results are self-attested and limited to small instances.",
+  "link": "https://arxiv.org/abs/2612.25382",
+  "score": 6,
+  "why": "Discrete portfolio encoding, admits no OOS edge.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.25869",
+  "source": "arXiv",
+  "title": "FinDO: A Point-in-Time Financial Decision Ontology for Quantitative Research Agents",
+  "abstract": "Quantitative research agents can automate factor generation and backtesting, yet market data, hypotheses, failed experiments, and decisions are spread across different tools. This fragmentation makes quantitative research difficult to accumulate and evaluate consistently. We introduce FinDO, a point-in-time financial decision ontology that unifies market, research, decision, and action objects in a shared financial world model. FinDO treats hypotheses, experiments, and prior knowledge as first-class objects and places financial decisions within explicit information and action boundaries. This gives research agents a common basis for testing economic ideas, comparing strategies, and making decisions. We evaluate its practical effectiveness under standardized execution rules. Experiments in factor generation and stock selection show that FinDO-guided search discovers simpler formulas with stronger performance and that FinDO can improve portfolio returns after trading costs. These results demonstrate how a structured financial world model can turn historical research evidence into better decisions across the quantitative research workflow.",
+  "link": "https://arxiv.org/abs/2612.25869",
+  "score": 6,
+  "why": "Ontology for quant research agents and backtests",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7835659",
+  "source": "SSRN",
+  "title": "Answer-washing: How Generative AI Distorts Corporate ESG Information Without Corporate Intent — A Definition, Typology, and Detection Protocol",
+  "abstract": "Generative AI systems now answer questions about companies directly, compressing sustainability reports, web pages, news and third-party data into a single response. This paper introduces answer-washing: the distortion of a company's environmental, social and governance (ESG) information that arises in the process of generating an AI answer, independent of the company's intent. Existing \"-washing\" concepts, such as greenwashing and AI washing, describe misleading claims made by the company itself; answer-washing locates the distortion in the answer-generation process instead. The paper offers a formal definition built on three conditions: an authoritative reference exists, the answer departs from it, and the departure changes a reasonable reader's judgment. It proposes a typology of six forms: overstatement, omission, fixation, fabrication, conflation and assurance inflation. It then sets out a detection protocol that decomposes answers into factual claims, compares them with a reference sheet, and records type, direction, severity and cause. The cause dimension separates source-driven distortions, which companies can correct, from generation-driven distortions, which call for action by AI platforms. The framework gives companies, assurance practitioners, researchers and regulators a shared vocabulary and a replicable procedure for auditing how corporate ESG information is represented in AI answers. A companion paper develops the A²C² model (Authenticity, Assurance, Consistency, Currency) as the set of conditions that prevent answer-washing. AI use disclosure: During the preparation of this work, the author used generative AI tools solely for language checking and copyediting review. After using these tools, the author reviewed, edited, and verified all content and takes full responsibility for the publication.",
+  "link": "https://www.ssrn.com/abstract=7835659",
+  "score": 5,
+  "why": "Taxonomy of generative-AI ESG answer distortion",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.25475",
+  "source": "arXiv",
+  "title": "Agentic Red-Teaming for Cyber Fraud Defense: Adversarial Simulation with LLM-Driven Adaptation",
+  "abstract": "Financial fraud losses exceeded 12 billion US dollars in 2024, yet widely deployed defenses remain reactive, learning only from historical incidents after losses occur. We propose an LLM-driven red-teaming framework for cyber fraud defense that takes a proactive approach: Red and Blue LLM agents alternate in a synthetic account-takeover environment, updating persistent strategy notes between episodes, structured around the Cyber Fraud Prevention Framework (CFPF) kill chain. Across 30-run conditions, enabling attacker adaptation increases theft rate by 19.6 percentage points from the first to the final episode against a non-adapting defender; enabling defender adaptation reduces it by 17.2 points against a non-adapting attacker. Checkpoint cross-play shows early-to-late gains against sampled opponents, with non-monotonic intermediate changes. The attacker exploits a purchase-control gap that was not explicitly disclosed in its instructions. A combined control and transaction-cap patch reduces mean theft rate across episodes from 34.0% to 23.2%. A second logging-gap configuration shifts activity toward payee registration and transfers. These results illustrate how LLM-driven red-teaming can help stress-test cyber fraud detection controls and identify dependence on behavioral signals, within the limits of a controlled environment.",
+  "link": "https://arxiv.org/abs/2612.25475",
+  "score": 5,
+  "why": "LLM fraud red-teaming, synthetic not real trades.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.26674",
+  "source": "arXiv",
+  "title": "On the Geometry of Signal-Driven Allocations: Between Mean-Variance and Isotropy",
+  "abstract": "Mean-Variance portfolios constructed from predictive signals are notoriously fragile: correlated signal errors are amplified by inverse covariances, concentrating risk on the modes most exposed to mis-specification. Several allocations have been proposed to make signal-driven portfolios more robust, each derived from its own argument and written in its own coordinates, which makes them hard to compare. We show that they can be interpreted as points of one geometry. In whitened coordinates a strategy linear in the signals is a single matrix, whose norm is its risk and whose alignment with the normalized predictability matrix is its expected return, and diversification, measured by the anisotropy or by an effective number of bets, no longer depends on the asset basis. In this setting, Mean-Variance, Eigenrisk Parity (ERP), the Geometric-Mean allocation and Principal Portfolios differ by their frame and by the weights they place in it, relative to the canonical directions and correlations of the predictability matrix. The isotropic allocations are the partial isometries. The best-aligned one, the Isotropic-Mean, extends ERP to more signals than assets, removes its dependence on the asset basis, and coincides with Principal Portfolios when the bounding ball is drawn in whitened coordinates. Between Mean-Variance and the Isotropic-Mean, a family of allocations trades expected return against diversification; each member reduces to $n$ scalar equations, cubics for Isotropy-Regularized Mean-Variance (IRMV). The results are stated in population, under Gaussian assumptions and with the covariances and the predictability taken as known. They are illustrated on a worked example and make no claim on out-of-sample performance.",
+  "link": "https://arxiv.org/abs/2612.26674",
+  "score": 5,
+  "why": "Portfolio allocation geometry, no empirical test.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7799180",
+  "source": "SSRN",
+  "title": "From Search Rank to Answer Share: A Dual-Memory Framework of Machine-Mediated Brand Equity for Challenger Brands",
+  "abstract": "Ask an AI assistant which accounting tool, running shoe or travel insurer to choose and it replies with a handful of names. I ask what decides whether a brand is among them, and why that is a harder question for a challenger than for an incumbent. Reading the audit literature of 2023 to 2026 through brand equity theory, I propose machine-mediated brand equity (MMBE): the differential effect that knowledge about a brand has on an LLM system’s answers to requests in its category. That knowledge sits in two stores. Parametric brand knowledge is what the model absorbed in training, and it changes only when a new model is released. Retrievable brand evidence is what the system’s own searches can reach at answer time, and it changes week to week. I formalize how the two stores combine in a single answer and how they evolve on their two clocks. The model yields five results: a threshold above which memory and evidence stop being complements, a ceiling on the answer share of any brand the model does not know, an expected waiting time before a new brand can enter a model’s memory, a condition under which a challenger’s visibility sustains itself, and the cost of holding a position until it does. Ten propositions, a four-position strategy matrix and a parameter-by-parameter estimation programme follow. Related proposals exist, among them AI availability (Gonzalez Castro, 2026), algorithmic brand equity (Kovalenko, Nikitin and Kuzina, 2026) and the parametric-retrieval lag asymmetry (Varga, 2026). What this paper adds is the interaction and the dynamics: what the two stores do to each other over time, and what that means for a brand starting from zero.",
+  "link": "https://www.ssrn.com/abstract=7799180",
+  "score": 4,
+  "why": "Conceptual LLM brand framework, not finance-specific.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7835661",
+  "source": "SSRN",
+  "title": "The A²C² Model: Conditions for Trustworthy ESG Information in Generative AI Answers",
+  "abstract": "Generative AI systems increasingly mediate how stakeholders learn about a company's environmental, social and governance (ESG) performance. A companion paper defined answer-washing as the distortion of ESG information that arises in the answer-generation process, independent of corporate intent, and set out a typology and detection protocol (Shim, 2026a). This paper turns from diagnosis to prevention. It proposes the A²C² model, which identifies four conditions under which corporate ESG information is likely to be represented faithfully in AI answers: Authenticity (claims match actions and their status is unambiguous), Assurance (claims are verified by an independent party and the scope of verification is legible), Consistency (the same claims appear identically across channels and sources), and Currency (the latest information is retrievable and superseded information is marked as such). The model draws on information quality research, signaling theory, source credibility and the sustainability assurance literature. The paper argues that the four conditions operate in sequence, from production to verification to distribution to retrieval, and that a failure at an earlier stage cannot be repaired at a later one. It states five testable propositions, links each condition to the answer-washing types it is expected to prevent, and offers a diagnostic instrument for companies and assurance practitioners. Where generative engine optimization asks how a company is selected by AI answers, A²C² asks how it remains accurately represented once selected. AI use disclosure: During the preparation of this work, the author used generative AI tools solely for language checking and copyediting review. After using these tools, the author reviewed, edited, and verified all content and takes full responsibility for the publication.",
+  "link": "https://www.ssrn.com/abstract=7835661",
+  "score": 4,
+  "why": "Normative conditions for faithful ESG AI answers",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.26143",
+  "source": "arXiv",
+  "title": "Sequential Admission and Predictive Participation of Symbolic Rules in Self-Evolving Agents under Delayed Feedback",
+  "abstract": "When a self-evolving forecasting agent proposes a new symbolic rule, the holding-period return labels required to validate it have not yet settled. When should the rule be formally admitted, and how much may it participate during probation? We propose Martingale-CEGAR, decoupling reversible probationary weight from formal structural commitment. Candidates accumulate evidence across interleaved substreams matching the minimum causal settlement lag, latch daily, and commit at five-day decision boundaries. Absolute admission (CalAbs) tests cross-sectional ranking skill; same-stream joint admission (CalIUT) further requires paired rank gain over the parent on the same substream and step. Under explicit conditional-null assumptions on realized effective scores, we bound both online formal-promotion FDR (and time-uniform SupFDR) and the expected true-null shadow weight ratio at any pre-specified time and asset. In historical replays on CSI 300 and CSI 500 constituents, promotions occur in both pools under CalAbs, whereas all four BalancedIUT joint-gating paths record zero promotions. On CSI 500 under CalAbs, CART and LLM proposers promote 18 and 20 nodes over the full trajectory including warmup, achieving formal non-root participation in 393 and 357 of 432 evaluation epochs. The LLM proposer attains a five-day RankIC higher by 0.00092 and a full-sample Net Sharpe ratio lower by 0.0120. Across both pools and three historical windows, all six paired 95% confidence intervals for proposer Net Sharpe differences span zero, as do intervals comparing downstream deep-tail free-boundary exits against the matched no-risk baseline.",
+  "link": "https://arxiv.org/abs/2612.26143",
+  "score": 4,
+  "why": "Theoretical agent rule admission, no finance data.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7796078",
+  "source": "SSRN",
+  "title": "Crossing into the Model Zone: When Does a Calculation Become a Model under Model Risk Management Regulation?",
+  "abstract": "Models are used throughout finance, yet banks and supervisors also run thousands of spreadsheets, calculators and rule engines. Model risk management (MRM) therefore needs a threshold that a calculation must cross before it is treated as a model. For fifteen years the 2011 US guidance supplied that threshold for much of the world. In 2026 it fragmented: the United States added a complexity condition in April, while the Reserve Bank of India's final guidance of December adopted an inference-based test and named AI expressly. This paper compares the definition of a model in nine jurisdictions and identifies three identification tests in use: theory, complexity and inference. It argues that a model is defined by its representation of something unknown or uncertain, and may be deterministic in execution while inferential in purpose. Materiality should set the intensity of governance and should not decide whether a model exists. The paper proposes a two-question framework and a decision tree, a rebuttable presumption of model status for liminal tools such as expert scorecards and judgement-based triggers, and applies the framework to typical tools used by banks and by financial regulators, including a matrix of tools against regulators.",
+  "link": "https://www.ssrn.com/abstract=7796078",
+  "score": 3,
+  "why": "Regulatory taxonomy, no actionable ML for practitioner.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7797702",
+  "source": "SSRN",
+  "title": "Occupational AI Exposure and Heterogeneous Monetary Policy Transmission",
+  "abstract": "This study examines whether occupational exposure to artificial intelligence (AI) is associated with heterogeneous labor market dynamics and monetary policy transmission in the United States. The analysis combines monthly individual-level Current Population Survey data from January 2014 to October 2026 with the Dynamic AI Occupational Exposure index and identified monetary policy shocks. Using a fixed occupational AI exposure measure based on 2021, a continuous exposure event study examines differential changes in real hourly earnings and usual weekly working hours around the public introduction of ChatGPT in November 2022. A separate interaction specification examines heterogeneous earnings responses to monetary policy shocks. The results indicate that occupations with greater AI exposure exhibit relatively stronger real hourly earnings growth during the later part of the post-ChatGPT period, while no comparable pattern emerges for usual weekly working hours. However, preexisting differential earnings trends limit a causal interpretation. A 10 basis point contractionary monetary policy shock is associated with approximately 0.39% and 0.86% lower relative real hourly earnings for occupations with a one-standard-deviation higher level of AI exposure in the pre-and post-ChatGPT periods, respectively. Although the post-ChatGPT differential sensitivity is statistically significant, the difference between the two periods is not. These findings highlight occupational AI exposure as a potentially relevant dimension of heterogeneous monetary policy transmission without establishing that generative AI has causally altered this transmission mechanism.",
+  "link": "https://www.ssrn.com/abstract=7797702",
+  "score": 3,
+  "why": "US macro-labor empirics, no transferable method.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7797819",
+  "source": "SSRN",
+  "title": "The Economics of Artificial Intelligence Adoption among Small Enterprises in Argentina under Persistent Inflation and Currency Depreciation",
+  "abstract": "This study examines the economic determinants and consequences of artificial intelligence adoption among small enterprises in Argentina operating under conditions of persistent inflation and currency depreciation. Small and medium-sized enterprises constitute the overwhelming majority of Argentine firms and employment, yet they confront a macroeconomic environment in which price instability, exchange-rate volatility, and recurrent credibility crises distort investment horizons and raise the effective cost of capital. The research develops an integrated framework that links firm-level technology adoption decisions to macro-financial instability, asking how inflation and depreciation shape the perceived returns, financing constraints, and risk profiles associated with AI investment. Drawing on comparative evidence from Latin American and Caribbean economies, the analysis situates Argentina within a broader regional pattern in which macroeconomic turbulence, external speculative pressures, and uneven digital readiness condition the diffusion of productive technologies. The study argues that persistent inflation compresses planning horizons and accelerates discounting of future productivity gains, making lumpy, uncertain technology investments comparatively unattractive relative to inventory hedging, working-capital management, and short-cycle financial strategies. Currency depreciation compounds these effects by raising the local-currency cost of imported hardware, cloud services, and foreign-denominated software licenses, while simultaneously eroding the real value of retained earnings available for self-financing. The research further considers how policy credibility and monetary instability influence managerial expectations, and how organizational culture, digital readiness, and managerial competence mediate adoption outcomes. Evidence from small-enterprise AI adoption in other emerging economies suggests that readiness, perceived usefulness, cost, and skills shortages are decisive, but the Argentine case adds a distinctive macro-financial layer in which nominal instability itself becomes a barrier to adoption. The study also explores the countervailing possibility that AI tools requiring modest capital outlays, such as generative marketing and accounting applications, diffuse more rapidly precisely because they offer low-commitment, pay-as-you-go responses to instability. Methodologically, the research combines firm-level survey evidence with macro-financial indicators to estimate adoption probabilities and perceived returns across sectors and firm sizes. The findings are expected to show that inflation and depreciation suppress adoption intensity, particularly among smaller and less digitally mature firms, while firms with stronger managerial capabilities and access to dollar- linked financing adopt more readily. The study contributes to the literature on technology adoption under macroeconomic volatility and offers policy implications concerning stabilization, digital infrastructure, and targeted support for small-enterprise upgrading in high-inflation economies.",
+  "link": "https://www.ssrn.com/abstract=7797819",
+  "score": 3,
+  "why": "Single-country SME AI adoption under inflation",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7798518",
+  "source": "SSRN",
+  "title": "Blockchain and Agentic AI: Capital Project Coordination and Production Readiness",
+  "abstract": "Capital-intensive manufacturers face challenges converting approved investments into productive assets. Industrial equipment and facility projects involve engineering, procurement, finance, contractors, and operations; fragmented information and inconsistent phase-gate reviews can delay production and undermine cost forecasts. This paper evaluates an agentic artificial intelligence (AI) project-controls coordinator that independently reconciles financial commitments, assesses phase-gate readiness, compares procurement quotations, and applies lessons from historical projects. Using publicly disclosed metallurgical-processing investment activity as industry context, it compares conventional coordination, a centralized AI service with audit logging, and an AI service supported by a permissioned blockchain. The proposed architecture reserves human authority for spending, scope, critical risks, and production release. A hypothetical £23 million annual project portfolio illustrates £598,000 in potential avoided capital costs before assumed technology operating expenses; the estimates are scenarios, not observed company savings. The analysis recommends piloting centralized AI first and introducing blockchain selectively for cross-organization milestone confirmations or approvals that require independent verification. The result is a decision framework for capitalintensive organizations seeking stronger financial controls, institutional learning, procurement efficiency, and faster production readiness.",
+  "link": "https://www.ssrn.com/abstract=7798518",
+  "score": 3,
+  "why": "Industrial project control, AI framing elsewhere.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7800383",
+  "source": "SSRN",
+  "title": "Artificial Intelligence Use, Endogenous Income Risk, and Optimal Portfolio Choice",
+  "abstract": "We study how a worker paid for output chooses AI use, consumption, and stock holdings when artificial intelligence (AI) affects both current earnings and future income risk. We take the level of AI use that maximizes current net earnings as our benchmark. If greater use adds income risk that remains costly after hedging, the worker can benefit from using AI on fewer tasks. If greater use reduces that risk, the worker can benefit from using AI on more tasks. In a model illustration where AI use raises risk, the worker holds a smaller share of wealth in stocks than without AI but a larger share than under earnings-maximizing use. Even when exposure rises by the same amount on average after the worker adjusts, riskier AI-assisted work causes a larger welfare loss than risk from economy-wide adoption because cutting back on AI also costs earnings.",
+  "link": "https://www.ssrn.com/abstract=7800383",
+  "score": 3,
+  "why": "Theoretical portfolio choice with endogenous AI income risk",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7835678",
+  "source": "SSRN",
+  "title": "Designing South Korea's Sustainability Assurance Market: ESG Reporting, Provider Eligibility, and Interoperability between ISSA 5000 and AA1000",
+  "abstract": "South Korea's move toward mandatory sustainability disclosure raises a question of institutional design: who should be permitted to sign statutory assurance conclusions, and under what conditions should evidence be reusable across engagements? This working paper compares the July 2026 Korean policy roadmap, ISSA 5000, the AA1000 series and selected overseas approaches. It proposes profession-neutral registration with enforceable quality requirements, conditional reuse of supplier evidence, and a feedback process linking stakeholder concerns to corrective action. Voluntary certification schemes should disclose what they assess, manage conflicts of interest, and provide independent appeal and surveillance. The analysis is comparative and normative. It does not estimate market shares or the effects of the proposed reforms. AI use disclosure: During the preparation of this work, the author used generative AI tools solely for language checking and copyediting review. After using these tools, the author reviewed, edited, and verified all content and takes full responsibility for the publication.",
+  "link": "https://www.ssrn.com/abstract=7835678",
+  "score": 3,
+  "why": "Normative institutional design, no effect estimates.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.25552",
+  "source": "arXiv",
+  "title": "Field theory and intrinsic metric of the implied volatility surface",
+  "abstract": "The options written on one underlying move together. The structure of these comovements is a rank-four object, the correlation tensor of the implied-volatility surface, with a maturity and a strike on each of its two legs. Factor models reduce it to a few risk factors, and so leave combinations of options that carry no risk. We model instead the daily moves of the surface as a Gaussian field driven by white noise, whose stiffness penalizes its deformations along maturity and along strike. No combination of options is riskless in the model, and the whole tensor follows from a local operator with five parameters: two stiffnesses, a time-distortion scale, a deformation of the strike coordinate and the angle between the maturity and strike axes. The field lives on a grid in maturity and volatility-normalized log-moneyness, its increments are those of the listed contracts, and, unlike a forward curve, whose short end is the spot rate, it carries no boundary condition at the short end. Calibrated on fourteen liquid underlyings over 2012-2026, it reproduces, natural gas aside, the 11,628 distinct pairwise correlations of the 153-node surface with a typical error of 1.3%, close to the sampling noise of the data. The seasonality of the natural gas curve raises its error to 3.6%, and the mean over the fourteen to 1.5%. Without further adjustment, the same five numbers reproduce the three stylized facts of the surface: principal modes resembling those of an elastic membrane, eigenvalues decaying as a power law of their rank, and a curvature of the diagonal ridge that is a power law of maturity and of strike. Natural gas aside, the parameters are stable in time, to 17-25% across three-year windows, and nearly universal: the number of correlation lengths that the surface spans varies across underlyings by a factor of 1.8 along maturity and 1.5 along strike.",
+  "link": "https://arxiv.org/abs/2612.25552",
+  "score": 3,
+  "why": "Field-theory model of implied-volatility surface, no data",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.25560",
+  "source": "arXiv",
+  "title": "Quantitative Analysis of ESG Micro-Investment Strategies Using Monte Carlo Simulation",
+  "abstract": "This dissertation investigates whether ESG (Environmental, Social, and Governance) micro-investment strategies can generate meaningful returns for UK retail investors. Round-up investing, where spare change from daily purchases is automatically invested in ESG funds, has seen growing commercial adoption, yet no peer-reviewed study has examined its performance with statistical thoroughness. Using Monte Carlo simulation with 10,000 synthetic users across UK income quintiles (1,000 scenarios each, totalling 10+ million paths), the research combines real Yahoo Finance market data with ONS household expenditure figures to model outcomes over a 5-year horizon. The project also delivers a Streamlit-based fintech web application with interactive portfolio projections. The results show an average 5-year return of approximately 36% (yearly parameter mode) with 84.6% probability of profit. Percentage returns are statistically identical across all income quintiles (p > 0.05), which is partly a consequence of the model design since all quintiles share the same market parameters. The ESG round-up strategy outperforms a savings account (approximately 10.5% over 5 years with weekly deposits at 4% annual interest) while achieving returns close to the S&P 500 (SPY: 14.48% annual versus ESGU: 13.29%). Walk-forward analysis achieved 75% overall predictive accuracy (15/20 correct): 15/15 under normal market conditions and 0/5 during the 2022 downturn, which is expected given the limitations of the GBM model. The research contributes a statistically validated study of round-up investing using UK household data, a fintech application, and a replicable Monte Carlo framework.",
+  "link": "https://arxiv.org/abs/2612.25560",
+  "score": 3,
+  "why": "UK synthetic simulation, no OOS discipline.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.25661",
+  "source": "arXiv",
+  "title": "Oligopolistic Kyle Models: Discrete-Time Limits and Continuous-Time Admissibility",
+  "abstract": "We study Kyle-type models with imperfect competition among market makers. In discrete time we prove existence and uniqueness of linear equilibria both when the informed trader observes noise trades and when noise is not observable, and we derive explicit convergence rates as the number of trading periods increases. To resolve the ill-posedness of prices in continuous time, we formulate equilibria in terms of a belief process, obtaining two versions depending on admissibility, namely the finite-variation restriction on the informed trader's strategy class and the unrestricted case with a martingale component. We show that the continuous-time equilibria arise as precise limits of their discrete-time counterparts, thereby giving the finite-variation restriction an informational foundation based on noise observability. Under imperfect competition, temporary price impact and negative autocorrelation arise, and admissibility shifts profits from the informed trader to market makers.",
+  "link": "https://arxiv.org/abs/2612.25661",
+  "score": 3,
+  "why": "Theoretical oligopolistic Kyle market microstructure",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.26761",
+  "source": "arXiv",
+  "title": "HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services",
+  "abstract": "Distributed machine learning methods like Federated Learning (FL) and Split Learning (SL) meet the growing demands of processing large-scale datasets under privacy restrictions. Recently, FL and SL are combined in hybrid SL-FL (SFL) frameworks to exploit both methods' advantages to facilitate ubiquitous intelligence in the Internet of Things (IoT), for example, smart finance. Despite its significant impact on the performance and costs of SFL, model decomposition that splits an ML model into the client-server pair has not been sufficiently studied, especially for SFL in a large-scale dynamic IoT environment. In this paper, we propose a new SFL framework HSFL with lightweight model decomposition method to offload a part of model training to the edge server. Specifically, we develop a method for estimating the training latency of HSFL and design a metric for measuring privacy leakage in HSFL, based on which we formulate model decomposition in HSFL as an optimization problem with privacy protection as a constraint. Then, we transform the formulated problem into a contextual bandit problem and design an efficient algorithm to solve it. We have conducted thorough evaluations of the proposed HSFL framework through extensive experiments on a prototype testbed and a simulation platform. The experimental results validate the superiority of HSFL over the state-of-the-art benchmarks in terms of training latency, efficiency, scalability, and privacy protection.",
+  "link": "https://arxiv.org/abs/2612.26761",
+  "score": 3,
+  "why": "IoT federated learning, finance only incidental",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.27113",
+  "source": "arXiv",
+  "title": "Feature Selection for Trajectory Inference",
+  "abstract": "Many high-stakes prediction problems produce an output that is not a single number but a trajectory, such as the recovery curve of a patient, the movement of the stock market, or the progression of the solar cycle. The measured features arrive in groups, are noisy, and contain only a few signals that actually drive the trajectory. To this end, we propose TRACE (TRajectory-Aligned Coupled Encoder), which selects the discriminative feature groups that recover the entire correlated response. Our pipeline consists of a teacher network that encodes the trajectory, a group-sparse student network that selects and encodes feature groups, and a shared decoder that recovers the full curve. To capture cross-visit dependence we use a covariance-weighted loss, together with a cross-fitted AIPW target for missing data. To our knowledge, this is the first method to make group selection against a correlated trajectory both provable and missingness-aware. We prove a finite-sample budget-oracle excess-risk bound, a deterministic alignment-to-reconstruction bound, and a population double-robustness guarantee for the group-selection objective under a fixed affine teacher. Experiments on simulations, a real-world Long COVID cohort, and the sunspot benchmark emphasize both the value of group-structured trajectory selection and the evaluation design of TRACE. Code is available at https://github.com/JingWang-RU/ICDM2026_Feature-Selection-for-Trajectory-Inference.",
+  "link": "https://arxiv.org/abs/2612.27113",
+  "score": 3,
+  "why": "General trajectory method, stock only an example.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7793878",
+  "source": "SSRN",
+  "title": "Great Expectations: What Tesla's Market Capitalization Says About its Four Major Technology Bets",
+  "abstract": "Tesla started life as an automobile manufacturer and continues to produce the world's single most popular electric vehicle, the Model Y. However, its global market share in terms of both total automobile production and sales is only about 2%, it ranked outside the top 15 amongst automakers globally in 2025, and its vehicle deliveries in 2026 will likely remain below their 2023 peak. In its core automobile segment of battery electric vehicles, it lost global leadership to China's BYD in 2025. Yet Tesla's market capitalization makes it the world's leading automobile company-by far. It is hardly a stretch to conclude that most of Tesla's market value does not depend on its prospects as an automaker. This is confirmed by Tesla's board, which ties CEO Elon Musk's pay package not only to specific targets in automobile deliveries, but also to aspirational leadership in three additional technologies: autonomous driving, humanoid robotics and artificial intelligence. In this paper, I compare Tesla's market position in its core EV production business and in the three additional technological domains in which it has set lofty targets. I further consider whether these technologies fall into the \"winner takes most\" category that would promise out-sized returns in the event of success in achieving market dominance. This analysis provides a basis for addressing the question of what it would take for Tesla to validate its current market capitalization. The main finding is that Tesla trails in all four segments and has only the most remote chance of meeting the great expectation that it would dominate all four segments at once.",
+  "link": "https://www.ssrn.com/abstract=7793878",
+  "score": 2,
+  "why": "Single-company valuation essay, no transferable ML method.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7795905",
+  "source": "SSRN",
+  "title": "Cognitive Skills for Human-AI Collaboration in a Changing Job Market: A Cognitive Economics Approach",
+  "abstract": "The increasing integration of artificial intelligence into professional activities is reshaping the relationship between cognitive skills, labor productivity, and employability. Drawing on cognitive economics, this paper develops a theoretical framework for understanding how individuals can build and sustain a competitive advantage through effective human-AI collaboration. First, it revisits the automation-augmentation paradox by distinguishing technological substitution, human augmentation, and human-AI synergy, while formalizing cognitive delegation as a trade-off between expected decision quality and verification costs. Second, it introduces the Individual-Organization-Market (IOM) fit framework to explain how the economic value of cognitive skills depends on the alignment between individual capabilities, organizational conditions, and labor market requirements. Third, it conceptualizes competitive readiness as a dynamic capability to convert educational investments into reliable, transferable, and renewable professional competencies. The central argument is that competitive advantage in an AI-driven labor market depends not merely on technological proficiency but increasingly on metacognitive calibration, algorithmic awareness, critical judgment, and the efficient allocation of cognitive resources. Through conceptual modeling, mathematical formalization, and illustrative scenarios, this paper contributes to the emerging literature on the economics of human-AI collaboration and provides a theoretical foundation for future empirical research, educational strategies, and workforce development policies.",
+  "link": "https://www.ssrn.com/abstract=7795905",
+  "score": 2,
+  "why": "Labor theory, no finance data or implementation.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7797820",
+  "source": "SSRN",
+  "title": "Thermodynamic Active Risk Management: A Systems-theoretic Model of Capacity Depletion, Endogenous Cultural Dynamics, and Non-linear Tail Risk in AI-Enabled Organisations",
+  "abstract": "Conventional enterprise risk management (ERM) frameworks predominantly model organisational risk as linear, stationary, and decomposable into static risk registers. Drawing on open-system non-equilibrium thermodynamics as an organising analogy alongside safety science and complexity theory, this paper develops a systems-theoretic model in which organisational order is a continuously maintained, capacityconsuming rate process rather than a passive equilibrium. Within this formulation, exogenous and endogenous complexity, the rate of structural change, and cultural misalignment act as sources of operational friction (\"systemic heat\") that deplete the discretionary free capacity required for structural simplification and remediation (\"pruning and repair\").",
+  "link": "https://www.ssrn.com/abstract=7797820",
+  "score": 2,
+  "why": "Pure systems theory, no data or implementation.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7799419",
+  "source": "SSRN",
+  "title": "From Ledgers to Cloud and Chain: Reimagining the Role of the Management Accountant in India's Digital Finance Landscape",
+  "abstract": "Cloud computing, blockchain, robotic process automation and artificial intelligence are reshaping the finance function. This conceptual paper examines how these technologies are changing the role of the management accountant in India, from record-keeping and variance reporting towards real-time analysis, strategic partnering and data assurance. Drawing on the literature and the author's professional experience, it maps each technology to core costing, budgeting and performance-measurement activities and identifies barriers to adoption, including skills gaps, data security, regulatory uncertainty and implementation cost. The paper proposes a competency framework for Cost and Management Accountants spanning technology fluency, data and analytics, governance and assurance, and strategic business partnering. The findings guide practitioners, professional institutes and educators preparing for digital finance.",
+  "link": "https://www.ssrn.com/abstract=7799419",
+  "score": 2,
+  "why": "Conceptual single-country role paper, no method.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.25615",
+  "source": "arXiv",
+  "title": "Flexible $L$-Estimation of the Enriched Truncated Exponentiated Generalized Family of Distributions",
+  "abstract": "The enriched truncated exponentiated generalized (ETE-G) family was recently introduced for heavy-tailed insurance losses and has so far been fitted by maximum likelihood, which is sensitive to extreme claims. We develop a flexible class of $L$-estimators, whose weight functions are Kumaraswamy densities, for two members of the family, the ETE log-logistic (ETELL) and ETE lognormal (ETELN) distributions. The estimating equations reduce to a single equation in the shape parameter, and the remaining parameter then has a closed form. We give conditions on the weights under which the estimators are asymptotically normal; with suitable weights they are nearly as efficient as maximum likelihood, with asymptotic relative efficiencies up to 0.998. We show that whether the estimators are robust is determined by how the weights treat the largest claims: the asymptotic variance of the $L$-moments is finite if and only if the weight parameter $b$ exceeds $1/2$, and their influence function is bounded if and only if $b > 1$; these conditions carry over to the parameter estimators when the Jacobian of the moment equations is nonsingular. We also quantify the effect of a single extreme claim and give practical guidance for choosing the weights. A simulation study and an analysis of Norwegian fire insurance claims show that, unlike maximum likelihood, suitably weighted estimators are less affected by contamination and keep value-at-risk and conditional tail expectation estimates finite and stable when one claim in a small sample is replaced by an extreme value.",
+  "link": "https://arxiv.org/abs/2612.25615",
+  "score": 2,
+  "why": "Actuarial statistics, no finance implementation.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.26053",
+  "source": "arXiv",
+  "title": "Equilibrium Prices in Heterogeneous Financial Markets: A Free Energy Approach",
+  "abstract": "We model a financial market as a population of agents heterogeneous in holdings, valuations, and types, coupled through a single market-clearing price. One free energy sets the trading utility against the entropy of the population and adds three pulls on valuations, chartist, fundamental and herd. Every market in the paper follows from it by freezing components of the population. Freezing the valuation law and the type law reduces it to the free energy of trading. Under the clearing price the dynamics descends this free energy without the cost of the holdings, and it can rest only at a unique statistical equilibrium, the Boltzmann law, in which the holdings spread around the optimal ones. With CARA--Gaussian utility the equilibrium price is the responsiveness-weighted average valuation, discounted by the supply. Freezing the valuation law alone lets the type law move as well, and the dynamics can then rest only at logit fixed points over types. We prove that these equilibria exist for every herd weight. The herd and chartist pulls can make the equilibrium multiple, and we show that in two camps, once they outweigh the responsiveness and the entropy, the market can have two stable equilibria, a bull and a bear.",
+  "link": "https://arxiv.org/abs/2612.26053",
+  "score": 2,
+  "why": "Statistical physics equilibrium, no data.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.26498",
+  "source": "arXiv",
+  "title": "Sharp upper bounds for Bermudan puts from European option smiles",
+  "abstract": "We determine the largest price of a Bermudan put consistent with the European option smiles at its $n$ exercise dates. We maximize a concave function of the $n-1$ cumulative probabilities of early exercise. Subsequently, given these probabilities, we exercise on the surviving paths with the lowest prices and take the shadow in the next marginal of the stock law on all paths exercised so far. Among all models and rules with these probabilities, the construction minimizes that law in increasing convex order simultaneously at every date. At a maximizer it gives an optimal model. We construct a semi-static superhedge of the same cost that trades stock only after exercise. For integrable marginals, the forward and finitely many European calls suffice to recover the upper price. The number of strikes needed is bounded in terms of $n$ alone.",
+  "link": "https://arxiv.org/abs/2612.26498",
+  "score": 2,
+  "why": "Pure option pricing theory, no data.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.26659",
+  "source": "arXiv",
+  "title": "Robust hedging of variance-budget claims with fixed-date variance options",
+  "abstract": "An equity claim pays when accumulated variance reaches a budget. Stock trading then ends, but variance options settle on fixed dates. We characterize attainable joint laws of maturity and terminal stock price and derive an exact recursion for finitely many maturities. For options settling at or after the latest maturity, we characterize compatible maturity laws and extend every admissible stock and clock model with such a law to fit the quotes. Under an interior condition on attainable quote vectors, calibrated expectations converge, whereas sampled variance-option portfolios give no reduction in superhedging prices on sufficiently fine grids.",
+  "link": "https://arxiv.org/abs/2612.26659",
+  "score": 2,
+  "why": "Pure hedging theory, no data.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.26746",
+  "source": "arXiv",
+  "title": "Mapping Europe's Defence Industrial Dependencies - What published research establishes about procurement, supply and industrial control",
+  "abstract": "This paper synthesises published research on European defence industrial dependencies. It compares early acquisition estimates, signed production contracts, delivered imports, official expenditure and studies of industrial control. The evidence supports three conclusions. European manufacturers captured most of the value in the International Institute for Strategic Studies' dataset of selected production contracts signed by European NATO countries from 2022 through 2025. At the same time, the United States supplied most of those countries' imported major arms by volume in SIPRI's 2021-2025 series. Finally, defence equipment spending has risen sharply across the EU, while joint procurement remains a minority of that spending. Together, these findings support targeted action on dependencies that limit substitution or long-term control, and demand coordination where national orders can credibly be combined. The review also examines dependencies in digital services, hardware and cross-border communications, where supplier exit, ongoing support and interoperability shape industrial control.",
+  "link": "https://arxiv.org/abs/2612.26746",
+  "score": 2,
+  "why": "Regional defence synthesis, irrelevant to quant finance.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7797439",
+  "source": "SSRN",
+  "title": "The Wildfire Prevention Tax Credit: Sponsor Economics across Five CFLRP Landscapes",
+  "abstract": "Wildfire fuel treatment is not a one-time intervention. Mechanical thinning, prescribed fire, and later maintenance phases unfold over several years, while much of the public funding that supports them is appropriated one year at a time. Funding one phase does not by itself commit capital to the phases that follow. This creates a financing-continuity problem: treatment sequences can begin without assured funding to carry them through to completion. This paper examines what a Wildfire Prevention Tax Credit (WPTC) could deliver to project sponsors undertaking these sequences. Under the proposed framework, a transferable federal tax credit is reserved ahead of treatment at up to 30 percent of estimated eligible phase cost and issued following independent verification of completion. The model examines one monetization structure: a forward sale of the credit to a corporate taxpayer, arranged through a syndicator that advances funds before treatment. Because the WPTC has not been enacted, the paper constructs a prototype financing model and applies it to five illustrative Collaborative Forest Landscape Restoration Program (CFLRP) landscapes. CFLRP records document treatment activity and public funding; practitioner figures, agency benchmarks, study assumptions, and payment-rate proxies inform modeled treatment costs; and transaction terms – including an 88-cent investor purchase price, advances, bridge charges, and verification and transaction expenses – are stipulated with reference to existing tax-credit markets. Each landscape is modeled as a 2,500-acre Treatment Unit and as five coordinated units totaling 12,500 acres. Under these assumptions, net WPTC financing equals 17 to 19 percent of modeled treatment cost across the three-phase sequence and both scales. Measured against issued credit face value, net WPTC financing represents 60 to 66 cents on the dollar. This ratio varies relatively little within each scale under standardized investor pricing. The remaining differences reflect transaction expenses, phase-specific bridge exposure, and, at the five-unit scale, stipulated forward-pricing adjustments. Aggregating five units raises net WPTC financing by approximately three to four cents per dollar of issued credit face value, through assumed sharing of verification and professional costs and a slightly higher forward price. In all modeled cases, the credit provides one layer of treatment financing rather than a complete capital stack. The model does not establish additionality, investor demand or a market-observed credit price, closure of project financing gaps, or net public benefit. Instead, the paper provides an analytical basis for a WPTC pilot to test its financing assumptions against documented sponsor costs, committed co-funding, and observed transaction pricing, expenses, and timing. Disclosure of AI Assistance: Generative AI systems (Claude, Anthropic; ChatGPT, OpenAI) were used under the author's direction to develop and check scripts for financial-model construction, review model outputs and source evidence, verify the computations, and support drafting, editing, and assembly of the manuscript and exhibits. Numerical exhibits were regenerated from the final models and reconciled against their calculated outputs. These computational checks and their scope are documented in Supplement B §B16. Every assumption, classification, and conclusion is the author's.",
+  "link": "https://www.ssrn.com/abstract=7797439",
+  "score": 1,
+  "why": "Off-topic public finance, unrelated to AI/finance.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ }
+]

@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-18",
+ "scanned": 35,
+ "lanes": [
+  "arXiv",
+  "SSRN"
+ ],
+ "items": [
+  {
+   "key": "10.2139/ssrn.7836058",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7836058",
+   "title": "Clustered Convergence in Agentic and LLM-Generated Investment Advice",
+   "claim": "LLM investment advice produces clustered convergence, directing many retail investors toward identical portfolios within risk profiles."
+  },
+  {
+   "key": "10.2139/ssrn.7800322",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7800322",
+   "title": "Model or Objective? Foundation Models, Loss Functions, and the Economic Value of Volatility Forecasts",
+   "claim": "The loss function, not the foundation model, determines whether TimesFM outperforms HAR in volatility forecasting."
+  },
+  {
+   "key": "2612.26148",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.26148",
+   "title": "CAMERA: Coverage-Aware Multimodal Enterprise Risk Assessment",
+   "claim": "Coverage-aware multimodal risk assessment outperforms all baselines on U.S. FY2025 enterprise risk benchmarks."
+  },
+  {
+   "key": "2612.26164",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.26164",
+   "title": "TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans",
+   "claim": "A frozen TickSSM 3 state outperforms TickSSM v2 on 19 of 20 forecasting targets."
+  }
+ ]
+}

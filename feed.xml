@@ -6,6 +6,34 @@
   <description>A daily AI-in-finance research tape: arXiv and SSRN, six items or fewer.</description>
   <language>en</language>
   <item>
+    <title>Clustered Convergence in Agentic and LLM-Generated Investment Advice</title>
+    <link>https://www.ssrn.com/abstract=7836058</link>
+    <description>LLM investment advice produces clustered convergence, directing many retail investors toward identical portfolios within risk profiles.</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7836058</guid>
+  </item>
+  <item>
+    <title>Model or Objective? Foundation Models, Loss Functions, and the Economic Value of Volatility Forecasts</title>
+    <link>https://www.ssrn.com/abstract=7800322</link>
+    <description>The loss function, not the foundation model, determines whether TimesFM outperforms HAR in volatility forecasting.</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7800322</guid>
+  </item>
+  <item>
+    <title>CAMERA: Coverage-Aware Multimodal Enterprise Risk Assessment</title>
+    <link>https://arxiv.org/abs/2612.26148</link>
+    <description>Coverage-aware multimodal risk assessment outperforms all baselines on U.S. FY2025 enterprise risk benchmarks.</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.26148</guid>
+  </item>
+  <item>
+    <title>TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans</title>
+    <link>https://arxiv.org/abs/2612.26164</link>
+    <description>A frozen TickSSM 3 state outperforms TickSSM v2 on 19 of 20 forecasting targets.</description>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.26164</guid>
+  </item>
+  <item>
     <title>No Peeking: A Self-Refreshing Benchmark for Look-Ahead Bias in LLM Forecasts of Market Reactions to Corporate Filings</title>
     <link>https://www.ssrn.com/abstract=7794620</link>
     <description>On post-cutoff 8-K filings, the best of 11 open LLMs forecasts market reactions no better than TF-IDF, with no significant memorization effect.</description>
@@ -774,48 +802,6 @@
     <description>Wall Street Journal stated reasons explain 30 to 40 percent of equity return variation out of sample.</description>
     <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2611.22277</guid>
-  </item>
-  <item>
-    <title>Can You Trust Your Finance Agent? Drift, Diagnosis and Auditable Intervention on One Shipped Financial Research Agent</title>
-    <link>https://arxiv.org/abs/2611.17939</link>
-    <description>Untuned finance agent run-to-run drift means cost optimization saves money while held-out accuracy gains fall inside measurement noise.</description>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.17939</guid>
-  </item>
-  <item>
-    <title>Evidence-Gated Self-Improvement in a Production Crypto Swing-Trading System: Rule Gates, Gradient Boosting, and an LLM Council</title>
-    <link>https://www.ssrn.com/abstract=7690438</link>
-    <description>Production crypto LLM gates reject most candidate models, leaving live per-trade edge far below headline backtests.</description>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7690438</guid>
-  </item>
-  <item>
-    <title>Remembered Markets: LLM Memorisation of US and Indian Stock Prices</title>
-    <link>https://www.ssrn.com/abstract=7692178</link>
-    <description>Backtests using LLM-recalled prices earn double-digit annual returns because models memorize pre-cutoff market moves.</description>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7692178</guid>
-  </item>
-  <item>
-    <title>When Does Brier-Reward RL Help a Small Language Model Forecast? Controlled Experiments on Kalshi Economic Markets</title>
-    <link>https://www.ssrn.com/abstract=7693362</link>
-    <description>Small language model Brier-reward RL improves forecasting only when group standard-deviation scaling is switched off.</description>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7693362</guid>
-  </item>
-  <item>
-    <title>Quality Uncertainty, Calibration Inversion, and Transaction-Cost Governance Boundaries in Autonomous Agentic Forecasting Markets</title>
-    <link>https://www.ssrn.com/abstract=7694338</link>
-    <description>Flat-fee LLM forecasts in prediction markets lose to a free base-rate benchmark as verbalized confidence inverts with accuracy.</description>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7694338</guid>
-  </item>
-  <item>
-    <title>TradeGauntlet: Evaluating Compliance Controls for Autonomous Trading Agents</title>
-    <link>https://arxiv.org/abs/2611.18493</link>
-    <description>Compliance gates that block self-crossing orders cut agent fill rates without proving the agent follows broader trading rules.</description>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.18493</guid>
   </item>
 </channel>
 </rss>
