@@ -6,6 +6,48 @@
   <description>A daily AI-in-finance research tape: arXiv and SSRN, six items or fewer.</description>
   <language>en</language>
   <item>
+    <title>The Names Are the Edge: A Placebo Test of Instrument Choice in Trading Strategies Written by Language Models</title>
+    <link>https://www.ssrn.com/abstract=7801758</link>
+    <description>Model-picked stock names explain most trading-strategy profits not the rules since random baskets cut median Sharpe to 0.06.</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7801758</guid>
+  </item>
+  <item>
+    <title>Undated but Datable: Masked Bond-Market News and the Limits of LLM Backtests</title>
+    <link>https://arxiv.org/abs/2612.28838</link>
+    <description>Date masking fails because LLMs infer publication year from bond news and forecast better when they guess the year correctly.</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.28838</guid>
+  </item>
+  <item>
+    <title>How Much Inference Time can a Trading Model Afford? Break-even Delay, Executable Returns and a Prospective Test in Retail Gold</title>
+    <link>https://www.ssrn.com/abstract=7794739</link>
+    <description>In a transient signal model raising directional accuracy from 60 percent to 65 percent buys 58.4 milliseconds of break-even inference delay.</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7794739</guid>
+  </item>
+  <item>
+    <title>Anonymized but Recognized? Reasoning, Firm Identification, and Look-Ahead Bias in LLM Financial Statement Analysis</title>
+    <link>https://www.ssrn.com/abstract=7799518</link>
+    <description>Anonymized financial statements still reveal issuer identity to reasoning-enabled models and knowing the true name materially improves earnings forecasts.</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7799518</guid>
+  </item>
+  <item>
+    <title>Illusory Predictability in Machine-Learning Models of Daily Stock Direction: Look-Ahead Features, Contaminated Targets and Clean Controls</title>
+    <link>https://www.ssrn.com/abstract=7800483</link>
+    <description>Clean machine-learning controls find no statistically significant daily stock-direction predictability despite apparent label-based skill.</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7800483</guid>
+  </item>
+  <item>
+    <title>Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill</title>
+    <link>https://arxiv.org/abs/2612.27668</link>
+    <description>The audit-xls agent skill costs more and runs slower while lowering verified structured diagnosis under matched conditions.</description>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.27668</guid>
+  </item>
+  <item>
     <title>Clustered Convergence in Agentic and LLM-Generated Investment Advice</title>
     <link>https://www.ssrn.com/abstract=7836058</link>
     <description>LLM investment advice produces clustered convergence, directing many retail investors toward identical portfolios within risk profiles.</description>
@@ -760,48 +802,6 @@
     <description>An equal-weight ensemble of twelve models exceeded every individual mean at 15 20 and 25 minutes but not elsewhere.</description>
     <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2611.23126</guid>
-  </item>
-  <item>
-    <title>Does Deliberation Debias? Exogenous Reasoning Effort and Behavioural Finance Bias in Large Language Model Portfolio Advisors</title>
-    <link>https://www.ssrn.com/abstract=7691604</link>
-    <description>Reasoning effort compresses bias magnitude spread without lowering mean bias in LLM portfolio advisors.</description>
-    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7691604</guid>
-  </item>
-  <item>
-    <title>ATLAS-Finance: Benchmarking AI Agents in Realistic Banking Environments</title>
-    <link>https://arxiv.org/abs/2611.22085</link>
-    <description>Frontier AI agents pass fewer than eleven percent of realistic investment-banking benchmark tasks.</description>
-    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.22085</guid>
-  </item>
-  <item>
-    <title>The Only Edge Was Memorized in Training: LLM Trading Agents Around Earnings and Bad News</title>
-    <link>https://arxiv.org/abs/2611.22177</link>
-    <description>No LLM trading agent beats simple pre-earnings or post-bad-news bets without memorized training data.</description>
-    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.22177</guid>
-  </item>
-  <item>
-    <title>AI-generated Investor Views and Portfolio Performance: Evidence from Black-litterman Optimization</title>
-    <link>https://www.ssrn.com/abstract=7691358</link>
-    <description>AI sector views from technical indicators beat market equilibrium until fundamentals or macro are added.</description>
-    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7691358</guid>
-  </item>
-  <item>
-    <title>FinVerify: A Verification Framework for Financial Agents</title>
-    <link>https://arxiv.org/abs/2611.20423</link>
-    <description>Evidence-grounded verification raises financial-agent claim precision but shrinks gains when authoritative evidence is scarce.</description>
-    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.20423</guid>
-  </item>
-  <item>
-    <title>Explaining Realized Returns: Roll&#x27;s $R^2$ 40 Years Later</title>
-    <link>https://arxiv.org/abs/2611.22277</link>
-    <description>Wall Street Journal stated reasons explain 30 to 40 percent of equity return variation out of sample.</description>
-    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.22277</guid>
   </item>
 </channel>
 </rss>

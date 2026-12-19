@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-19",
+ "scanned": 30,
+ "lanes": [
+  "arXiv",
+  "SSRN"
+ ],
+ "items": [
+  {
+   "key": "10.2139/ssrn.7801758",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7801758",
+   "title": "The Names Are the Edge: A Placebo Test of Instrument Choice in Trading Strategies Written by Language Models",
+   "claim": "Model-picked stock names explain most trading-strategy profits not the rules since random baskets cut median Sharpe to 0.06."
+  },
+  {
+   "key": "2612.28838",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.28838",
+   "title": "Undated but Datable: Masked Bond-Market News and the Limits of LLM Backtests",
+   "claim": "Date masking fails because LLMs infer publication year from bond news and forecast better when they guess the year correctly."
+  },
+  {
+   "key": "10.2139/ssrn.7794739",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7794739",
+   "title": "How Much Inference Time can a Trading Model Afford? Break-even Delay, Executable Returns and a Prospective Test in Retail Gold",
+   "claim": "In a transient signal model raising directional accuracy from 60 percent to 65 percent buys 58.4 milliseconds of break-even inference delay."
+  },
+  {
+   "key": "10.2139/ssrn.7799518",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7799518",
+   "title": "Anonymized but Recognized? Reasoning, Firm Identification, and Look-Ahead Bias in LLM Financial Statement Analysis",
+   "claim": "Anonymized financial statements still reveal issuer identity to reasoning-enabled models and knowing the true name materially improves earnings forecasts."
+  },
+  {
+   "key": "10.2139/ssrn.7800483",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7800483",
+   "title": "Illusory Predictability in Machine-Learning Models of Daily Stock Direction: Look-Ahead Features, Contaminated Targets and Clean Controls",
+   "claim": "Clean machine-learning controls find no statistically significant daily stock-direction predictability despite apparent label-based skill."
+  },
+  {
+   "key": "2612.27668",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.27668",
+   "title": "Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill",
+   "claim": "The audit-xls agent skill costs more and runs slower while lowering verified structured diagnosis under matched conditions."
+  }
+ ]
+}
