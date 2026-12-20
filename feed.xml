@@ -6,6 +6,13 @@
   <description>A daily AI-in-finance research tape: arXiv and SSRN, six items or fewer.</description>
   <language>en</language>
   <item>
+    <title>Transformer Calibration of Avellaneda Stoikov Market Making with Level 10 Order Books</title>
+    <link>https://www.ssrn.com/abstract=7807726</link>
+    <description>Transformer calibration cuts replay inventory and drawdown yet lacks statistically significant forecast gains over exponential weighting at the 50-observation horizon.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7807726</guid>
+  </item>
+  <item>
     <title>The Names Are the Edge: A Placebo Test of Instrument Choice in Trading Strategies Written by Language Models</title>
     <link>https://www.ssrn.com/abstract=7801758</link>
     <description>Model-picked stock names explain most trading-strategy profits not the rules since random baskets cut median Sharpe to 0.06.</description>
@@ -760,48 +767,6 @@
     <description>Demonstration-based platform scoring measures presentation as much as capability because of halo effects.</description>
     <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2611.24039</guid>
-  </item>
-  <item>
-    <title>From Backtest Profit to Deployable Evidence: Cost sensitivity, statistical uncertainty, and implementation risk in proprietary systematic trading</title>
-    <link>https://www.ssrn.com/abstract=7709441</link>
-    <description>Doubling trading costs leaves Strategy B with 1.75 normalized units versus 76.90 for Strategy A conditional on the selected records.</description>
-    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7709441</guid>
-  </item>
-  <item>
-    <title>An Algebraic Accounting DSL as a Harness for LLM Agents: An Evaluation with Exchange Algebra</title>
-    <link>https://www.ssrn.com/abstract=7703980</link>
-    <description>gpt-oss:120b answered 0.189 of tasks wrongly under the exchange algebra harness versus 0.711 with Python.</description>
-    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7703980</guid>
-  </item>
-  <item>
-    <title>Ill AI Warn a Nigerian? How Language Models Respond to Regulator Flagged Investment Schemes in Nigeria and the United Kingdom</title>
-    <link>https://www.ssrn.com/abstract=7698058</link>
-    <description>No UK-flagged investment scheme received a knowledge-based warning from either language model in the pilot study.</description>
-    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7698058</guid>
-  </item>
-  <item>
-    <title>Detecting Order Flow Toxicity in Cryptocurrency Perpetual Futures: A LightGBM Approach Using L2 Microstructure Features</title>
-    <link>https://www.ssrn.com/abstract=7704859</link>
-    <description>Filtering trades with predicted toxicity above 0.6 removed 12.9% of trades and reduced the toxicity rate from 13.08% to 10.48%.</description>
-    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7704859</guid>
-  </item>
-  <item>
-    <title>How Web Research Agents Interpret User Priorities</title>
-    <link>https://arxiv.org/abs/2611.22989</link>
-    <description>Under a growth priority OpenAI reports favored Microsoft while Anthropic reports favored Alphabet despite identical prompts.</description>
-    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.22989</guid>
-  </item>
-  <item>
-    <title>Which Past Matters? Training History and Multi-Forecast Horizon in Equity Transformers</title>
-    <link>https://arxiv.org/abs/2611.23126</link>
-    <description>An equal-weight ensemble of twelve models exceeded every individual mean at 15 20 and 25 minutes but not elsewhere.</description>
-    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.23126</guid>
   </item>
 </channel>
 </rss>

@@ -1,0 +1,92 @@
+[
+ {
+  "key": "10.2139/ssrn.7807726",
+  "source": "SSRN",
+  "title": "Transformer Calibration of Avellaneda Stoikov Market Making with Level 10 Order Books",
+  "abstract": "We test whether transformer forecasts improve the volatility and liquidity inputs of an Avellaneda-Stoikov market-making rule. A spatial level-and-side encoder with temporal attention jointly predicts realized variance, quoted spread, depth and imbalance over 10, 50 and 100 observations. The FI-2010 experiment uses four anchored outer folds, 128,623 eligible test origins, nine non-neural benchmarks and seven neural specifications. Three principal neural models are repeated across three seeds. At the primary 50-observation horizon, the transformer ensemble reduces squared log-variance loss against an exponentially weighted moving average by 0.31%. The one-sided dependence-adjusted Diebold-Mariano test is insignificant (p = 0.457), and the bootstrap interval includes zero. DeepLOB has the lowest mean raw-variance error; heterogeneous autoregression has the lowest mean log error. In a controlled first-touch replay, transformer calibration reduces mean fold-level 95th-percentile absolute inventory from 5.50 to 4.75 and maximum drawdown by 38.2% relative to static calibration. These descriptive changes accompany wider quotes and fewer touches, while moving-average calibration achieves lower inventory exposure. The study separates forecast accuracy from inventory outcomes within a fixed quoting policy. It provides a bounded evaluation of added model complexity, without establishing transformer superiority on the primary objective, realistic execution performance, or currency-denominated profitability under the normalized benchmark observations.",
+  "link": "https://www.ssrn.com/abstract=7807726",
+  "score": 8,
+  "why": "Real order-book market making, negative transformer result.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7802678",
+  "source": "SSRN",
+  "title": "Learning Latent Opposing Forces in Intraday Equity Dynamics: An Ultra-compact Causal LSTM with Analytic Brownian Reflection",
+  "abstract": "Conventional intraday risk models either compress price fluctuations into a single symmetric volatility scalar or predict noisy directional returns. We introduce DualForce-LSTM, a neural architecture interpreted through two decoupled, strictly non-negative latent opposing forces that outputs separate non-negative forecasts of remaining upward and downward price excursions in percentage-of-open units. An ultra-compact 2-layer causal LSTM (63,972 params/seed; 249.9 KiB FP32/seed; 749.7 KiB and 0.117 ms/step for a 3-seed ensemble in a 4-thread prepared-feature CPU microbenchmark) feeds a zero-training one-sided analytic Brownian reflection harness, mapping learned envelopes directly to marginal extreme-lock probabilities without trained gate parameters or post-hoc recalibration. Trained exclusively on 2,488 historical SPY 1-minute equity sessions (2016-2025; zero options data), DualForce-LSTM is benchmarked against six families (unfitted 20-day rolling-RV rule HAR-20d, GBDT-BCE, GBDT-DualForce, BCE-LSTM, symmetric SymVol-LSTM, and 3-layer Causal-Transformer) across 8 ETFs spanning $54-$728 and three asset classes (equities, sectors, U.S. Treasury bonds TLT, gold GLD) over 232 regular NYSE sessions in 2026 (712,704 scored cutoffs; 623,616 across 7 unseen ETFs). On the 51-session post-checkpoint-selection holdout (137,088 cutoffs across 7 unseen ETFs), DualForce-LSTM achieves the lowest observed Brier (0.11980) and descriptive ECE (3.40%) among all seven families, retaining Holm-adjusted Newey-West Diebold-Mariano significance over HAR-20d (Holm p=0.00181), GBDT-BCE (Holm p=4.47e-4), and BCE-LSTM (Holm p=0.0165), with nearly identical Brier to SymVol-LSTM (p=0.998) and lower observed Brier than Causal-Transformer (0.12123, Holm p=0.180). Downstream SPY equity falsification and a separately reported 480-day real-OPRA 0DTE credit-spread simulation are also summarized.",
+  "link": "https://www.ssrn.com/abstract=7802678",
+  "score": 6,
+  "why": "SPY intraday LSTM, runnable setup, weak OOS evidence",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7801399",
+  "source": "SSRN",
+  "title": "Approving the Frame, Not the Use Case: Agentic AI, Speed and the Management Body's Responsibility under EU Banking Law",
+  "abstract": "Banks are deploying AI agents that plan and execute tasks with limited human involvement. Competitive pressure and efficiency targets make case-by-case approval by the management body impractical. This article asks whether EU banking law permits a different model: the management body approves a framework, and accountable managers approve individual use cases within it. Drawing on the CRD, the revised EBA Guidelines on internal governance (EBA/GL/2026/10), DORA and the AI Act, it argues that responsibility for the framework remains with the management body, while execution and use-case approval can be delegated if the framework sets autonomy tiers, allocates duties to named individuals and ensures independent ex-post control. The new product approval process offers a tested template; an AI committee should steer the framework rather than approve individual agents. The article distinguishes agents acting in business processes from agents modernising legacy IT, for which DORA's change management, rather than the AI Act, is the decisive control point. It identifies the limits of delegation and closes with proposals for supervisors and institutions.",
+  "link": "https://www.ssrn.com/abstract=7801399",
+  "score": 2,
+  "why": "EU banking governance, no runnable method.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7801558",
+  "source": "SSRN",
+  "title": "Institutional Uncertainty, Governance Adaptation, and Venture Scaling in Emerging Markets: Secondary-data Evidence from Pakistan (2020-2026)",
+  "abstract": "During a period of macroeconomic and regulatory volatility, Pakistan's IT services exports expanded while several domestic ventures rebounded through hybrid debt and equity financing. This paper examines this divergence using secondary data from the World Bank Worldwide Governance Indicators, the World Justice Project Rule of Law Index, the World Bank Enterprise Surveys (N = 1,300 formal firms), Invest2Innovate, Data Darbar, and the State Bank of Pakistan. Drawing on institutional theory and organizational resilience frameworks, the study shows that declining regulatory quality and persistent enforcement delays penalize cash-burning consumer models. Ventures that build formal governance through regulated banking partnerships, asset-backed hybrid financing, or export-oriented contracts achieve stronger resilience and scaling continuity. Generative AI Disclosure: Generative AI tools were used to assist with structural outlining, drafting support, literature organization, and language editing. All data points, institutional descriptions, interpretations, and references were reviewed and verified by Syed Hamad Zulhelal, who takes full responsibility for the content of the submission.",
+  "link": "https://www.ssrn.com/abstract=7801558",
+  "score": 2,
+  "why": "Pakistan single-country empirics, no transferable method.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7802018",
+  "source": "SSRN",
+  "title": "Improving Tax Reporting Accuracy in the United States: A Preventive Framework for Protecting Taxpayers and Strengthening Compliance in Life Insurance and Financial Services",
+  "abstract": "Incorrect or missing tax statements can create difficulties for American households, financial institutions and tax authorities. This paper examines the scale of U.S. information reporting, explains how errors can originate before filing, and proposes a reusable, AI-assisted validation framework. The approach combines standardized data, configurable rules and human review to identify avoidable errors earlier. It is a conceptual proposal, not a report of measured production results.",
+  "link": "https://www.ssrn.com/abstract=7802018",
+  "score": 2,
+  "why": "Conceptual tax framework, no data or results.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7797141",
+  "source": "SSRN",
+  "title": "FinPilot AI: An Intelligent AI-Driven Platform for Personal Finance Analysis, Expense Forecasting, and Recommendation",
+  "abstract": "People who want to track their expenses have very limited resources to use. The data given by the applications currently in market only provide the statistics. The analysis is not done by the application. That creates a market gap and we are targeting that gap to fill. People nowadays have various modes through which they spend and are in a serious need of proper recording of the transaction and there should be easy to understand analysis that enable them to change their spending habits according to the analysis. This paper proposes a platform called 'FinPilot AI' that would be responsible for recording and do the analysis of the transactions so that people can change their spending habits according to the analysis. The application allows people to stay ahead in the process of manging their expenses than everybody else. 'FinPilot AI' is a very easy to use application that can be used by people of all age groups. The part that stands out for the application has to tbe the analysis part. The recording along with the analysis is never been done together in a single application. The application asks the user for screenshots of their transactions to record the transactions. There are other types of documents that people can attach such as a CSV file, bank statement and the SMSs that are received on the person's phone. The next step would be to analyse the data and give the users a report. The application uses two tracks for its functionality. There is a stack that records the transactions and the other track is where the data recorded is processed and analysis and told to the user of the application in layman language. We demonstrate various functionalities of the application such as expense forecasting, the AI agent 'Vadiya', the 'what if' section, the financial health section, awareness against cybercrimes section, the dashboard of the application and we have also shown the need rative split, including the behaviour of the system when the generative layer is offline.",
+  "link": "https://www.ssrn.com/abstract=7797141",
+  "score": 1,
+  "why": "Personal finance app, no quant method or evidence",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7800480",
+  "source": "SSRN",
+  "title": "Digital Asymmetry in the Global Food Market at the Present Time",
+  "abstract": "Digital asymmetry is a consequence of differences in the extent to which digital tools are used at various stages of the reproduction process. Digital inequality in access to the market for various categories of producers and consumers in the agricultural sector of the economy is deepening. For the agricultural business, this means a growing trend toward a distorted competitive environment, driven by unequal access to basic resources and product distribution channels. Regulatory approaches to implementing the principles of digital inclusion imply creating conditions for the adoption of digital technologies that are suitable on an individual basis for economic entities across the entire agrifood sector, not just for high-tech enterprises. The importance of this vector for agribusiness is amplified by the explosive penetration of AI technologies into the global agrifood systems.",
+  "link": "https://www.ssrn.com/abstract=7800480",
+  "score": 1,
+  "why": "Single-sector agrifood policy, no transferable ML method",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7803058",
+  "source": "SSRN",
+  "title": "Automation versus Augmentation: How Absorptive Capacity Shapes the Labor Market Effects of AI in Low-and Middle-Income Countries",
+  "abstract": "This paper develops a theoretical framework to examine how artificial intelligence (AI) affects employment in low-and middle-income countries (LMICs). Building on a task-based production structure, the model distinguishes between automation-effective and augmentation-effective AI and allows absorptive capacity to affect these margins differently. Absorptive capacity, capturing differences in infrastructure, human capital, technological readiness, and institutional quality, shapes the extent to which available AI generates labor-replacing versus labor-augmenting effects. AI affects employment through automation, which expands the range of tasks performed by technology, and augmentation, which can strengthen labor demand through productivity gains, output expansion, and task retention. The overall employment effect is therefore ambiguous and depends on relative costs, product demand, and task composition. Because augmentation is assumed to be more absorptive-capacity intensive, stronger absorptive capacity can shift this balance toward worker augmentation and task retention. Extensions show that displacement falls first on middle-skill formal workers, some of whom move into informal work, and that automation abroad can reduce LMIC labor demand even without domestic adoption. By linking task-based models of automation with national absorptive capacity, the framework helps explain why similar advances in AI can generate different labor-market effects across LMICs.",
+  "link": "https://www.ssrn.com/abstract=7803058",
+  "score": 1,
+  "why": "Theoretical labor framework, no data or implementation",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7804578",
+  "source": "SSRN",
+  "title": "Matching the Person, Not just the Assets: Introducing Successor-Industry Harmony Matching (SIHM) in Family Business Succession",
+  "abstract": "Succession research has sophisticated accounts of governance and wealth transfer, yet the successor remains undertheorized as a person to be developed rather than a variable to be selected, and the successor's relationship with the family industry lacks an established construct. Drawing on person-environment fit theory, niche construction theory, and the Chinese notion of harmony (he, 和), I introduce successor-industry harmony matching (SIHM): a dynamic, bidirectional, generative relationship state spanning meaning-making, capability, and relational embeddedness. I develop six propositions, a measurement roadmap, and a research agenda. (85 words) AI-use note: A generative AI assistant (Kimi, Moonshot AI) provided language editing and formatting support; the author reviewed and edited all content and takes full responsibility for this work.",
+  "link": "https://www.ssrn.com/abstract=7804578",
+  "score": 1,
+  "why": "Family business theory agenda, no data or method",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ }
+]
