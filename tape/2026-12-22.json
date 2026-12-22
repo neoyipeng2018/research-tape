@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-22",
+ "scanned": 39,
+ "lanes": [
+  "arXiv",
+  "SSRN"
+ ],
+ "items": [
+  {
+   "key": "10.2139/ssrn.7807782",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7807782",
+   "title": "When Europe Closes: Daylight-saving Mismatches and the Intraday Pattern of U.S. Trading",
+   "claim": "When US-Europe daylight-saving schedules mismatch, US-listed ADR volume spikes shift exactly one hour later."
+  },
+  {
+   "key": "2612.30442",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.30442",
+   "title": "LOBRE: Transferable Limit Order Book Representations for Low-Data Regimes",
+   "claim": "Aggregate Activity Forecasting improves frozen LOB encoder Macro-F1 by 0.049 over scratch training in low-data regimes."
+  },
+  {
+   "key": "2612.30542",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.30542",
+   "title": "FNUG: Factor-Neutral Update Gating for Anchored Option Hedging",
+   "claim": "In ATM SPX calls, factor-neutral update gating cuts CVaR95 by 16.9 percent versus least-squares delta-vega hedging."
+  },
+  {
+   "key": "10.2139/ssrn.7804099",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7804099",
+   "title": "Learning from Options: Machine Learning Forecasts and Economic Gains in Cryptocurrency Underlying Markets",
+   "claim": "Added option variables raise pooled crypto realized-variance forecast errors by 20 percent at the one-day horizon."
+  },
+  {
+   "key": "2612.29770",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.29770",
+   "title": "The Verified Limit Order Book: Formal Proofs, New-Zero Extraction Tax, and Asynchronous Shells for Market Simulation",
+   "claim": "Formal verification in Rocq yields a limit order book engine that reproduces hand-written OCaml books bit-for-bit."
+  },
+  {
+   "key": "2612.29821",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.29821",
+   "title": "Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice",
+   "claim": "gpt-5.6-luna copies 14 of 16 planted portfolios that violate printed cash floors."
+  }
+ ]
+}

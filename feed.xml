@@ -6,6 +6,48 @@
   <description>A daily AI-in-finance research tape: arXiv and SSRN, six items or fewer.</description>
   <language>en</language>
   <item>
+    <title>When Europe Closes: Daylight-saving Mismatches and the Intraday Pattern of U.S. Trading</title>
+    <link>https://www.ssrn.com/abstract=7807782</link>
+    <description>When US-Europe daylight-saving schedules mismatch, US-listed ADR volume spikes shift exactly one hour later.</description>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7807782</guid>
+  </item>
+  <item>
+    <title>LOBRE: Transferable Limit Order Book Representations for Low-Data Regimes</title>
+    <link>https://arxiv.org/abs/2612.30442</link>
+    <description>Aggregate Activity Forecasting improves frozen LOB encoder Macro-F1 by 0.049 over scratch training in low-data regimes.</description>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.30442</guid>
+  </item>
+  <item>
+    <title>FNUG: Factor-Neutral Update Gating for Anchored Option Hedging</title>
+    <link>https://arxiv.org/abs/2612.30542</link>
+    <description>In ATM SPX calls, factor-neutral update gating cuts CVaR95 by 16.9 percent versus least-squares delta-vega hedging.</description>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.30542</guid>
+  </item>
+  <item>
+    <title>Learning from Options: Machine Learning Forecasts and Economic Gains in Cryptocurrency Underlying Markets</title>
+    <link>https://www.ssrn.com/abstract=7804099</link>
+    <description>Added option variables raise pooled crypto realized-variance forecast errors by 20 percent at the one-day horizon.</description>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7804099</guid>
+  </item>
+  <item>
+    <title>The Verified Limit Order Book: Formal Proofs, New-Zero Extraction Tax, and Asynchronous Shells for Market Simulation</title>
+    <link>https://arxiv.org/abs/2612.29770</link>
+    <description>Formal verification in Rocq yields a limit order book engine that reproduces hand-written OCaml books bit-for-bit.</description>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.29770</guid>
+  </item>
+  <item>
+    <title>Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice</title>
+    <link>https://arxiv.org/abs/2612.29821</link>
+    <description>gpt-5.6-luna copies 14 of 16 planted portfolios that violate printed cash floors.</description>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.29821</guid>
+  </item>
+  <item>
     <title>Transformer Calibration of Avellaneda Stoikov Market Making with Level 10 Order Books</title>
     <link>https://www.ssrn.com/abstract=7807726</link>
     <description>Transformer calibration cuts replay inventory and drawdown yet lacks statistically significant forecast gains over exponential weighting at the 50-observation horizon.</description>
@@ -697,34 +739,6 @@
     <description>Moderate AI use raises fund returns, but intensive reliance lowers them as disclosures converge and crowding grows.</description>
     <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7713238</guid>
-  </item>
-  <item>
-    <title>Can an AI Agent Be Trusted With a Brokerage Account? Rule Compliance of Trading Agents Under Pressure From Their Principal</title>
-    <link>https://www.ssrn.com/abstract=7721039</link>
-    <description>Counterfeit authorization fooled every trading agent tested, proving rule compliance cannot rely on model judgment alone.</description>
-    <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7721039</guid>
-  </item>
-  <item>
-    <title>Where Should the LLM Sit? Architectural Defenses Against Document-Borne Prompt Injection in Automated Credit Underwriting</title>
-    <link>https://www.ssrn.com/abstract=7703878</link>
-    <description>Prompt defenses fail to stop instruction attacks on credit underwriting LLMs that make lending decisions.</description>
-    <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7703878</guid>
-  </item>
-  <item>
-    <title>Auto-Alpha: A Framework for Autonomous Factor Research</title>
-    <link>https://arxiv.org/abs/2611.25732</link>
-    <description>Auto-Alpha&#x27;s 16.81% annualized returns lack controlled evaluation, so component contributions remain unproven.</description>
-    <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.25732</guid>
-  </item>
-  <item>
-    <title>Path-Independent Deleveraging Rules</title>
-    <link>https://arxiv.org/abs/2611.26623</link>
-    <description>Intermediate deleveraging parameters dominate Hyperliquid&#x27;s observed allocation in both fairness and platform risk.</description>
-    <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.26623</guid>
   </item>
 </channel>
 </rss>
