@@ -6,6 +6,48 @@
   <description>A daily AI-in-finance research tape: arXiv and SSRN, six items or fewer.</description>
   <language>en</language>
   <item>
+    <title>Who Catches the Error? Task-dependent Failures and Self-checking of Generative AI in Financial Work</title>
+    <link>https://www.ssrn.com/abstract=7809418</link>
+    <description>A large model checker caught all small-model errors with two false alarms, halving human review load.</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7809418</guid>
+  </item>
+  <item>
+    <title>FinBACE: Branch-Aware Credit Assignment for Evidence Seeking in Financial Risk Investigations</title>
+    <link>https://arxiv.org/abs/2612.32824</link>
+    <description>Branch-aware credit assignment restores stopping under GRPO without judge calls, critics, or extra rollouts.</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.32824</guid>
+  </item>
+  <item>
+    <title>Sader at FinReason Cup 2026: Exact Financial Computation and Audit Verification from Structured Evidence</title>
+    <link>https://arxiv.org/abs/2612.33034</link>
+    <description>Fixing the rank among eligible financial values cuts order-sensitive errors from ten to two.</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.33034</guid>
+  </item>
+  <item>
+    <title>Beyond Sentiment: Common Risk Factors from Language-Model Representations</title>
+    <link>https://arxiv.org/abs/2612.33508</link>
+    <description>News-fixed language-model factors lift held-out adjusted R-squared by 5.65 percentage points above standard factors.</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.33508</guid>
+  </item>
+  <item>
+    <title>LLM-Guided Factor Evolution via Fertility-Aware Selection and Structured Program Variation</title>
+    <link>https://arxiv.org/abs/2612.33636</link>
+    <description>Fertility-aware lineage selection and joint variant search lift mean best IC from 0.1377 to 0.4593 across forty seed factors.</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.33636</guid>
+  </item>
+  <item>
+    <title>Engineered Price Integration and Locally Formed Trading: Evidence from Onchain Perpetuals</title>
+    <link>https://arxiv.org/abs/2612.34649</link>
+    <description>Onchain perpetual prices deviate two to six times farther from external quotes during reference-market closures.</description>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.34649</guid>
+  </item>
+  <item>
     <title>When Europe Closes: Daylight-saving Mismatches and the Intraday Pattern of U.S. Trading</title>
     <link>https://www.ssrn.com/abstract=7807782</link>
     <description>When US-Europe daylight-saving schedules mismatch, US-listed ADR volume spikes shift exactly one hour later.</description>
@@ -725,20 +767,6 @@
     <description>A 7B model formalizing loan rules outperforms open LLMs ten times larger and detects most financial analysis errors.</description>
     <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2611.28881</guid>
-  </item>
-  <item>
-    <title>Risk Factors in AI Agent Token Pricing</title>
-    <link>https://www.ssrn.com/abstract=7713438</link>
-    <description>Pool flow and the VIRTUAL numeraire explain 90.9 percent of AI agent token daily return variance, showing mechanics dominate risk.</description>
-    <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7713438</guid>
-  </item>
-  <item>
-    <title>Generative AI in Asset Management: Too Much of a Good Thing?</title>
-    <link>https://www.ssrn.com/abstract=7713238</link>
-    <description>Moderate AI use raises fund returns, but intensive reliance lowers them as disclosures converge and crowding grows.</description>
-    <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7713238</guid>
   </item>
 </channel>
 </rss>
