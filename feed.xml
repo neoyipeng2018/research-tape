@@ -6,6 +6,48 @@
   <description>A daily AI-in-finance research tape: arXiv and SSRN, six items or fewer.</description>
   <language>en</language>
   <item>
+    <title>Does your AI Move your Money? Adoption and Impact of a Generative AI Investment Assistant</title>
+    <link>https://www.ssrn.com/abstract=7815058</link>
+    <description>AI-generated investment advice raises retail returns by reducing trading rather than selecting outperforming funds.</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7815058</guid>
+  </item>
+  <item>
+    <title>HERMES: A Pre-trained Foundation Model for Intraday Forecasting</title>
+    <link>https://arxiv.org/abs/2612.35709</link>
+    <description>A single pre-trained Transformer forecasts intraday volatility and volume across nearly 2000 stocks without per-stock calibration.</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.35709</guid>
+  </item>
+  <item>
+    <title>FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems</title>
+    <link>https://arxiv.org/abs/2612.35728</link>
+    <description>Multi-agent delegation raises indirect prompt-injection success because relayed instructions are obeyed more often as trusted requests.</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.35728</guid>
+  </item>
+  <item>
+    <title>Online Queue-Position Estimation from Level-2 Order Books Using Level-3 Supervision</title>
+    <link>https://arxiv.org/abs/2612.36065</link>
+    <description>Weighting queue-position training loss by impact cuts median position error from 6.57% to 2.98% across 71 equities.</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.36065</guid>
+  </item>
+  <item>
+    <title>SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing</title>
+    <link>https://arxiv.org/abs/2612.37911</link>
+    <description>Hierarchical agentic bond pricing improves accuracy most for illiquid bonds and in volatile regimes while expanding prediction coverage.</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.37911</guid>
+  </item>
+  <item>
+    <title>Firm Size, SEC Enforcement, and the Evaluation of Accounting Fraud Prediction Models</title>
+    <link>https://www.ssrn.com/abstract=7812279</link>
+    <description>Total assets alone predict SEC enforcement actions, so fraud models must benchmark by size and count each case once.</description>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7812279</guid>
+  </item>
+  <item>
     <title>Who Catches the Error? Task-dependent Failures and Self-checking of Generative AI in Financial Work</title>
     <link>https://www.ssrn.com/abstract=7809418</link>
     <description>A large model checker caught all small-model errors with two false alarms, halving human review load.</description>

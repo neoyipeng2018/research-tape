@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-24",
+ "scanned": 41,
+ "lanes": [
+  "arXiv",
+  "SSRN"
+ ],
+ "items": [
+  {
+   "key": "10.2139/ssrn.7815058",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7815058",
+   "title": "Does your AI Move your Money? Adoption and Impact of a Generative AI Investment Assistant",
+   "claim": "AI-generated investment advice raises retail returns by reducing trading rather than selecting outperforming funds."
+  },
+  {
+   "key": "2612.35709",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.35709",
+   "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+   "claim": "A single pre-trained Transformer forecasts intraday volatility and volume across nearly 2000 stocks without per-stock calibration."
+  },
+  {
+   "key": "2612.35728",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.35728",
+   "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+   "claim": "Multi-agent delegation raises indirect prompt-injection success because relayed instructions are obeyed more often as trusted requests."
+  },
+  {
+   "key": "2612.36065",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.36065",
+   "title": "Online Queue-Position Estimation from Level-2 Order Books Using Level-3 Supervision",
+   "claim": "Weighting queue-position training loss by impact cuts median position error from 6.57% to 2.98% across 71 equities."
+  },
+  {
+   "key": "2612.37911",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.37911",
+   "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+   "claim": "Hierarchical agentic bond pricing improves accuracy most for illiquid bonds and in volatile regimes while expanding prediction coverage."
+  },
+  {
+   "key": "10.2139/ssrn.7812279",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7812279",
+   "title": "Firm Size, SEC Enforcement, and the Evaluation of Accounting Fraud Prediction Models",
+   "claim": "Total assets alone predict SEC enforcement actions, so fraud models must benchmark by size and count each case once."
+  }
+ ]
+}
