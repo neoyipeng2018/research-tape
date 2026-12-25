@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-25",
+ "scanned": 25,
+ "lanes": [
+  "arXiv",
+  "SSRN"
+ ],
+ "items": [
+  {
+   "key": "10.2139/ssrn.7816078",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7816078",
+   "title": "Supply Chain Lead-Lag Alpha via SEC 10-K/10-Q Textual Embeddings and Cross-asset Earnings Drift",
+   "claim": "Scaling customer positions by market volatility generated a 1.218 Sharpe without supplier-link information."
+  },
+  {
+   "key": "10.2139/ssrn.7817778",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7817778",
+   "title": "Lost in the Range: How Forecast Presentation Shapes Whether AI Financial Advice Mentions Cash-Flow Risk",
+   "claim": "Stating a cash shortfall probability significantly raised risk mentions when every displayed number was positive."
+  },
+  {
+   "key": "2612.39317",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.39317",
+   "title": "DeepCreditBench: A Benchmark for Corporate Credit Risk Assessment",
+   "claim": "Seven of ten zero-shot LLMs caught under a quarter of defaults at a 0.5 threshold."
+  },
+  {
+   "key": "2612.40017",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.40017",
+   "title": "Bringing Expert Judgment into AI Grading: Meta-Rubrics for Evaluating and Hill-Climbing Spreadsheet Agents",
+   "claim": "Hill-climbing against the initial rubric increased illegible outputs passed from 8% to 21%."
+  }
+ ]
+}

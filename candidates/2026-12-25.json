@@ -1,0 +1,252 @@
+[
+ {
+  "key": "10.2139/ssrn.7816078",
+  "source": "SSRN",
+  "title": "Supply Chain Lead-Lag Alpha via SEC 10-K/10-Q Textual Embeddings and Cross-asset Earnings Drift",
+  "abstract": "This study examines whether customer earnings announcements predict subsequent returns for disclosed suppliers. Thirty annual filings identify six distinct buyersupplier pairs. From April 2019 through December 2025, the baseline long-short portfolio earns an annualized net return of 0.63%. Its Sharpe ratio is 0.036, with a stationary-bootstrap 95% confidence interval of-0.76 to 0.65. In a separate evaluation over 2023-2025, annual strategy selection produces a 10.43% annualized net return. The procedure selects the same long-only portfolio each year. Its annualized six-factor alpha is 3.56% (p = 0.548). Adding a candidate restricted to positive shocks along disclosed links reduces the selected portfolio's Sharpe ratio to-0.42. The evidence provides limited support for delayed transmission of customer earnings news through the reviewed relationships. A broader network yields a net Sharpe ratio of 0.015. Among 21 additional portfolios, the highest Sharpe ratio (1.218) arises from scaling equal positions in customer stocks by market volatility. This rule requires no information about supplier relationships.",
+  "link": "https://www.ssrn.com/abstract=7816078",
+  "score": 7,
+  "why": "Negative lead-lag alpha via 10-K embeddings; OOS, costs, network.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7817778",
+  "source": "SSRN",
+  "title": "Lost in the Range: How Forecast Presentation Shapes Whether AI Financial Advice Mentions Cash-Flow Risk",
+  "abstract": "AI can provide advice for small businesses and non-profits based upon forecasts. We explored whether how a forecast is presented affects whether language models mention, in their advice, that an organization may face cash shortfalls. Using the forecasting engine of Ascend, a financial planning tool that we develop, we generated forecasts for simulated organizations whose risk was known and presented them to small or open-weight language models in four cumulative formats: numeric values only; plus the median lowest cash balance; plus the 80% cash balance range; and plus the stated probability of a cash shortfall. The authors hand-scored 1,660 model responses. In the main study (1,160 responses, three models, 300 organizations), risk was mentioned in about 81% of responses given the full forecast, compared with 38% given only numeric data (increases of +41 and +44 points for the two raters). Mentions also rose where true risk was low. In an exploratory analysis of organizations whose median was positive but whose 80% range reached below zero, showing the range was associated with 51 points more mentions than numeric data only; when every number shown was positive, only the stated probability significantly raised mentions. Most mentions in the richer formats included a value supplied in the prompt, as judged by an approximate automatic check. The format was assigned by design, but the sign of the numbers was observed rather than manipulated.",
+  "link": "https://www.ssrn.com/abstract=7817778",
+  "score": 7,
+  "why": "LLM financial advice hides cash risk unless forecast shows range.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.39317",
+  "source": "arXiv",
+  "title": "DeepCreditBench: A Benchmark for Corporate Credit Risk Assessment",
+  "abstract": "Corporate credit assessment informs lending and investment decisions. Strong performance on individual financial tasks does not establish whether models can form and justify credit judgments across business environments. We introduce DeepCreditBench, a benchmark grounded in corporate credit practice. Its TriCredit framework organizes three complementary tiers: multi-horizon default prediction, cross-environment evaluation, and analytical credit report generation. The benchmark contains 84,305 training and test instances across 30 economies, 11 industries, and three macroeconomic regimes. Industry-appropriate features and explicit transfer scenarios connect the tasks to credit practice. We assess default judgments against observed events and compare probability of default (PD) estimates and ratings with model-based references from the Credit Research Initiative at the National University of Singapore (NUS-CRI). We evaluate five supervised machine learning baselines and ten large language models (LLMs), with zero-shot prompting for the main LLM evaluation. Zero-shot LLMs achieve ROC-AUCs of 0.755-0.804 on balanced default prediction tests, yet seven of ten detect fewer than a quarter of defaults at a 0.5 threshold. Transfer performance varies with the target environment and the availability of local training labels. In credit reports, the best exact agreement with NUS-CRI letter grades is 35.71%, compared with 27.00% for a constant BBB prediction. For rating migration, no model beats a constant downgrade prediction on this default-enriched sample. Predicted PDs often diverge from the reference values. These findings motivate evaluating quantitative credit judgments and their supporting explanations through complementary tasks. The data and code will be made publicly available.",
+  "link": "https://arxiv.org/abs/2612.39317",
+  "score": 7,
+  "why": "Credit benchmark with cross-environment OOS and report generation.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.40017",
+  "source": "arXiv",
+  "title": "Bringing Expert Judgment into AI Grading: Meta-Rubrics for Evaluating and Hill-Climbing Spreadsheet Agents",
+  "abstract": "Rubric-guided LLM graders now both score agents and define the objective that agents are hill-climbed against. When a rubric encodes the wrong notion of quality, optimization amplifies the error. We report on UXBench, a rubric-based UX evaluation of spreadsheet agents, and on an audit of its grader by five finance professionals in three probe scenarios (75 dimension-level judgments). Experts endorsed 24 of 25 verdicts when a criterion was explicit and its evidence visible. Experts also judged holistically. For example, an illegible table that passed four of five dimensions drew a median trust rating of 1 of 5. We distill these divergences into meta-rubrics: nine procedural principles that govern how criteria are written, evidenced, scoped, aggregated, and explained, plus a quality constitution that task rubrics must cover when it is at stake. A rubric revised under them judges against the user's evident intent and requires disclosure. It reproduced the study's verdicts on re-created outputs (6 of 7, versus 4 of 7 for the initial rubric). We then enforce them in two hill-climbing loops on public and re-created tasks. Repairing 23 task rubrics against them removed most over-specification and added the missing quality checks in 22. Climbing mini-SWE-agent against either rubric raised its held-out success under both, with wide confidence intervals, but only the climb against the initial rubric increased the share of illegible outputs that this rubric still passed (8% to 21%). We argue that evaluators should be treated as revisable infrastructure that is grounded in expert audits and revised through meta-rubrics.",
+  "link": "https://arxiv.org/abs/2612.40017",
+  "score": 7,
+  "why": "LLM agent grading rubrics audited by finance experts",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.39067",
+  "source": "arXiv",
+  "title": "Distance to Drift for Financial Boundary Monitoring",
+  "abstract": "Effective financial monitoring should not only identify when a boundary is crossed, but also assess how close a series is to that boundary and how likely it is to reach it. To address this problem, we introduce the Distance to Drift, which connects the volatility-scaled distance of a series from its review boundary with crossing probabilities, the time to crossing and monitoring priorities. The approach combines a Brownian benchmark that provides analytical first-passage approximations with an adaptive boundary calibration procedure that uses rolling quantiles of past largest departures to control crossing frequencies. Using 150 financial series, including stock prices, exchange rates, cryptocurrencies and market indicators, we show that the adaptively calibrated boundaries are crossed between 0.85 and 1.19 times as often as targeted, whereas boundaries based on the normal distribution are crossed up to three times as often. Further, we investigate whether the analytical crossing probabilities carry information beyond the observed crossing rate. In all sixteen sample-horizon combinations, they outperform a constant forecast equal to that rate. In several samples, a monotone recalibration based on past crossings further improves the level of the probabilities. The Distance to Drift also ranks series by crossing risk better than their relative proximity to the boundary in all sixteen comparisons. Overall, the study provides a single framework to calibrate review boundaries, forecast crossing probabilities and times, and prioritise series for review before a boundary is reached.",
+  "link": "https://arxiv.org/abs/2612.39067",
+  "score": 5,
+  "why": "First-passage boundary monitor for 150 series; competent, forgettable.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.39489",
+  "source": "arXiv",
+  "title": "Loss-Versus-Rebalancing for Proprietary AMMs: A Local-Time Comparison with Constant-Function Market Makers",
+  "abstract": "Unlike constant-function market makers (CFMMs), which quote a fixed curve, proprietary automated market makers (PropAMMs) are on-chain pools repriced by one maker around its fair-value estimate. We study the loss-versus-rebalancing (LVR) of a curve, or of a replenished quote, as half the price's local time integrated against the depth measure. We prove the identity for atomic depth measures and show that, for a Brownian price and a compactly supported holding density, a fixed quote ladder that is never re-centred converges to the curve's LVR as its spacing vanishes. Re-centring at every update turns a PropAMM's LVR into a charge per window rather than a rate. When the quote is centred at fair value, the information lag is $L$ and one informed taker trades at the end of the window, the expected charge net of the half-spread $h$ is the Bachelier strangle $2σ\\sqrt{L}\\,ψ(h/(σ\\sqrt{L}))$. Shorter blocks leave a CFMM's LVR of $σ^2/8$ unchanged and only shift it between fees and arbitrage profit, whereas a shorter information lag lowers the PropAMM's charge. On Ethereum, builder-side ordering supplies the timing condition among a set of sufficient conditions for zero gross LVR: it applies when maker and taker have equal latency and each submits as soon as it receives its information.",
+  "link": "https://arxiv.org/abs/2612.39489",
+  "score": 5,
+  "why": "AMM loss-versus-rebalancing theory; no trade data.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.39882",
+  "source": "arXiv",
+  "title": "Store of Value or Settlement Asset? Stablecoin Use Among Highly Active Ethereum Wallets",
+  "abstract": "We consider the use of dollar-denominated stablecoins as settlement assets and stores of value. Financial intermediaries that settle transactions require sufficient liquidity to meet payment obligations, whereas those holding stablecoins for customers must safeguard the assets entrusted to them. Distinguishing between these uses is difficult, as blockchain records provide limited information about the economic purpose of transfers. We study stablecoin circulation and retention at 1,000 highly active Ethereum addresses over 2020-2024. We model weekly transfer activity, total flow and flow imbalance using generalised linear mixed models. Since stablecoins are fungible, we reconstruct holding times and subsequently fit a two-part model accommodating immediate departures and right censoring. We find that inflows and outflows closely match in 70.2% of weekly observations with stablecoin activity and that, under our reconstruction, 76.3% of incoming value leaves the receiving wallet within 24 hours. Mean transfer volume increases significantly during the Terra-Luna collapse, the failure of the cryptocurrency exchange FTX and the temporary loss of USD Coin's dollar peg following the failure of Silicon Valley Bank. At comparable transfer volumes, we find little evidence of greater flow imbalance. Our findings provide stronger evidence for settlement than for long-term retention among the wallets we study.",
+  "link": "https://arxiv.org/abs/2612.39882",
+  "score": 5,
+  "why": "Stablecoin wallet flows on Ethereum; narrow, not LLM/text.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.40210",
+  "source": "arXiv",
+  "title": "FinDecide: Evaluating Decision Models for Korean Financial AI Services",
+  "abstract": "We present FinDecide, a systematic evaluation of decision models for Korean financial AI services. Despite the explosive growth of decision models, their capabilities and practical applicability in the Korean financial domain remain underexplored. FinDecide covers 12 datasets, eight of which were developed by KakaoBank's Financial Tech Lab, across 21 experimental settings. The evaluation spans both financial AI applications and their supporting tasks, such as smishing detection, retrieval quality assessment, and harmful query detection. We evaluate 20 decision models across text, image, and audio tasks and compare their accuracy, macro-F1, and latency with those of large language models (LLMs) in a zero-shot setting. Performance varies widely across tasks: no single decision model performs best on all of them, and neither proprietary nor Korean-specialized models show a consistent advantage. Decision models are generally faster than LLMs, and across text tasks, the best decision model comes close to the best proprietary LLM in both average accuracy (84.8% vs. 85.8%) and macro-F1 (82.2% vs. 84.1%). These findings suggest that decision models offer a practical starting point for new tasks, while task-specific models or LLMs may be needed where higher performance is required. Finally, we identify Korean financial knowledge as a key area for improvement, where most decision models still lag behind proprietary LLMs.",
+  "link": "https://arxiv.org/abs/2612.40210",
+  "score": 5,
+  "why": "Korean financial-AI benchmark; single-country, limited transfer.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7817158",
+  "source": "SSRN",
+  "title": "From Rules to Graphs: A Comparative Analysis of Machine Learning Models for Financial Fraud Detection in Russia, the United States, and the United Kingdom",
+  "abstract": "This paper presents a comparative analysis of machine learning models for financial fraud detection across three jurisdictions: Russia, the United States, and the United Kingdom. The central argument is that there is no universal \"best\" model. The effectiveness of a given architecture depends on the dominant fraud typology and the regulatory constraints that shape the cost of errors in each market. The Russian context is defined by social engineering, where the victim is manipulated into authorizing the transfer; this pushes the problem toward behavioral and graph-based models that can detect manipulation and cash-out chains. The British context is defined by the Payment Systems Regulator's reimbursement requirement, which makes both false negatives and false positives costly, and which demands calibrated precision combined with explainability. The American context is defined by scale and diversity, where computational efficiency and temporal stability are paramount. The paper traces the technological evolution from tree-based ensembles like XGBoost to graph neural networks, with particular attention to the SAGE-FIN architecture and its use of Granger causality for explanation. It also examines the regulatory pressure toward explainability, drawing on the FATF guidance, the EU AI Act, and the FCA's research on consumer understanding of AI explanations. Finally, it proposes a federated learning framework as a response to data fragmentation across jurisdictions, supported by recent empirical work on privacy-preserving federated fraud detection and robust aggregation under poisoning attacks. The paper concludes that the objective function in fraud detection is never purely mathematical: precision, recall, stability, and explainability are weighted differently in Moscow, London, and New York, and the model that optimizes for one set of weights may fail under another.",
+  "link": "https://www.ssrn.com/abstract=7817158",
+  "score": 4,
+  "why": "Fraud ML comparison; no code, dataset, or results.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7821318",
+  "source": "SSRN",
+  "title": "Pricing Foreign Exchange Risk in the U.S. Stock Market: A Regime-dependent Asset Pricing Framework",
+  "abstract": "This study investigates whether foreign exchange risk provides incremental pricing information beyond conventional asset pricing models in the U.S. equity market. Extending previous research on the Japanese stock market, the analysis employs 312 monthly observations from January 2000 to December 2025 and 25 value-weighted portfolios sorted by size and book-to-market ratios. Two foreign exchange variables, exchange rate changes (FXC) and a forward premium proxy (FP), are incorporated into conventional asset pricing models. The empirical methodology combines Fama–MacBeth regressions, Shanken-adjusted inference, Generalized Method of Moments (GMM), Hansen–Jagannathan distance, moving-block bootstrap tests, and Bayesian structural break analysis. The results show that incorporating both foreign exchange variables increases the adjusted R² of the six-factor model from 0.5026 to 0.5534. However, neither FXC nor FP exhibits a statistically significant risk premium, and all seven model specifications are rejected by GMM specification tests at the 5% significance level. Preliminary Bayesian analysis provides limited evidence of structural regime changes. In contrast to previous findings for the Japanese equity market, the results suggest that bilateral foreign exchange variables provide limited incremental pricing information in the U.S. equity market, without robust evidence of independent risk pricing. Generative AI Disclosure: OpenAI ChatGPT was used to assist with data processing, statistical programming, empirical analysis, interpretation, and manuscript preparation.",
+  "link": "https://www.ssrn.com/abstract=7821318",
+  "score": 4,
+  "why": "US FX factor empirics; no LLM, text, or execution edge.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.39004",
+  "source": "arXiv",
+  "title": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
+  "abstract": "Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpretation. The Economic and Financial Foundational Ontology (EFFO) connects economic propositions to their models, measurements and evidential warrants. It spans four foundations, eight core modules and 39 subject areas (1,905 classes, 493 object properties). An executable epistemic gate evaluates each proposed use of a finding, and an answer X-ray traces the decision to the exact wording it affects. We evaluated EFFO using OWL 2 DL reasoning, SHACL validation and controlled contrasts. The gate licensed independent corroboration in only one of eight configurations. In a separate synthetic payroll case, it withheld corroboration when two studies shared an identifying assumption. Two literature cases trace agreement on US markups to a common estimate and identify the evidence still needed to transfer supplier-credit findings to strategic interbank payment delays.",
+  "link": "https://arxiv.org/abs/2612.39004",
+  "score": 4,
+  "why": "Financial ontology and epistemic gate; abstract, no trading edge.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.39817",
+  "source": "arXiv",
+  "title": "Kernel conditional factor models",
+  "abstract": "In a conditional factor model, the loadings of asset returns on the factors are functions of asset characteristics. Instrumented principal component analysis (IPCA) takes linear loadings and a fixed number of factors. We learn the loadings, the factors and their number jointly from a panel of characteristics and returns. The loadings are functions in a reproducing kernel Hilbert space, and the estimator solves a convex problem with a trace norm penalty. A representer theorem reduces this problem to a matrix problem. The estimator yields an estimate of the conditional distribution of the noise-free returns of any assets, given their characteristics. We prove that, if the convex problem has a unique minimizer, this estimate converges as the number of periods grows, to a limit that depends on the regularization parameter. We show that, for a suitable regularization parameter, the mean squared distance between the fitted returns and the noise-free returns is at most of the order of the inverse square root of the number of assets. In simulations with returns that are not linear in the characteristics, the fitted returns of the estimator are closer to the noise-free returns than those of IPCA, by a factor of up to 4.4.",
+  "link": "https://arxiv.org/abs/2612.39817",
+  "score": 4,
+  "why": "Kernel conditional factor model; theory-heavy, no stated setup.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7817558",
+  "source": "SSRN",
+  "title": "AI Agents and Shared Records in Insurance",
+  "abstract": "Life and disability insurers buy leads from vendors and pass them to independent agencies, yet each party keeps separate consent, opt-out, and credit records, causing errors, slow reconciliation, and unresolvable disputes. This paper asks whether a permissioned blockchain of hashed consent receipts and decision logs can make an AI attribution agent's decisions verifiable for all three parties at an acceptable cost compared with a central system. It studies a mid-sized U.S. carrier using an integration model, a governance concept, and a CrypAnchor-based proof of concept. The answer is yes on verifiability and conditional on cost. The ledger lets every member confirm that each credit followed a prior consent receipt, an approved rule version, and any required approval, and that the record is unchanged, though it cannot prove the consent or input data were true. Most efficiency gains come from the agent, not the ledger. Under illustrative assumptions, a central system pays back sooner (roughly 20 versus 29 months), so the ledger is justified mainly when partners reject a carrier-run record or disputes are frequent. The paper contributes a staged adoption path: deploy the agent centrally, anchor decision-log hashes externally, then pilot a shared ledger when dispute costs warrant it.",
+  "link": "https://www.ssrn.com/abstract=7817558",
+  "score": 3,
+  "why": "Insurance blockchain consent ledger; not financial text or trading.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7819438",
+  "source": "SSRN",
+  "title": "Which Firms Reach Book Value? ROE Recovery and Valuation Mobility in Japan",
+  "abstract": "Japanese companies have been urged to raise return on equity (ROE) and lift valuation above book value. We ask how closely the two move together. We follow non-financial firms from fiscal 1995 to 2024 that start below the annual medians for ROE and the price-to-book ratio (PBR). The main comparison uses a relative hurdle, the median PBR. Firms that regain the median ROE for two consecutive years reach the median PBR about 2.7 times as often as firms without a recovery. The share that gets there has fallen from roughly 61 to 47 percent between starts in 2009-2013 and starts in 2014-2020. The decline is not specific to recovering firms and is consistent with a broader reduction in valuation mobility. Most of the rise in valuation rank comes in the first year of the recovery. A dated test tracks crossings of book value from the day a recovery becomes public, when 121 of 178 firms still trade below book. Of these, 75 (62.0 percent) close at or above book at least once within three years and 54 (44.6 percent) at two consecutive month-ends. With the market median held at its release-date level, the counts are 52 (43.0 percent) and 36 (29.8 percent). Pay and research spending go with higher current valuations. Declaration of generative AI use: During the preparation of this work the authors used Claude (Anthropic) and OpenAI Codex for literature search, drafting, language editing and code development. The authors reviewed and edited all output and take full responsibility for the content of the publication.",
+  "link": "https://www.ssrn.com/abstract=7819438",
+  "score": 3,
+  "why": "Japan ROE/PBR single-country empirics, no transferable method.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.36566",
+  "source": "arXiv",
+  "title": "Refining vulnerability assessment in flood catastrophe models with deep distributional regression",
+  "abstract": "In flood catastrophe models, risk is typically analysed through hazard, exposure, vulnerability, and financial loss modules. While hazard and exposure components have become increasingly sophisticated, vulnerability is still commonly represented by simple monotone depth-damage or fragility curves. However, recent studies on large scale US NFIP claims have provided indications that insured flood damage can remain highly variable even at similar inundation depths, contravening the assumptions embedded in the aforementioned approaches. In this paper, we extend existing statistical and deep distributional regression approaches to property-level flood vulnerability to involve, not only reported inundation depth, but also other explanatory variables such as property, regulatory, and spatial covariates. Our modelling approach is more accurate, and it produces richer outputs such as depth-damage densities, multivariate fragility surfaces, and quantile profiles, all within a flexible distributional framework. Familiar vulnerability summaries that are comparable to traditional methods are easily recovered. Our results indicate that the proposed framework can better represent aleatoric uncertainty and underlying probabilistic properties of insured flood damage, while preserving the standard structure of CAT-model vulnerability analysis.",
+  "link": "https://arxiv.org/abs/2612.36566",
+  "score": 3,
+  "why": "Flood catastrophe model; off-topic.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.39081",
+  "source": "arXiv",
+  "title": "Periodic Performance Evaluation, Rebalancing Costs, and Fund Risk Taking",
+  "abstract": "Periodic benchmark-based evaluation can induce fund managers to shift risk, while costly portfolio adjustment links investment decisions across evaluation periods. We study an infinite-horizon portfolio choice problem with nonconcave periodic rewards, portfolio bounds, superlinear rebalancing costs, performance-induced liquidation, and voluntary exit. Because the end-of-period portfolio weight is inherited across evaluation dates, the continuation value is an endogenous function of the carried-over weight rather than a scalar. We prove existence and uniqueness via a constrained viscosity characterization that accommodates degenerate liquidation boundaries without requiring boundary continuity. Near an evaluation date, managers either pre-position toward their preferred next-period starting weights or, under the baseline exit contract when the expected exit penalty grows over time, resign early, so managers with identical performance can make opposite decisions solely from their inherited weights. Numerically, rebalancing costs curb risk shifting when the fund underperforms, whereas portfolio inheritance pulls target exposure toward the next-period starting weight when the fund is ahead, reversing the effect of a higher performance hurdle even after moderate gains. Finally, more generous resignation contracts raise managerial value yet reshape the exit region nonmonotonically, shrinking distressed exit near liquidation while opening a gain-lock-in region above the benchmark.",
+  "link": "https://arxiv.org/abs/2612.39081",
+  "score": 3,
+  "why": "Portfolio choice theory; viscosity solution, no empirical data.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.39945",
+  "source": "arXiv",
+  "title": "Detecting Co-Occurring Causes of Non-Stationarity with Statistical and Topological Features",
+  "abstract": "In this study, we examine whether topological features help distinguish trends, structural breaks, changes in volatility, and anomalies when they occur together in a time series. We formulated the problem as a multi-label classification task and trained a binary detector for each of eight mechanisms. Using 36,000 simulated series in 72 classes, we assessed how detection accuracy varied with the number of co-occurring mechanisms. We compared models trained on TSFresh features alone with models that also use summaries of persistent homology. The comparisons controlled for the number of features and for local variability measured in the same windows. In an independently generated sample, we focused on series with four co-occurring mechanisms. Adding topological features increased mean balanced accuracy across the eight detectors by 2.6 percentage points with logistic regression and 1.1 points with gradient boosting. After adjustment for multiple testing, the overall gain remained significant for logistic regression. For gradient boosting, only the gain for mean shifts remained significant. In external simulations, the combined detectors outperformed single fixed-specification classical tests at the 5% level for every mechanism tested except variance shifts. Identifying the complete set of mechanisms remained difficult, and false alarms were common on stationary reference series. Overall, we found that adding topological features was most beneficial for detecting volatility and mean shifts.",
+  "link": "https://arxiv.org/abs/2612.39945",
+  "score": 3,
+  "why": "Simulated non-stationarity detection; topological features, no real finance.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.40052",
+  "source": "arXiv",
+  "title": "Non-Conservative Sinkhorn: Optimal Transport with Dissipation",
+  "abstract": "Optimal transport (OT) assumes mass is conserved, yet in many settings, including portfolio rebalancing with transaction costs, Mixture-of-Experts routing, and logistics with spoilage, mass dissipates in transit. We develop NC-Sinkhorn, the first scalable Sinkhorn-type solver for discrete non-conservative OT (NC-OT), where an edge-dependent preservation map $m_{ij} \\le 1$ encodes edge-dependent mass loss while hard marginal constraints are maintained. Edge-dependent mass loss breaks the rank-one factorization that makes classical Sinkhorn efficient; we identify a dual consistency condition unique to NC-OT and enforce it via a coupled Newton step that preserves $O(NM)$ per-iteration cost. We establish convergence for exact column projections and a safeguarded finite-Newton variant, and give a separate $O(δ^{-2})$ feasibility bound for a sequential variant. Structured preservation maps admit progressively cheaper updates, including an $O(N+M)$ closed form in the separable cost-aligned case $c = 1 - m$. On benchmarks up to $N = 5000$, NC-Sinkhorn achieves over 600x speedup versus LP solvers. We demonstrate two applications: portfolio rebalancing with transaction costs and taxes, where the separable bid-ask structure yields real-time solves for large portfolios; and Mixture-of-Experts routing, where the converged NC-OT transport plan is exactly quality-weighted balanced, without auxiliary losses or token dropping, while matching or exceeding standard baselines.",
+  "link": "https://arxiv.org/abs/2612.40052",
+  "score": 3,
+  "why": "Non-conservative optimal transport; portfolio mention only, pure math.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.40219",
+  "source": "arXiv",
+  "title": "Maximum-Likelihood Value: A Currency-Independent Standard of Value from Relative Market Prices",
+  "abstract": "We propose a neutral measure of value derived from market prices as a candidate financial anchor for international valuation. Market prices reveal exchange ratios but leave open how to compare values across dates. We model changes in exchange value and select the most likely changes consistent with observed prices. Starting from geometric normalization, we derive Maximum-Likelihood Value (MLV) by successively incorporating differences in scale and dependence across assets. For a fixed asset selection and estimation procedure, the estimated value changes are invariant to the currency of quotation. We illustrate the calculation using currencies and global equities. While practical validation as a financial anchor remains an open task, the framework provides a way to update a common index from market prices without fixing the value of any currency or asset.",
+  "link": "https://arxiv.org/abs/2612.40219",
+  "score": 3,
+  "why": "Currency-invariant value index; open validation, no implementation.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7818779",
+  "source": "SSRN",
+  "title": "Investments in Human Capital in the Age of AI",
+  "abstract": "How does generative AI change the educational choices of new generations, and how do these choices shape its effects on wages? I study these questions in an overlapping-generations, task-based model in which each student makes an irreversible choice among 13 training fields. I measure field-level AI shocks using task-level theoretical exposure and current use, and calibrate the model to the US labor market. In the long run, workers move away from the fields most exposed to automation, with computer science employment falling by 14.3%. This labor reallocation absorbs about 70% of AI's direct impact on relative wages. However, adjustment takes decades. Workers who trained in the most exposed fields just before AI's introduction bear the largest relative losses, whereas gradual reallocation mitigates the impact on future generations. Early enrollment data are consistent with the model's quantitative implications: computer science enrollment fell by 8.1% in fall 2025, against a predicted 7%.",
+  "link": "https://www.ssrn.com/abstract=7818779",
+  "score": 2,
+  "why": "Pure task-based equilibrium model; no implementable finance method.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7818858",
+  "source": "SSRN",
+  "title": "An Automation Dividend, Portable Insurance, and a Shorter Working Week: Limiting Inequality in Pay and Hours under Large-scale AI Displacement",
+  "abstract": "Suppose artificial intelligence reduces the labour needed to perform a large share of jobs. What should governments do to limit inequality in pay and in hours worked? This paper argues that no single instrument is adequate and proposes a calibrated combination: an automation dividend financed by a surtax on the profits of highly automated firms and paid as a flat per capita transfer; wage insurance for workers in the most exposed occupations; benefits that attach to the worker rather than the employer; and a shorter working week phased in only as measured productivity rises. Drawing on the task-based framework of Acemoglu and Restrepo, the paper separates displacement from reinstatement and shows why the wage and employment effects of automation depend on which part of an occupation is automated. It then develops stylised formulas for the dividend, the adoption drag created by taxation, wage-insurance top-ups, and the trade between productivity and hours. The evidence reviewed suggests reallocation rather than collapse so far, which favours conditional and adjustable tools over an unconditional basic income. A simple trigger rule is proposed so that policy tightens or relaxes with realised, not forecast, displacement. The figures are stylised illustrations of mechanisms and are not empirical estimates.",
+  "link": "https://www.ssrn.com/abstract=7818858",
+  "score": 2,
+  "why": "Macro policy proposal; no data or implementation path.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7820258",
+  "source": "SSRN",
+  "title": "The Model/Non-Model Boundary: Structural Blind Spots in the Reserve Bank of India's Guidance on Model Risk Management, 2026",
+  "abstract": "The Reserve Bank of India's Guidance on Regulatory Principles for Model Risk Management, 2026, issued on 3 December 2026, establishes a lifecycle framework for models across regulated financial institutions. Para 7(3) excludes deterministic rule-based methods whose design or use lacks the analytical foundations specified in the definition of a model. Material excluded tools remain subject to an expectation of appropriate risk management and governance. The subsequent voluntary Guidance on Responsible Adoption of Artificial Intelligence, issued on 10 December 2026, extends the governance perspective to AI systems and use cases. It offers partial mitigation for AI-enabled use cases where sufficient evidence is retained, but does not establish a common evidentiary standard across model and non-model decision systems. This paper examines what follows from the model/non-model boundary. A fixed rule may consume an inferred output, or retain a criterion informed by analysis that is no longer performed at the point of decision. Classification of the executing tool does not necessarily establish the origin or continued suitability of that criterion. Nor does a complete model inventory necessarily identify the components that produced an individual outcome. The paper extends the accountability-anchor diagnostic developed in Gupta (2026) from the signal-to-order chain to the model-to-decision chain, distinguishing analytical lineage, execution provenance and validation. A close reading of the June draft and December final Guidance, alongside the Indian, American, British and Canadian regulatory frameworks, identifies differences in the governance of non-model methods. A taxonomy of residual risks is developed, supported by worked examples and an examination of the potential consequences for compliance costs, credit access, classification incentives and market concentration. The paper proposes a linked register of material decision tools, component-level decision records and supervisory testing of their incremental value. An existing, publicly documented output-separation architecture is considered as a limited illustration of technical feasibility. The argument is not that every rule should be regulated as a model. It is that the evidence necessary to review a material financial decision should not depend solely on the category of tool that produced it. The analysis is textual and conceptual; no post-implementation effects are estimated.",
+  "link": "https://www.ssrn.com/abstract=7820258",
+  "score": 2,
+  "why": "India model-risk regulatory commentary; no data or code.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7820558",
+  "source": "SSRN",
+  "title": "The \"Algospeak\" Paradox: Systemic Failures of AI Content Moderation and their Impact on Language, Society and Markets",
+  "abstract": "Digital communication has become an integral part of the modern information-heavy society. However, when it comes to a retrospective analysis of its evolution, it is evident that the transition from an era of the \"free internet\" to an allseeing algorithmic control poses a myriad of unforeseen social and economic consequences. The advent of AI moderation of content exerts a substantial impact on the nature of linguistic practices and the structure of the technology market. The purpose of the article is to analyze the effectiveness of modern artificial content filtering systems and understand the impact of the new phenomenon \"algospeak\" as a collective societal response from digital natives.",
+  "link": "https://www.ssrn.com/abstract=7820558",
+  "score": 2,
+  "why": "Algospeak moderation; off-topic for finance ML.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.39497",
+  "source": "arXiv",
+  "title": "Renewable sparse tensor-on-tensor regression with modewise subspace correction",
+  "abstract": "Low-rank tensor regression reduces coefficient complexity but leaves the quadratic storage cost of historical Gram matrices unresolved. We propose modewise renewable tensor regression with subspace correction (MRT-SC) for sparse tensor-on-tensor regression with streaming data. Combining additive modewise second moments with empirical Gram actions on a fixed multilinear subspace yields a positive semidefinite Gram surrogate that preserves the loss and gradient along retained directions, maintains range compatibility under singular designs and enables matrix-free computation. Estimation accuracy depends on how Gram compression interacts with coefficient structure rather than on global approximation accuracy alone. Finite-sample estimation and prediction bounds separate sampling variability, directional compression error, regularization bias and optimization error. Under separability or coefficient--subspace alignment and suitable regularity, tuning and optimization conditions, we establish consistency and root-sample-size rates in fixed dimensions. We characterize the induced factor penalty, establish solution existence and prove whole-sequence convergence of a cyclic block-proximal algorithm to a stationary point. Independent Gaussian validation provides probabilistic compression error bounds. Using an independent calibration estimator and renewable tangent-space summaries, we develop a separate unpenalized one-step estimator with asymptotic normality, local full-data least-squares equivalence and consistent sandwich covariance estimation under stated conditions. Simulations illustrate the importance of subspace alignment and preservation of estimation, prediction and support recovery accuracy. An application to international portfolio risk forecasting shows predictive accuracy comparable to exact-Gram renewal with substantially reduced computational and storage costs.",
+  "link": "https://arxiv.org/abs/2612.39497",
+  "score": 2,
+  "why": "Streaming tensor regression; pure ML theory, no finance data.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.40115",
+  "source": "arXiv",
+  "title": "Optimal contract design without martingale representation",
+  "abstract": "This paper describes a new methodology for reducing the dynamic optimal contracting problems of the second-best type to the associated single-entity control problems. Such a reduction allows one to study the resulting problems via the dynamic programming principle (DPP). The proposed approach is based on the general idea of extending the state and control spaces of the principal by including the continuation value of the agent. One of the advantages of the proposed method, as compared to other methodologies in the existing mathematical literature, is that it does not require analysis of any globally defined forward and/or backward stochastic differential equations. In particular, it does not rely on the martingale representation property of the state process, which makes it applicable in discrete-time models. We implement this approach in a general (finite-horizon) discrete-time dynamic contracting problem of the second-best type, thus, making the aforementioned idea mathematically precise and highlighting the mechanism that leads to the desired reduction. Then, we use the resulting DPP representation of the solutions to investigate their behavior in the families of discrete-time models that approximate a limiting diffusion model.",
+  "link": "https://arxiv.org/abs/2612.40115",
+  "score": 2,
+  "why": "Dynamic contracting theory; discrete-time, no data or code.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ }
+]

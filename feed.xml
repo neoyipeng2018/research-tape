@@ -6,6 +6,34 @@
   <description>A daily AI-in-finance research tape: arXiv and SSRN, six items or fewer.</description>
   <language>en</language>
   <item>
+    <title>Supply Chain Lead-Lag Alpha via SEC 10-K/10-Q Textual Embeddings and Cross-asset Earnings Drift</title>
+    <link>https://www.ssrn.com/abstract=7816078</link>
+    <description>Scaling customer positions by market volatility generated a 1.218 Sharpe without supplier-link information.</description>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7816078</guid>
+  </item>
+  <item>
+    <title>Lost in the Range: How Forecast Presentation Shapes Whether AI Financial Advice Mentions Cash-Flow Risk</title>
+    <link>https://www.ssrn.com/abstract=7817778</link>
+    <description>Stating a cash shortfall probability significantly raised risk mentions when every displayed number was positive.</description>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7817778</guid>
+  </item>
+  <item>
+    <title>DeepCreditBench: A Benchmark for Corporate Credit Risk Assessment</title>
+    <link>https://arxiv.org/abs/2612.39317</link>
+    <description>Seven of ten zero-shot LLMs caught under a quarter of defaults at a 0.5 threshold.</description>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.39317</guid>
+  </item>
+  <item>
+    <title>Bringing Expert Judgment into AI Grading: Meta-Rubrics for Evaluating and Hill-Climbing Spreadsheet Agents</title>
+    <link>https://arxiv.org/abs/2612.40017</link>
+    <description>Hill-climbing against the initial rubric increased illegible outputs passed from 8% to 21%.</description>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.40017</guid>
+  </item>
+  <item>
     <title>Does your AI Move your Money? Adoption and Impact of a Generative AI Investment Assistant</title>
     <link>https://www.ssrn.com/abstract=7815058</link>
     <description>AI-generated investment advice raises retail returns by reducing trading rather than selecting outperforming funds.</description>
@@ -767,48 +795,6 @@
     <description>Deep reinforcement learning cuts profit-and-loss dispersion by half relative to delta hedging on historical index options.</description>
     <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2611.32790</guid>
-  </item>
-  <item>
-    <title>Agent Money Benchmark: Can AI Agents Be Trusted to Spend Money?</title>
-    <link>https://arxiv.org/abs/2611.28610</link>
-    <description>Nine of twelve agents failed spending traps despite passing nearly all basic payment tasks.</description>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.28610</guid>
-  </item>
-  <item>
-    <title>A one-line momentum rule as the benchmark for intelligent intraday trading systems: evidence from NIFTY 50</title>
-    <link>https://www.ssrn.com/abstract=7727020</link>
-    <description>A simple momentum rule beats most learned intraday models at matched decision intervals and costs.</description>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7727020</guid>
-  </item>
-  <item>
-    <title>Are Calibrated Decision Models Calibrated on Markets? Geolocated News, Markov Switching and a System One Model for Nasdaq-100 Allocation</title>
-    <link>https://arxiv.org/abs/2611.26716</link>
-    <description>Anchoring weekly market decline forecasts to the base rate fixes calibration and improves allocation returns.</description>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.26716</guid>
-  </item>
-  <item>
-    <title>Right Numbers, Wrong Story: When LLMs Narrate Financial Changes Beyond Their Inputs</title>
-    <link>https://arxiv.org/abs/2611.26968</link>
-    <description>FrameCheck removes almost all unsupported framing from LLM financial drafts by rule without extra model calls.</description>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.26968</guid>
-  </item>
-  <item>
-    <title>Do Econophysics-Inspired Inputs Improve Neural Covariance Forecasting? A Leakage-Free Walk-Forward Study of Intraday DJIA Data</title>
-    <link>https://arxiv.org/abs/2611.27616</link>
-    <description>Econophysics features add no measurable value to neural covariance forecasts beyond standard benchmarks after transaction costs.</description>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.27616</guid>
-  </item>
-  <item>
-    <title>FormaFin: Verifiable Financial Analysis with Solver-Guided Reinforcement Learning</title>
-    <link>https://arxiv.org/abs/2611.28881</link>
-    <description>A 7B model formalizing loan rules outperforms open LLMs ten times larger and detects most financial analysis errors.</description>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.28881</guid>
   </item>
 </channel>
 </rss>
