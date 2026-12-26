@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-26",
+ "scanned": 15,
+ "lanes": [
+  "arXiv",
+  "SSRN"
+ ],
+ "items": [
+  {
+   "key": "10.2139/ssrn.7823458",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7823458",
+   "title": "How Predictable are Hedge Fund Trades? Habit versus Selection in 13F Filings",
+   "claim": "Gradient boosting beats hedge fund habit baselines only for funds lacking a dominant trading direction."
+  }
+ ]
+}

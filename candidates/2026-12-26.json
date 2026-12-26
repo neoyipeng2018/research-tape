@@ -1,0 +1,152 @@
+[
+ {
+  "key": "10.2139/ssrn.7823458",
+  "source": "SSRN",
+  "title": "How Predictable are Hedge Fund Trades? Habit versus Selection in 13F Filings",
+  "abstract": "Machine learning is reported to predict the direction of 71% of mutual fund managers' trades. We ask whether hedge funds, seen only through quarterly 13F filings, are as predictable. One pipeline on free SEC filings and public market data from 2013 to 2026 predicts the buy, hold, or sell action on each existing position for hedge funds, long-only managers, and mutual funds. Three findings stand out. First, hedge fund trades are predictable mainly from habit: for 99 hedge funds selected by rule, gradient boosting beats each fund's own majority action by +3.5 points of mean per-fund accuracy (+2.8 once each change is measured relative to the fund's median change, removing flow-like scaling), but the median fund gains nothing; the gain sits in the 13 funds with no dominant action (12.9 points against 1.3 for the rest), which their training data already reveal. Trade size is more predictable than direction (15% of variance for Form ADV funds). Second, which stocks a fund trades is barely predictable (within-fund AUC 0.60), and individual mutual funds in our pipeline are as far from 71% as hedge funds; neither any factor we vary nor a public rebuild of their setting (207 funds from 2006: 56.8% vs. 55.9% for habit) closes that gap. Third, foundation models, whether zero-shot, fine-tuned, or used as features, and news add little beyond gradient boosting. In the window before each filing becomes public, the predictions are not profitable to trade, and over 17 quarters unpredicted trades show no detectable extra return. Planted-rule tests show the pipeline would have found strong signals in its inputs.",
+  "link": "https://www.ssrn.com/abstract=7823458",
+  "score": 7,
+  "why": "Real 13F data, baselines, negative result for median fund",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.40368",
+  "source": "arXiv",
+  "title": "Which Covariance Errors Matter for Interest Rate Hedging? Evidence from Yield Curve Reconstruction",
+  "abstract": "Which covariance estimation errors change a constrained bond hedge? The relevant discrepancy is the change in instrument covariances with the portfolio remaining after a reference hedge. We characterize exact invariance under convex constraints, bound the position response in the candidate risk metric, and give a candidate-side regret certificate with exact slack. Under training orthogonality, these errors depend on reconstruction residuals alone; reconstruction-only hedges cannot reduce their own projected training residual risk relative to the reference position. Monthly hedges for three portfolios in the United States, Germany and Japan (1994--2023) show that exposure weighting improves reconstruction in all nine unhedged portfolios but only one at model-specific positions after output refitting. Selection by past constrained losses rather than curve reconstruction lowers volatility in seven of nine cells; none survives multiplicity adjustment, and the exercise is exploratory. When direct covariance estimates are included, loss-based selection improves on the fixed sample covariance in only three cells and increases turnover. Controlled experiments show when instrument dimension, estimation history and existing regularization make compression valuable.",
+  "link": "https://arxiv.org/abs/2612.40368",
+  "score": 6,
+  "why": "Bond hedging covariance errors, real data, no LLM.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.40535",
+  "source": "arXiv",
+  "title": "How Fair Can Auto-Deleveraging Be Without Increasing Risk?",
+  "abstract": "Perpetual futures let traders go long or short on an asset by posting equity against a position. When the price moves faster than an exchange can liquidate losing positions, the exchange forcibly closes winning positions to cover the losses. This is called auto-deleveraging. The exchange must decide which accounts to cut, by how much, and how fair the cuts are. Campbell et al. showed how to cut positions so as to minimize the exchange's risk. Schlegel and Mamageishvili derived a family of rules from axioms. We ask a related question: given a bound on the risk, what is the fairest way to cut the positions? We show that every rule in the homogeneous axiomatic family with a finite parameter solves a convex optimization problem with one penalty per account. Our formulation adds a risk constraint and minimizes the position-weighted variance of the percentage cuts. At minimum risk, the rule is consistent. If the minimum risk is zero, it is also split-proof. On 10 October 2025, Hyperliquid forcibly closed short positions in 67 markets in a little over a minute. We study the 18 largest, in which 544 million dollars of short positions were closed, and reconstruct the 39,482 short positions in these markets. For the rule of Schlegel and Mamageishvili with theta = -1, the Gini coefficient of the percentage cuts is 0.38. Holding the exchange's risk fixed in each market, we obtain a Gini coefficient of 0.02 on the realized price path, and 0.03 and 0.16 under prices simulated from returns in the month before and the week after the crash. We also audit which positions Hyperliquid actually cut. At comparable leverage, positions on isolated margin were cut on average 37 percentage points more than positions on cross margin.",
+  "link": "https://arxiv.org/abs/2612.40535",
+  "score": 6,
+  "why": "Crypto auto-deleveraging fairness, theory without data evidence",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.41277",
+  "source": "arXiv",
+  "title": "Similar Returns, Similar Holdings? A Partial Membership Approach to Comparing Mutual Funds",
+  "abstract": "Can a fund's past returns identify which other funds have similar holdings? We study 326 U.S. mutual fund portfolios from 34 fund families. A partial membership (PM) model estimates latent profiles from monthly fund returns and represents each fund by its membership weights on those profiles. We rank candidate peers by the overlap of their membership weights and evaluate the rankings against subsequently disclosed holdings. For fund families held out when estimating the profiles, PM correctly orders 68.4-71.4$\\%$ of peer comparisons by size-and-industry holdings overlap, compared with 63.7-66.0$\\%$ for long-only Sharpe style weights. Among returns-based measures, PM also gives the most accurate ordering at the security level, and the peers it ranks least similar have the lowest subsequent overlap. Adding PM similarity to five conventional returns-based measures in a linear regression reduces root mean squared error for both overlap measures in all three held-out quarters. The results support using PM to compare funds when return histories are available but comparable holdings are not.",
+  "link": "https://arxiv.org/abs/2612.41277",
+  "score": 6,
+  "why": "Peer fund similarity, baseline and OOS, forgettable.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.40481",
+  "source": "arXiv",
+  "title": "Credit-Risk Screening Under Fixed Review Capacity: An Uncertainty-Aware Comparison of Random Forest and Logistic Regression",
+  "abstract": "Credit-risk models are commonly compared using discrimination and classification metrics, even when their operational use is to prioritize a limited number of applications for further assessment. This study compares Random Forest (RF) and Logistic Regression (LR) under equal review capacity, with the primary analysis conducted on the South German Credit dataset. The 200-observation test cohort contains 60 historically bad-credit and 140 good-credit cases; at a 20% review capacity, each model selects 40 applications. RF identifies 28 bad-credit cases and LR identifies 27, corresponding to precision values of 70.0% and 67.5% and recall values of 46.7% and 45.0%, respectively. The paired, class-stratified bootstrap interval for the RF-minus-LR difference is [-4, +5] cases, and the exact paired comparison does not establish a statistically significant difference. Results across five review capacities likewise show small, capacity-dependent differences. Three additional public datasets provide supplementary evidence, but their labels represent different targets: historical approval decisions in Australia and Japan and next-month payment default in Taiwan. RF identifies 27 more defaults than LR in the Taiwanese test cohort at a 1,200-case review quota, although the cohort-level McNemar result does not remain below 0.05 after Holm correction. Calibration and cost-threshold analyses further show that probability-based decisions can produce workloads different from an exact-quota policy. The findings support evaluating credit-screening models at operationally comparable review volumes and reporting uncertainty, while not establishing general RF superiority or realized financial benefit. The German test cohort had been examined in earlier analyses, so the results are retrospective rather than a fully independent confirmatory evaluation.",
+  "link": "https://arxiv.org/abs/2612.40481",
+  "score": 5,
+  "why": "Credit RF vs LR, small single dataset, negative result.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.41379",
+  "source": "arXiv",
+  "title": "Collective Dynamics and Transitions of Market States in Eigen-Entropy Space",
+  "abstract": "A rising stock index can mask changes in how closely individual stocks move together. We study how this synchronisation evolves before, during and after market declines in a fixed panel of 347 S&P 500 stocks from 2001 to November 2026. For monthly and quarterly windows we fit a three-state Gaussian mixture to the principal components of twelve features of returns and their correlations. The states occupy overlapping regions of the eigen-entropy phase space ordered mainly by mean correlation. Most transitions connect neighbouring states. In an exploratory comparison, a mixture fitted to mean correlation alone reproduces the rarity of direct moves between the extremes and gives similar monthly persistence. The most synchronised state is uncommon during pre-crisis run-ups. All eight retrospectively identified crises reach this state at the monthly scale, yet it accounts for only 102 of 285 crisis windows. Under the twelve-feature classification, each recovery ends in the least synchronised state at the monthly scale. A basket of equities related to artificial intelligence also shows strong synchronisation at times when the wider market is less synchronised. These configurations provide a coarse-grained description of how collective behaviour evolves across market conditions.",
+  "link": "https://arxiv.org/abs/2612.41379",
+  "score": 5,
+  "why": "S&P 500 market-state mixture, single market.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.41421",
+  "source": "arXiv",
+  "title": "Learning to Trade Efficiently with Financial World Models",
+  "abstract": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcomes and optimizing a portfolio given that knowledge. Despite known downstream objectives and readily available supervision, the signal-to-noise ratio is exceptionally low. We derive an optimal compute allocation between task-agnostic predictive learning and task-specific policy learning under a local gradient-estimation criterion, showing that the separation can be computationally advantageous even without improving the signal-to-noise ratio of the task-specific objective. We introduce LeJEPA-WM, a financial world model that autoregressively predicts pretrained, frozen market representations, and subsequently train a lightweight policy head to maximize portfolio Sharpe ratio net of transaction costs. Across ten years of backtesting with a robust transaction cost model, our approach achieves higher out-of-sample Sharpe ratios than both direct supervision and a return-prediction baseline at a fraction of their training compute at their largest evaluated compute budgets.",
+  "link": "https://arxiv.org/abs/2612.41421",
+  "score": 4,
+  "why": "World model trading, no dataset or OOS evidence.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7825140",
+  "source": "SSRN",
+  "title": "The Constrained Ledger: When Does Energy Actually Bind a Digital Financial Claim?",
+  "abstract": "An energy fact can be true without binding a financial claim. This paper asks what must connect measured energy to a claim before the word 'constrained' has operational content. A cumulative Bitcoin mining-cost ratio supplies the first falsification: its apparent pre-June-2021 return relation is no larger than the bias a persistent predictor produces when the price is a random walk, is matched by an elapsed-days placebo, and depends on an arbitrary pre-sample cost stock. Physical expenditure is therefore not itself a financial constraint. The paper then revises a second common shortcut. Source attribution and delivery are distinct records, but they need not live in separate commercial products: renewable power-purchase agreements are commonly coupled with guarantees of origin. The relevant problem is therefore not whether attribution and obligation can co-occur, but whether the attribute ledger and the settlement obligation are explicitly coupled across quantity, time, location, retirement, and shortfall. Five necessary conditions organize this constraint-closure problem: reliable evidence, rule-bound issuance, risk controls suited to the resource, defined settlement, and limited governance. A Taiwan solar-risk benchmark shows why transparent arithmetic is insufficient when model dynamics are wrong, while a deterministic case workbench, an outside public-data checkpoint, and Sepolia execution show that evidence, quantity limits, and settlement states can be made inspectable without establishing operator-grade evidence, economically valid risk limits, legal settlement rights, or bounded governance. The contribution is a falsifiable standard for distinguishing an energy reference from a claim that is actually limited by it. AI use: AI tools (Anthropic's Claude and Google's Gemini) were used substantially in preparing this paper: re-running and checking the analysis code, verifying references, reviewing the manuscript and drafting and editing text. The author directed the work, checked the results against the data and scripts, and takes full responsibility for the content.",
+  "link": "https://www.ssrn.com/abstract=7825140",
+  "score": 3,
+  "why": "Energy-Bitcoin claims, no LLM or trading method.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7825201",
+  "source": "SSRN",
+  "title": "Governing AI Risk in Fraud Detection at Digital Banks: An Integrated Framework",
+  "abstract": "Digital banks now rely on machine learning to decide, in milliseconds, which payments to block and which customers to challenge. These models can outperform rules engines, but they bring risks that traditional fraud controls were never built to govern: drift, opaque decisions, biased friction, and silent failure when fraud patterns change. This paper asks how a digital bank can govern those risks without slowing detection. It maps five public reference points (the NIST AI Risk Management Framework, ISO/IEC 42001, the EU AI Act, US model risk guidance, and FATF guidance on new technologies) onto the fraud-detection lifecycle, and proposes an integrated control matrix organized around the three lines of defense. The paper notes a regulatory gap that matters for practitioners: the EU AI Act lists credit scoring as high-risk but expressly excludes AI used to detect financial fraud, which leaves fraud models to be governed largely by internal standards. The contribution is practical. It gives risk, compliance, and fraud leaders in emerging-market banks, Egypt among them, a control set they can test against their own model inventory.",
+  "link": "https://www.ssrn.com/abstract=7825201",
+  "score": 3,
+  "why": "AI risk framework, no empirical finance implementation.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.41262",
+  "source": "arXiv",
+  "title": "Thermodynamics of Asset Allocation",
+  "abstract": "Going beyond conventional mean variance optimization, we develop a thermodynamically motivated framework for portfolio allocation. Portfolio free energy incorporates two distinct temperatures: an allocation temperature, linked to economic policy uncertainty, controls diversification; a return temperature, linked to financial stress, governs the penalty on higher moments of returns. Together, they allow allocations to respond separately to forecast uncertainty and fat-tailed return risk, with applications including the Wealth Allocation Framework.",
+  "link": "https://arxiv.org/abs/2612.41262",
+  "score": 3,
+  "why": "Thermodynamic portfolio theory, no data or code.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7825198",
+  "source": "SSRN",
+  "title": "AI Governance and Risk Management A Proportionate Approach for UK Non-Systemic Banks",
+  "abstract": "Artificial intelligence (AI) is entering UK banks mainly through vendor products, features embedded in everyday software and third-party services, rather than through models built in-house. At the same time, AI-enabled cyber attacks and fraud increase banks' exposure whether or not they use AI themselves. This paper examines what these developments mean for the governance and risk management of UK non-systemic banks. It reviews the UK's technology-neutral regulatory approach, the PRA's model risk expectations (SS1/23 and SS3/18), the November 2026 joint PRA, FCA and Bank of England consultation on cyber risk and resilience management and its accompanying AI effective practices, and the Financial Stability Board's October 2026 sound practices for responsible AI adoption. The paper argues that AI is best treated as a cross-cutting driver of existing risk types rather than as a standalone risk, and traces how AI-related events can transmit through operational, conduct, credit, market, liquidity and strategic risk into the ICAAP, the ILAAP and recovery planning. It proposes a proportionate framework built on four principles (integration, proportionality, a prudential perspective and verifiable control), a three-tier classification of AI use cases, an illustrative AI risk appetite statement and a staged implementation approach. It concludes with questions that boards can use to test whether their existing arrangements remain adequate.",
+  "link": "https://www.ssrn.com/abstract=7825198",
+  "score": 2,
+  "why": "Governance position paper, no method or data.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.40434",
+  "source": "arXiv",
+  "title": "The Price of Being Right: A Quantitative Theory of the Limits of Market Efficiency",
+  "abstract": "If prices cannot be fully informative when information is costly, how inefficient must they be? This monograph establishes conditional equilibrium lower bounds across stated classes of economies, casting remaining inefficiency as a budget paid to information, trading capacity, and verification. Four laws quantify this budget. (I) In price-taking economies under the instrumental-value hypothesis (IV), aggregate risk tolerance times the squared Sharpe ratio of the price error is at least twice information expenditure; IV is derived from preferences where possible, its failures are documented, the sharp finite-state log-utility constant is proved under public-covariance normalization, and optimality holds by a verification theorem. (II) Free information still leaves a positive error floor when a moving fundamental is observed through finite-capacity channels. (III) With Gaussian values, observable entry in the monopoly window, and affine Markov continuation play, every pure-strategy Nash and sequential SPE has one strategic insider, leaving 1/3 of prior variance unresolved at an exponential announcement date in the continuous-trading limit; outside Gaussianity this ratio is at least 1/3 with equality only for the normal law. (IV) With stationary Gaussian trading and fixed charges, price discovery ends discontinuously at a maximal sustainable charge. Committed capacity gives a 2k floor; on-demand capacity alters this floor, breaks linear-in-charge bounds via randomized decoy profiles, and leaves the uniform equilibrium floor open. Extensions cover a joint budget theorem (proving no round trips for N >= 2 on a moving fundamental), nonlinear and non-Gaussian strategic laws, dynamic capacity, jumps, identification, and an empirical protocol. Algebraic and finite-state cores are checked in Lean 4; selected bounds use outward-rounded interval arithmetic.",
+  "link": "https://arxiv.org/abs/2612.40434",
+  "score": 2,
+  "why": "Pure market efficiency theory, no data.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.40648",
+  "source": "arXiv",
+  "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth",
+  "abstract": "System-level AI agents shipped on mainstream smartphones in 2026. These agents read the screen, inspect notifications, access the clipboard, and inject touch and text input across apps. Unlike standalone chatbots, they wire probabilistic language and vision-language models directly to privileged OS actuators on devices that hold personal messages, authentication codes, and financial accounts. We evaluate mainstream commercial deployments, including Huawei Celia (Xiaoyi), Doubao Phone Assistant, Step Amoo, Apple Siri AI, Google Gemini Screen Automation and other mainstream products, through reverse engineering and device testing. Prompt injection is only one piece of a wider systems problem. Exposed local components, unauthenticated inter-process communication (IPC), plaintext shadow logs, UI race windows (GUI-TOCTOU), and broken multi-tenant cloud isolation all create practical attack paths. When an attacker hijacks the natural-language control loop, the agent executes privileged cross-app actions on their behalf (Remote AI Execution, or RAIE) instead of chaining multiple bugs to achieve code exploit. We abstract a reference architecture with four trust boundaries (B1-B4) and five security objectives (T1-T5), organize seven attack scenarios from our evaluations, prior studies, and architectural analysis, and distill seven engineering defenses spanning least-privilege authorization, randomized provenance delimiters, hardware isolation, and anonymous cloud metering.",
+  "link": "https://arxiv.org/abs/2612.40648",
+  "score": 2,
+  "why": "Mobile agent security, not financial work.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.40402",
+  "source": "arXiv",
+  "title": "TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report",
+  "abstract": "Ransomware and credential-stealing malware leave their most useful evidence in RAM: injected code, the ciphers they load, live keys and session tokens. Existing tools each answer one part of the question, and large language models (LLMs) that could write the incident report are both prone to unsupported claims and exposed to prompt injection through the evidence itself. We present TriageGuard, a pipeline that takes a Windows or Linux memory image, extracts processes and injected code with Volatility 3, identifies ciphers with a Dempster-Shafer confidence, tests every RSA key against NIST SP 800-57, recovers live AES, ChaCha20 and RSA private keys, decodes tokens, and fuses the evidence into a risk score whose every input is cited. An LLM writes the report from the numbered findings only; four defences (sanitising, spotlighting, a citation check and a rule-based cross-check) gate what reaches the reader. On 14 public and self-built images the pipeline separates a clean baseline (risk 28) from compromised hosts (60 to 97), rebuilds four RSA-2048 private keys from a WannaCry image, and passes all 12 ground-truth checks on a VM with planted keys. A benchmark of 50 processes identifies the cipher in use 45/45 times. Against 15 injection attacks, including adaptive ones, 2/90 succeed undefended and 0/90 defended, and none reaches a reader unflagged. All 14 LLM reports pass validation with 90 to 100% of claims cited and the stated risk equal to the computed one.",
+  "link": "https://arxiv.org/abs/2612.40402",
+  "score": 1,
+  "why": "Malware memory forensics, off-topic for finance",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.40448",
+  "source": "arXiv",
+  "title": "The Impact of the MIT + NO CLAUDE License",
+  "abstract": "Can a software license that singles out one AI provider change what enterprises buy? We examine the MIT + NO CLAUDE License (MITNC-1.0) against standard MIT, public procurement and governance documents, nine earlier restrictive licenses, Anthropic's commercial terms, statutes and court decisions, and the routes through which Claude is offered. The license withholds a grant from a named provider without stopping independent customers from choosing Claude for their own purposes, but it names Claude Code, and whether buyers read that exclusion narrowly or broadly decides how far categorical treatment can reach. Our central argument is that the effect on Claude's enterprise customers depends on scale. While few of the components a firm relies on carry the license, buyers can replace a component, obtain an exception or approve a bounded use, and the effect on Claude is likely limited. If the license is widely adopted, or standardized into scanner rules and internal policies, the same constraints recur across development and research portfolios; beyond a threshold, routing work away from Claude or leaving it becomes cheaper, and the impact on Claude could be major. A cost model links adoption and categorical treatment to these thresholds. In a snapshot four days after release, adoption was concentrated in small and relicensed projects, and registry packages declaring the license had at most a few thousand weekly downloads where data were available. Because foundation and distribution rules limit adoption by core infrastructure, we hypothesize that a major impact would come through standardization before adoption, and name signposts to test this. Procurement rules apply to the label regardless of jurisdiction, while the legal weight of the training channel varies. We specify studies to test each channel and extend the model to a hypothetical version that also names OpenAI.",
+  "link": "https://arxiv.org/abs/2612.40448",
+  "score": 1,
+  "why": "Software license, not finance or LLMs.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ }
+]
