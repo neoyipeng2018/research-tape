@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-27",
+ "scanned": 9,
+ "lanes": [
+  "SSRN"
+ ],
+ "items": [
+  {
+   "key": "10.2139/ssrn.7825938",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7825938",
+   "title": "Inference for Heavy-Tailed Transfer Entropy and Machine Learning Volatility Forecasts",
+   "claim": "No machine learner beats the heterogeneous autoregression for eight daily volatility forecasts out of sample."
+  },
+  {
+   "key": "10.2139/ssrn.7825304",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7825304",
+   "title": "When Labels Are Scarce: Synthetic Supervision for Financial Text Analysis",
+   "claim": "Synthetic sentiment measures correlate with human benchmarks and predict three-day abnormal returns across earnings calls."
+  }
+ ]
+}

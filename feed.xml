@@ -6,6 +6,20 @@
   <description>A daily AI-in-finance research tape: arXiv and SSRN, six items or fewer.</description>
   <language>en</language>
   <item>
+    <title>Inference for Heavy-Tailed Transfer Entropy and Machine Learning Volatility Forecasts</title>
+    <link>https://www.ssrn.com/abstract=7825938</link>
+    <description>No machine learner beats the heterogeneous autoregression for eight daily volatility forecasts out of sample.</description>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7825938</guid>
+  </item>
+  <item>
+    <title>When Labels Are Scarce: Synthetic Supervision for Financial Text Analysis</title>
+    <link>https://www.ssrn.com/abstract=7825304</link>
+    <description>Synthetic sentiment measures correlate with human benchmarks and predict three-day abnormal returns across earnings calls.</description>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7825304</guid>
+  </item>
+  <item>
     <title>How Predictable are Hedge Fund Trades? Habit versus Selection in 13F Filings</title>
     <link>https://www.ssrn.com/abstract=7823458</link>
     <description>Gradient boosting beats hedge fund habit baselines only for funds lacking a dominant trading direction.</description>
@@ -746,20 +760,6 @@
     <description>An ensemble of logistic regression and gradient boosting achieved 0.815 out-of-time AUC, beating logistic regression alone.</description>
     <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7728660</guid>
-  </item>
-  <item>
-    <title>The Information Content of News Embeddings</title>
-    <link>https://arxiv.org/abs/2611.33458</link>
-    <description>Historical average returns by news event category outperform news embedding forecasts at short horizons.</description>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.33458</guid>
-  </item>
-  <item>
-    <title>Repricing by Replacement: Pricing Closed Language Models Against a Free Alternative</title>
-    <link>https://www.ssrn.com/abstract=7749822</link>
-    <description>Closed language models cost four times as much per task as equally capable open-weight models.</description>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7749822</guid>
   </item>
 </channel>
 </rss>
