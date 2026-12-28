@@ -747,19 +747,5 @@
     <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2611.35631</guid>
   </item>
-  <item>
-    <title>From Prediction to Decision: Decision-Focused Fine-Tuning of Autoregressive Tabular Transformers for Cost-Sensitive Financial Events</title>
-    <link>https://arxiv.org/abs/2611.34858</link>
-    <description>The abstract proposes decision-focused fine-tuning but omits whether it outperforms post-hoc thresholding.</description>
-    <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.34858</guid>
-  </item>
-  <item>
-    <title>Validating Mortgage Default Models Through a Regime Change: Evidence from 10.8 Million Freddie Mac Loans, 2020 to 2026</title>
-    <link>https://www.ssrn.com/abstract=7728660</link>
-    <description>An ensemble of logistic regression and gradient boosting achieved 0.815 out-of-time AUC, beating logistic regression alone.</description>
-    <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7728660</guid>
-  </item>
 </channel>
 </rss>
