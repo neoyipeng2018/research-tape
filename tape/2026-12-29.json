@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-29",
+ "scanned": 28,
+ "lanes": [
+  "arXiv",
+  "SSRN"
+ ],
+ "items": [
+  {
+   "key": "2612.42080",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.42080",
+   "title": "AlphaCheck: What Standard Evaluations Miss in LLM-Based Alpha Mining",
+   "claim": "After fifteen model calls, LLM alpha-search frameworks show no consistent gain over a naive loop."
+  },
+  {
+   "key": "2612.42444",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.42444",
+   "title": "When Backtests Lie: Execution Assumptions in Learned Market Making",
+   "claim": "With corrected queue-fill simulation, no passive ES strategy shows positive gross edge even at 0.1 ms latency."
+  },
+  {
+   "key": "10.2139/ssrn.7829711",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7829711",
+   "title": "Agent Labels versus Strategy Instructions in a Multi-Agent LLM System: Pre-Registered Replicate-Controlled and Common-Input Evidence from Equity Trading",
+   "claim": "Specialised prompts increased worker differentiation, but pool differentiation changed negligibly and insignificantly."
+  },
+  {
+   "key": "10.2139/ssrn.7829718",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7829718",
+   "title": "Auditing Directional Forecasts in a Financial LLM Agent: Evidence from Three Markets and a Protocol for Testing Outcome Memory",
+   "claim": "Recorded LLM forecast accuracy cannot isolate the model’s contribution from report timing and reference choice."
+  },
+  {
+   "key": "2612.41768",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.41768",
+   "title": "State-Conditional Trading Behavior Across Onchain Execution Identities",
+   "claim": "Address-specific responses to market state improve onchain swap forecasts, but a simple past-trading rule captures most of that gain."
+  },
+  {
+   "key": "2612.41993",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.41993",
+   "title": "From Metals to Chips to Compute: Preregistered Tail Forecasts and Shock Cascades with a Topology-Conditioned Generative Model",
+   "claim": "PHINN-2 shows no significant tail-forecast edge over classical volatility models, and its topology component is unsupported."
+  }
+ ]
+}

@@ -6,6 +6,48 @@
   <description>A daily AI-in-finance research tape: arXiv and SSRN, six items or fewer.</description>
   <language>en</language>
   <item>
+    <title>AlphaCheck: What Standard Evaluations Miss in LLM-Based Alpha Mining</title>
+    <link>https://arxiv.org/abs/2612.42080</link>
+    <description>After fifteen model calls, LLM alpha-search frameworks show no consistent gain over a naive loop.</description>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.42080</guid>
+  </item>
+  <item>
+    <title>When Backtests Lie: Execution Assumptions in Learned Market Making</title>
+    <link>https://arxiv.org/abs/2612.42444</link>
+    <description>With corrected queue-fill simulation, no passive ES strategy shows positive gross edge even at 0.1 ms latency.</description>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.42444</guid>
+  </item>
+  <item>
+    <title>Agent Labels versus Strategy Instructions in a Multi-Agent LLM System: Pre-Registered Replicate-Controlled and Common-Input Evidence from Equity Trading</title>
+    <link>https://www.ssrn.com/abstract=7829711</link>
+    <description>Specialised prompts increased worker differentiation, but pool differentiation changed negligibly and insignificantly.</description>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7829711</guid>
+  </item>
+  <item>
+    <title>Auditing Directional Forecasts in a Financial LLM Agent: Evidence from Three Markets and a Protocol for Testing Outcome Memory</title>
+    <link>https://www.ssrn.com/abstract=7829718</link>
+    <description>Recorded LLM forecast accuracy cannot isolate the model’s contribution from report timing and reference choice.</description>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7829718</guid>
+  </item>
+  <item>
+    <title>State-Conditional Trading Behavior Across Onchain Execution Identities</title>
+    <link>https://arxiv.org/abs/2612.41768</link>
+    <description>Address-specific responses to market state improve onchain swap forecasts, but a simple past-trading rule captures most of that gain.</description>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.41768</guid>
+  </item>
+  <item>
+    <title>From Metals to Chips to Compute: Preregistered Tail Forecasts and Shock Cascades with a Topology-Conditioned Generative Model</title>
+    <link>https://arxiv.org/abs/2612.41993</link>
+    <description>PHINN-2 shows no significant tail-forecast edge over classical volatility models, and its topology component is unsupported.</description>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.41993</guid>
+  </item>
+  <item>
     <title>Inference for Heavy-Tailed Transfer Entropy and Machine Learning Volatility Forecasts</title>
     <link>https://www.ssrn.com/abstract=7825938</link>
     <description>No machine learner beats the heterogeneous autoregression for eight daily volatility forecasts out of sample.</description>

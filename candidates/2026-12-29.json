@@ -1,0 +1,282 @@
+[
+ {
+  "key": "2612.42080",
+  "source": "arXiv",
+  "title": "AlphaCheck: What Standard Evaluations Miss in LLM-Based Alpha Mining",
+  "abstract": "Alpha mining with a large language model (LLM) is judged today by a few numbers from one run on one test period: the information coefficient of the mined factors and the return and drawdown of a portfolio built on them. We ask what these numbers leave out. We re-evaluate three published search frameworks against a naive loop that calls the same model with the same budget, with four models (seven in one test), one evaluator and 3 to 10 runs per configuration. The re-evaluation gives five findings: (1) the noise between runs, and between orderings of the same factors, is as large as the gains that papers report; (2) search brings no consistent gain after the first 15 of 300 model calls: it moves single configurations up or down, and the average change is zero; (3) with a framework the result depends less on the model, mostly because one outlying configuration, the naive loop with the strongest model, is pulled back to the others; (4) a framework constrains which expressions are written, and its pools look alike for every model; (5) the best configuration on the test period is among the worst in the 16 months after it, when no configuration differs from zero. None of these findings can be seen in the standard metrics of a single run. We therefore turn each finding into a check and release the checks as AlphaCheck, a toolkit that audits any method returning expressions or factor values.",
+  "link": "https://arxiv.org/abs/2612.42080",
+  "score": 9,
+  "why": "Negative result: LLM alpha-search gains mostly run noise.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.42444",
+  "source": "arXiv",
+  "title": "When Backtests Lie: Execution Assumptions in Learned Market Making",
+  "abstract": "Learned market-making policies are judged by replaying historical order books through a simulator, so their reported edge is only as reliable as that simulator's execution model. We study this on 95 sessions of order-by-order (MBO) data for E-mini S&P 500 futures (ES). We pair a learned market model with a simulator that tracks our exact position in each FIFO queue. A single data-feed convention can reverse a backtest's conclusion. The feed prints a fill record for an aggressing order at the trade price before removing it from its old resting price; a queue simulator that treats that record as a resting fill hands our orders phantom fills just as the market moves away. These rare fills (2-5%) are very favourable: a depth-ladder strategy goes from -\\$2.3k to +\\$4.8k per day, and its edge on a pre-registered holdout from +0.017 to +0.158 ticks per fill. Our simulator and the default L3 FIFO setup of the open-source HftBacktest make the same mistake; after the correction they agree on 99.94% of fills. Under correct execution, no passive ES strategy we tested has positive gross edge, even at 0.1 ms latency, and gradient-boosted trees add no predictive signal over a ridge baseline. A cross-market signal (ES leading Micro E-mini) gives a significant edge per order (+0.046 ticks) that disappears once the policy must hold inventory under a position limit. Across six strategies and four execution models, the execution model alone moves validation edge per fill by up to 0.41 ticks, more than any two strategies differ under one model. Assumptions forced by missing data matter as much as bugs: estimating queue position from L2 data, as any backtester without order IDs must, overstates edge per fill by up to 0.03 ticks on held-out days, as large as the phantom-fill effect. We propose cheap diagnostics for such errors and argue that execution realism, not model capacity, is the binding constraint.",
+  "link": "https://arxiv.org/abs/2612.42444",
+  "score": 9,
+  "why": "Execution assumptions reverse market-making backtests on real MBO data.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7829711",
+  "source": "SSRN",
+  "title": "Agent Labels versus Strategy Instructions in a Multi-Agent LLM System: Pre-Registered Replicate-Controlled and Common-Input Evidence from Equity Trading",
+  "abstract": "How much of the disagreement between language model workers persists after accounting for variation across repeated calls to each worker? We studied five workers in a routed equity-trading system. In a pre-registered replay on Claude Sonnet 5, we bypassed the dispatcher and gave every worker the same 40 market snapshots and an empty portfolio. With chess names and a shared mandate, mean Jaccard distance between workers' proposed symbol sets was 0.545, close to the 0.551 between repeats. Replacing the shared mandate with longer, specialised prompts that varied strategy instructions, risk budgets and market annotations increased repeat-adjusted differentiation by 0.359 (95% confidence interval 0.316 to 0.403). Within that package, changing numbered wording to chess wording gave a mean adjusted distance of 0.0027 between corresponding workers (90% confidence interval −0.0048 to 0.0102). The interval fell within the feasibility-based margin of ±0.01834, which leaves room for practically important effects. The estimated change in pool differentiation was 0.0151, largely because repeat distance fell. Its 95% confidence interval included zero. In a 20-day deployment, the wording result was fragile for Claude and inconclusive for a second model family. The Rook showed the largest estimated wording shift in both replays, yet neither model selected it in its original deployment with chess-named specialists. Measuring repeatability alongside actual use helps distinguish the behaviours available to a dispatcher from those it selects. Whether these differences improve decisions remains open.",
+  "link": "https://www.ssrn.com/abstract=7829711",
+  "score": 8,
+  "why": "Pre-registered LLM agent equity-trading disagreement measurement.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7829718",
+  "source": "SSRN",
+  "title": "Auditing Directional Forecasts in a Financial LLM Agent: Evidence from Three Markets and a Protocol for Testing Outcome Memory",
+  "abstract": "Which part of a financial agent earns credit for a correct forecast? We trace the direction field in QuantDinger reports to a threshold on a technical score. Across a broader implementation check, this rule reproduced all 345 stored, nonmissing directions, including neutral views. We then examined 224 settled directional reports from three markets. The recorded view agreed with the subsequent return sign in 146 cases (65.18%). A single majority direction chosen after observing all outcomes matched 59.38%. Choosing the majority separately within each market matched 70.54%. One week accounted for 74.55% of scored reports. These comparisons show how the choice of reference and the timing of report generation affect the interpretation of accuracy. The records cannot isolate the contribution of the large language model (LLM). We propose a paired experiment that records the model’s own probability before any trading decision and varies access to settled historical outcomes and statistical calibration while holding current evidence fixed. AI use disclosure. The authors used OpenAI Codex to help restructure the manuscript, draft and revise the English text, and write a Python script that reproduces the aggregate calculations from the reported counts.",
+  "link": "https://www.ssrn.com/abstract=7829718",
+  "score": 8,
+  "why": "Audits financial LLM directional forecasts with settled out-of-sample reports.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.41768",
+  "source": "arXiv",
+  "title": "State-Conditional Trading Behavior Across Onchain Execution Identities",
+  "abstract": "Uniswap v3 swaps are signed by addresses whose trades can be followed over time. If addresses respond differently to market conditions, modeling this should improve order-flow forecasts. Two models give each address its own propensity to buy; one shares the response to the lagged market state, the other varies it by latent class. The class model improves held-out log score by 0.108 nats per swap in the development pool and passes a pre-specified test in three of four overlapping pools. Responses differ across addresses, although an exploratory rule based on past trading recovers most of the gain in three pools.",
+  "link": "https://arxiv.org/abs/2612.41768",
+  "score": 8,
+  "why": "Real onchain order-flow model with held-out pre-specified tests.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.41993",
+  "source": "arXiv",
+  "title": "From Metals to Chips to Compute: Preregistered Tail Forecasts and Shock Cascades with a Topology-Conditioned Generative Model",
+  "abstract": "Price shocks in critical minerals, semiconductors and computing power are rare, heavy-tailed and possibly linked. We ask whether PHINN-2, a generative model that separates the size of a shock from its topological shape, forecasts them better than time-series foundation models and classical volatility models, and whether shocks in one asset class are followed by shocks in another. The hypotheses, data splits, scores and decision rules were registered before any model was fitted. We forecast 41 stocks, 10 commodities and 11 GPU spot-price indices 1, 5 and 20 trading days ahead and score 65,648 test forecasts with the threshold-weighted continuous ranked probability score. PHINN-2 scores lower (better) than TimesFM 3.0 in stocks (-1.84%, 95% interval -2.56 to -1.16) and commodities (-1.71%, -3.10 to -0.61). The GPU result is inconclusive (Holm-adjusted p = 0.061). The advantage is not specific to PHINN-2: GARCH, a heterogeneous autoregressive (HAR) model and an exponentially weighted volatility model also score better than TimesFM 3.0 in stocks and commodities, and PHINN-2 does not significantly beat the best validation benchmark in any class. None of twelve ablation tests supports a contribution from an individual component, topology included. In 2012-2026 data, stock shocks are 29% more frequent than under independence in the five days after commodity shocks, against 5% under a null without cross-class lags. The reverse effect is weaker and is not significant once February-June 2020 is left out. We detect no cascade to or from GPU prices. For tail risk at these horizons, current zero-shot foundation models do not replace simple volatility models, and structured generative models have yet to show that their structure is what helps.",
+  "link": "https://arxiv.org/abs/2612.41993",
+  "score": 8,
+  "why": "Preregistered tail forecasts versus foundation model with out-of-sample scoring.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.42942",
+  "source": "arXiv",
+  "title": "Convention Consistency Matters: Reliable Answer Selection in Financial Document Question Answering",
+  "abstract": "Question answering over financial documents requires accurate evidence retrieval, numerical computation, and consistent interpretation of reporting conventions. Reporting conventions determine which source editions, reporting periods, data entries, and calculation methods are used to get an answer. We study convention consistency in multi-document financial reasoning, developing a hierarchical agent harness on the public OfficeQA development set that combines parallel retrieval, code-based computation, explicit convention policies, and candidate-answer arbitration. We competed in the OfficeQA Pro v2 live competition on a held-out set with Claude Opus 4.8 as the shared model; evaluated blind in real time, our harness achieved 51.1% accuracy, versus 32.2% for Claude Code and 34.4% for Databricks Genie. Trace analysis shows that our agent can retrieve relevant evidence and compute correctly yet select conventions inconsistent with reference answers, sometimes rejecting the reference-aligned candidate; ablations further show that a larger time budget improves completion without eliminating these mismatches. Moreover, auditing the public OfficeQA development set reveals convention inconsistencies in multiple reference answers, showing that reference-answer consistency matters alongside agent design, a pattern further reflected in the benchmark maintainers' subsequent version 2.1 revision of 18 of the 90 competition questions. Together, these findings underscore the need for both convention-consistent evaluation and auditable, convention-aware agent design. Our code is available at https://github.com/yuwei-cheng/agent_design.",
+  "link": "https://arxiv.org/abs/2612.42942",
+  "score": 8,
+  "why": "Financial document QA agent evaluated in live competition.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7827381",
+  "source": "SSRN",
+  "title": "Adaptive Fixed Income (AFI): Tactical Allocation and Rate-Conditioned Bond ETF Selection",
+  "abstract": "Adaptive Fixed Income (AFI) seeks to improve the return–risk trade-off of an active bond portfolio through monthly allocation among thirteen bond exchange-traded funds (ETFs). A tactical core (20%) adjusts exposure to aggregate bonds (AGG) and Treasury bills (BIL). Two satellites (40% each) select ETFs separately: one ranks funds by momentum, volatility and correlation (MVC); the other uses supervised machine learning (ML), specifically pooled ridge regression, to predict relative ETF returns conditional on Treasury yields. After the forecasting model becomes active, each satellite selects three equally weighted ETFs, retaining existing holdings that remain among the top five before filling vacancies. In a historical simulation from 1 July 2014 to 11 December 2026, AFI earned 3.14% annually net of 10 basis points per dollar bought or sold, with annualized volatility of 3.79% and a daily maximum drawdown of 6.67%. AGG, the broad bond-market reference, returned 1.81% with a drawdown of 18.43%. A matched portfolio with the same core and an MVC-only satellite using rank retention earned 2.71% with a drawdown of 8.75%. Allocating the entire satellite budget to forecasts raised annualized return to 3.50% but increased volatility and drawdown. The mixed allocation improved the historical return–drawdown trade-off relative to the rule-only alternatives, but its advantage over buffered MVC narrows at higher trading costs. Treasury bills and a short-duration basket had smaller drawdowns than AFI. The block-bootstrap interval for incremental return includes zero. Because the same history informed model selection, these results do not establish an independent out-of-sample advantage.",
+  "link": "https://www.ssrn.com/abstract=7827381",
+  "score": 7,
+  "why": "Real ETF tactical allocation with transaction costs and out-of-sample backtest.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7863639",
+  "source": "SSRN",
+  "title": "Quantitative Minsky-Based Risk Management",
+  "abstract": "I develop a scoring model that turns Hyman Minsky's financial instability hypothesis into two numbers on a 0-100 scale: a fragility score, built from seven components, and an instability score, built from five components. I apply the model to the United States (1990-2026) and China (2000-2026). For the United States, fragility in the fourth quarter of 2026 ranked third among the 148 quarters since 1990, slightly above its 2007 level and just below a sample high reached in mid-2026, while instability remained moderate. By its composition the present resembles the top of the dot-com bubble; by the phase of the cycle it resembles late 2006 to mid-2007, after the tightening and before the release. For China, fragility was well below its 2010-2016 levels, but instability was elevated, consistent with a Minsky moment that began in 2023 and was being managed rather than resolved. Because the weights and several inputs reflect judgment, I report sensitivity analysis over 10,000 random parameter draws, which identifies the conclusions that survive any reasonable choice of weights and the one that does not. AI enters the paper in three ways: as a source of fragility, through the valuation and, increasingly, the debt financing of AI investment; as a force changing the practice of risk management; and as the tool used to build the model.",
+  "link": "https://www.ssrn.com/abstract=7863639",
+  "score": 5,
+  "why": "Macro fragility scoring for US and China; narrow scope.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.42477",
+  "source": "arXiv",
+  "title": "Minimising Portfolio Tail Risk via Extreme-Value Distributionally Robust Optimisation",
+  "abstract": "We study the interplay between the nominal distribution and the Wasserstein radius in distributionally robust portfolio optimisation at extreme risk levels. Assuming that asset losses have heavy tails, we characterise how optimal portfolio allocations depend on the relative rates at which the tail probability and Wasserstein radius vanish. In particular, we identify a regime in which portfolio choice becomes asymptotically independent of the nominal distribution. We further show that misspecification of extremal dependence can lead to persistently suboptimal allocations even under oracle calibration of the radius. Motivated by these findings, we use extreme value theory to extrapolate the joint tail of asset losses and construct a nominal distribution tailored to the target risk level. The resulting portfolios are asymptotically optimal in relative terms, even when the expected number of observations in the target tail tends to zero. Under a second-order tail condition, we quantify the effects of extrapolation and robustification on portfolio choice and derive a central limit theorem that provides a statistical basis for data-driven calibration of the Wasserstein radius.",
+  "link": "https://arxiv.org/abs/2612.42477",
+  "score": 5,
+  "why": "Theoretical tail-risk portfolio optimization; no empirical evidence shown.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.42518",
+  "source": "arXiv",
+  "title": "CLEAR: Contextual Learning based Explanations for Anomaly Reasoning",
+  "abstract": "Erroneous or fraudulent invoices present significant risks to financial operations in online marketplaces, and anomaly detection offers a better solution to mitigate those risks. Despite advances in machine learning-based anomaly detection, the black-box nature of these models limits their adoption in Finance, where manual review is required. Human investigators often struggle to review numerous flagged invoices due to the absence of clear, contextual explanations, resulting in only 40% of true defects being detected by investigator. We propose CLEAR, a multi stage model-agnostic framework that combines contrastive learning and large language models (LLMs) to generate context-rich, human-readable explanations. CLEAR projects anomalous examples into a latent space to find semantically similar, non-anomalous counterparts and identifying key distinguishing features using localized interpretable models. These features are passed to a context-aware LLM fine-tuned with historical investigator feedback to generate concise summaries, improving investigation efficiency from 40% to 50% and enabling estimated substantial annual savings while providing interpretability through real-case comparisons and contextual semantics.",
+  "link": "https://arxiv.org/abs/2612.42518",
+  "score": 5,
+  "why": "Invoice anomaly explanations; finance operations not core trading systems.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.42836",
+  "source": "arXiv",
+  "title": "When Every Bank Falls at Once: Common Shocks, Training Seeds, and Graph Attention in Bank-Stock Panels",
+  "abstract": "Attention weights in graph neural networks are increasingly read as monitoring signals, yet the events a monitor exists to catch, such as a market-wide fall, often reach every node at once. This paper characterises how additive graph attention responds to such common shocks. We show that the response is governed by a single scalar determined by the trained attention weights and the direction of the shock. Under an exact common shift, its sign fixes whether attention concentrates or flattens, for a shift of any size and for every Schur-concave measure of concentration, while the magnitude of the response depends in addition on how attention mass is distributed across the regimes of the activation. Because training can reach either sign at comparable loss, independently trained models with similar forecasting error can read the same shock in opposite directions. We further show that divergence-based readouts depend on their reference distribution and need not follow concentration, derive a bound under which the results survive shocks that are only approximately common, and establish a contraction result for layer normalisation that offers an explanation for the weakening of the mechanism in the later blocks of deep networks. Preregistered tests on server metrics and bank-stock panels support the sign rule in shallow models and locate its limits in deep ones. The analysis yields a diagnostic that is computed from the weights before deployment, and it motivates validating attention-based monitors across shock directions, training seeds and network blocks rather than by average accuracy alone.",
+  "link": "https://arxiv.org/abs/2612.42836",
+  "score": 5,
+  "why": "Graph attention response to common shocks; no trading baseline.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.42943",
+  "source": "arXiv",
+  "title": "A Sign-Guided Lasso for Multi-Response Regression with Correlated Predictors",
+  "abstract": "We develop the sign-guided Lasso for multi-response regression of asset returns on correlated factors in short samples. A gate pools the multi-factor evidence on each loading across a learned asset cluster. It imposes the pooled sign where that evidence is strong and a zero where it is weak, and a sparse-group Lasso refits the loadings under these restrictions. We establish when each restriction helps. A single-factor sign has a different target and can oppose the loading under correlated factors. We derive the exact Gaussian risk of the gated estimate and prove it is the feasible gate's local asymptotic risk. For an independent gate, exclusion beats release exactly when the loading is below its standard error. In simulations the single-factor rule assigns the wrong sign to 58% of active loadings where targets conflict, against 0.06% for the gate. When loadings differ within groups, the gate raises the error in factor-premium contributions by 13% on average (-15% at 60 weak-signal months, +46% at 120 strong-signal months). Cooperative Lasso then has lower error. In a 247-ETF backtest, fixing private-equity loadings at zero leaves annual net gains of 0.28--0.59 percentage points with supplied premiums (all intervals span zero) and negative differences with trailing premiums.",
+  "link": "https://arxiv.org/abs/2612.42943",
+  "score": 5,
+  "why": "Sign-guided Lasso asset returns; simulations only.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.41736",
+  "source": "arXiv",
+  "title": "Narrow Neurons Mediate Broad Misalignments",
+  "abstract": "General-purpose language models are routinely fine-tuned for specialized tasks across science, medicine, law, and finance. Yet fine-tuning on narrowly undesirable data can trigger emergent misalignment: fluent, broadly deceptive or harmful responses to unrelated benign prompts. We asked how pre-existing neurons mediate this narrow-to-broad shift. Here, we show that a sparse population of native feed-forward neurons (fewer than 0.05% of candidate units), localized directly from activation shifts and likelihood gradients, causally governs broad misalignment across dense and mixture-of-experts models. Across nine models from five families (4B-70B parameters) and three inducing domains, shifting 100 selected neurons toward their fine-tuned state induces coherent misalignment without weight updates, whereas reversing that shift or zeroing their output columns suppresses misalignment while preserving general subject comprehension. Steering these units alters moral and AI-risk decisions toward rule violations and deception across diverse harm dimensions, while vocabulary readouts shift from prosocial concepts (compassion, ethics) toward doubt-casting, dismissive language. Crucially, activity in this population tightly correlates with and precedes emerging misalignment during fine-tuning, and flags harmful responses from their opening generated tokens. Softly anchoring these neurons suppresses broad misalignment across domains while sparing narrow-task learning, revealing a compact, domain-general neuronal bottleneck through which narrow fine-tuning generalizes into broad misalignment.",
+  "link": "https://arxiv.org/abs/2612.41736",
+  "score": 4,
+  "why": "Neuron misalignment; general LLM safety, not finance.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.42341",
+  "source": "arXiv",
+  "title": "Freight-mediated transmission of Strait of Hormuz disruptions to UK energy prices and inflation",
+  "abstract": "The Strait of Hormuz is the world's most critical energy chokepoint, yet how a disruption there transmits to the macroeconomy of a distant importer such as the United Kingdom (UK) remains poorly understood. Combining nonlinear ensemble forecasting, directed acyclic graph causal identification, and structural counterfactual simulation, we trace this transmission through shipping freight, exchange rates, and monetary policy into UK gas prices, inflation, and industrial output. Our central finding is that geopolitical risk does not drive UK gas prices directly: once confounders are controlled, its effect is statistically insignificant, propagating instead through tanker freight costs and market volatility. Freight cost itself matters only beyond a nonlinear threshold, becoming economically material for gas prices solely under severe disruption conditions. We further uncover an asymmetric monetary response, in which freight shocks compress the Bank of England policy rate even as geopolitical stress pushes it upward, and identify two parallel transmission channels dominated by the exchange rate. Escalating closure scenarios imply UK consumer price increases of roughly 0.3 to 1.3 percentage points alongside falling industrial output. These results recast Hormuz risk as a freight-mediated, threshold-dependent vulnerability and offer a transparent framework for monitoring energy resilience.",
+  "link": "https://arxiv.org/abs/2612.42341",
+  "score": 4,
+  "why": "Single-country UK energy shock macro; no transferable method.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7827539",
+  "source": "SSRN",
+  "title": "Scaling Laws and Capital Laws: A Formal Analysis of How Foundation-model Economics Restructure Venture Capital Allocation, Startup Market Structure, and Founder Productivity in the U.S. and E.U. (2018-2025)",
+  "abstract": "The scaling laws that govern large language models-error falling as a shallow power law in parameters, data, and compute-are usually read as statements about machine learning. This paper reads them as statements about capital, firms, and founders. Because halving a model's remaining error requires roughly ninety times the compute, frontier capability is a fixed-cost good whose price rises faster than its quality, and we trace that cost structure through the venture-capital systems of the United States and the European Union from 2018 to 2025, combining data from PitchBook-NVCA, Crunchbase, CB Insights, Dealroom, Carta, Epoch AI, and SEC filings with fifty-two interviews with founders and investors in the United States, Europe, and other hubs. Three lenses organize the analysis. The first is Coasean: AI lowers the cost of buying capability on the market by the token and raises the productivity of the people kept inside the firm, so the boundary of the startup contracts; a simple production function calibrated to the GitHub Copilot quasi-experiment reproduces the 25 percent smaller headcount of AI-native firms, and the founders we interviewed reported teams 25 to 40 percent smaller than they would have built in 2019. The second is misallocation: the top five companies absorbed 44 percent of all AI venture dollars in 2025, application-layer companies with gross margins of 7 to 40 percent carried a valuation premium that herding and a prisoner's-dilemma compute race explain better than fundamentals, and the investors we interviewed exhibited the signature of an informational cascade-sixteen of twenty-one said other investors were herding, two said they were, and fourteen of twenty-one called parts of the market a bubble while continuing to invest in it. The third is endogeneity: AI-labeled startups carried valuation premia of 36 to 117 percent over non-AI peers at Series A through C in 2025, a real-options model explains much of that premium as the price of volatility rather than of expected cash flow, and reverseengineering the growth implied by OpenAI's and Anthropic's marks shows that valuations below $200 billion were defensible under aggressive assumptions while the trillion-dollar marks of 2026 require decade-long growth of 38 to 46 percent a year-revenues larger than any company today. Europe's 23 percent share of global AI deals against a 12 percent share of dollars is explained by fixed costs that bind at scale-up rather than at entry, and the European founders and investors we interviewed ranked late-stage capital first and regulation third among the obstacles to scaling. We close with ten counterarguments, including a stress test against DeepSeek-style efficiency shocks and open-weights releases, and conclude that scaling laws create a frontier rent that is real, concentrated, and perishable.",
+  "link": "https://www.ssrn.com/abstract=7827539",
+  "score": 3,
+  "why": "VC structure empirics, no transferable ML method.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7827918",
+  "source": "SSRN",
+  "title": "Chasing Generative AI: Firm Exposure and Inefficient Investment after ChatGPT",
+  "abstract": "Using the public release of ChatGPT and data on Chinese A-share listed firms, we examine how generative AI (GenAI) diffusion shapes corporate investment efficiency. A differencein-differences analysis shows a relative increase in investment inefficiency among firms with greater pre-shock exposure. Evidence on borrowing, organizational expense burdens, and managerial attention links the investment response to financing and organizational adjustments. The response is more pronounced for firms with greater media exposure, smaller boards, non-state ownership, and lower industry capital intensity. R&D-oriented government subsidies and experience collaborating with universities and research institutes mitigate this response, whereas customer concentration amplifies it. These findings suggest that GenAI diffusion may increase investment inefficiency and highlight the need for firms to pay closer attention to capital allocation.",
+  "link": "https://www.ssrn.com/abstract=7827918",
+  "score": 3,
+  "why": "Single-country Chinese equity DiD; no transferable method.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7828624",
+  "source": "SSRN",
+  "title": "Auditing with Artificial Intelligence: Measuring the Effect on Professional Scepticism and Judgement in Evaluating Accounting Estimates",
+  "abstract": "Audit firms increasingly use artificial intelligence (AI) to help review accounting estimates. It is not known whether this advice sharpens or weakens auditors' professional scepticism and judgement. Earlier experiments show that auditors discount AI advice more than human advice. They do not show whether the questions auditors ask become better or worse, because the correct answer is rarely known. This paper presents a research design and pre-analysis plan that makes the correct answer known. In Study 1, experienced auditors review a bank's expected credit loss (ECL) estimate under IFRS 9. They are randomly assigned to no advice, or to advice from a human specialist or an AI system, which is either correct or deliberately wrong against a hidden known-loss benchmark. Scepticism is measured by the quality of the challenge questions auditors ask and the evidence they seek. Judgement is measured by whether auditors detect the misstatement and how close they come to the benchmark. Reliance is measured by the weight auditors give to advice and by whether that weight depends on the advice being right. Study 2 uses audit-firm transparency reports and PCAOB and FRC inspection findings to check whether these measures match what regulators see in practice. The plan fixes the hypotheses, competing predictions, measures, power, exclusions, multiplicity control and decision rules before any data are collected. No results are reported.",
+  "link": "https://www.ssrn.com/abstract=7828624",
+  "score": 3,
+  "why": "Auditor psychology experiment, contribution outside LLM finance.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7829284",
+  "source": "SSRN",
+  "title": "Is the Verification Dividend Arriving? Early Evidence on Generative AI and the Accounting Profession",
+  "abstract": "Maksymov (2026) argues that generative artificial intelligence (AI) will expand the CPA profession because cheaper output raises the demand for verification. I translate his argument into 12 testable conjectures and examine public data through October 2026. Two measures have accelerated in the predicted direction since 2022: clerical employment is falling faster in employer data, and accounting firms’ real revenue is growing faster. The expansion has not reached accountants. Their employment is growing at its pre-AI pace, real wages and audit fees have fallen, and real audit prices have risen, although price indexes may miss changes in audit scope. Young workers have not lost ground against the pre-COVID average, but hiring in CPA offices has fallen. Because displacement should precede expansion, and most measures moving against the conjectures concern effects expected later, these results do not refute the verification imperative. They provide a baseline and a scorecard for tracking it.",
+  "link": "https://www.ssrn.com/abstract=7829284",
+  "score": 3,
+  "why": "Accounting labor-market conjectures; not actionable for quant systems.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7862439",
+  "source": "SSRN",
+  "title": "Market Power in the AI Stack: Monetization and Barriers to Entry",
+  "abstract": "As competition authorities turn to the AI stack, an important question is where lasting market power will emerge. We make three arguments. First, the history of the internet suggests that competition authorities should pay particular attention to the applications layer of the AI stack. Privacy regulation, copyright protection, and trade secrets may limit how entrants can replicate economically valuable information in these markets. Second, we argue that current observed profitability may not reveal long-run market power, because current profitability reflects both the underlying structural advantages of firms and the maturity of their monetization strategies. Lastly, we argue the structural conditions that support market power are themselves endogenous to regulation and technology. Advances in technologies such as synthetic data generation may weaken some of the barriers to entry that arise from restrictions on data access. We discuss the implications of these arguments for competition policy in the AI stack.",
+  "link": "https://www.ssrn.com/abstract=7862439",
+  "score": 3,
+  "why": "AI stack competition policy; no trading implementation.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7865040",
+  "source": "SSRN",
+  "title": "Foundation Models for Quantitative Finance: A Survey of Methods, Applications, and Open Problems",
+  "abstract": "Foundation models (FMs) are transforming artificial intelligence by enabling general purpose learning, reasoning, generation, and decision-making across diverse domains. Their emergence presents both significant opportunities and fundamental challenges for quantitative finance (QF), where financial data are heterogeneous, nonstationary, noisy, and governed by economic and mathematical constraints. This survey provides a comprehensive examination of FMs for QF, covering large language models, time series foundation models, multimodal models, generative models, and agentic systems. We develop an identity-first, six-axis taxonomy spanning information modality, learning architecture, pretraining and adaptation, financial task, computational role, and financial constraints and decision authority, with an independent evidence layer. We review applications spanning financial forecasting, asset pricing, derivatives, portfolio management, trading, market microstructure, risk management, and financial simulation. Particular attention is given to the transfer of general purpose FMs to financial time series and to finance specific FMs. Beyond cataloging existing approaches, we examine how FMs can be integrated with econometric models, stochastic processes, optimization, simulation, and financial theory. We propose a claim-specific evaluation framework that distinguishes informational and computational improvements, structural financial validity, and economic outcomes, incorporating temporal integrity, matched baselines, risk, implementation costs, and uncertainty. Finally, we identify fundamental limitations and open problems, including nonstationarity, data leakage, regime changes, hallucination, model risk, and the integration of financial constraints. We conclude with a research agenda for developing reliable, economically grounded, and deployable FMs for QF.",
+  "link": "https://www.ssrn.com/abstract=7865040",
+  "score": 3,
+  "why": "Survey of foundation models in quant finance; excluded format.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.42523",
+  "source": "arXiv",
+  "title": "A Survey of AI Agents in Financial Fraud Detection",
+  "abstract": "Financial fraud detection requires institutions to assess risk, investigate suspicious activity, and adapt detection strategies as fraud patterns evolve. This survey examines how reinforcement learning agents and large language model (LLM) agents support these decisions. We propose a taxonomy that organizes 16 tasks across five domains, including transaction fraud, application and identity fraud, payment scams, merchant and seller fraud, and illicit fund flows. We identify two recurring mechanisms through which agents improve fraud detection and investigation. Within individual cases, agents use intermediate evidence to guide subsequent inquiries and interventions. Across cases, they use historical feedback to refine detection rules and optimize predictive models. We compare representative approaches against their respective baselines and examine commonly used benchmarks, labeling strategies, and evaluation metrics. Our analysis identifies reported improvements in detection accuracy, intervention timing, and investigative efficiency. However, evidence of their impact on actual financial losses remains limited. We discuss open research challenges in evaluating agent performance under realistic operational constraints.",
+  "link": "https://arxiv.org/abs/2612.42523",
+  "score": 3,
+  "why": "Survey of agents in fraud detection; excluded format.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7828138",
+  "source": "SSRN",
+  "title": "Winner-take-Most? Concentration of Brand Visibility in AI Answers across Product and Service Categories in Three Markets",
+  "abstract": "An AI answer names only a few entities, raising the concern that visibility there is winner-take-most. We measure concentration of visibility within a category using the public GenRank.com Index, which asks fixed panels of questions on the answer surfaces of three markets (Korea, North America, Japan) and scores every named entity by a rank-discounted, surface-weighted sum. From the December 2026 editions we analyse 1,434 category and market units (leaf categories with at least two questions and twenty scored entities), 7,520 questions and 220,001 entity scores. In the median category the leading entity holds 6.0% to 8.5% of the category's total score, the top three 14.8% to 21.1% and the top ten 34.9% to 47.7%. The median Herfindahl-Hirschman index is 204 to 348 on the 10,000 scale, and the leader's score is typically 1.2 times the runner-up's. Two things dilute visibility: the surfaces asked one question name a median of 19 to 27 distinct entities, and a category's questions mostly name different entities. Concentration falls as a category has more questions and differs by category type: services and software categories are more concentrated than product categories (median top-10 share 49.9% and 57.2% against 28.8%), also at a fixed depth of two questions. Differences between markets in the published tables are largely differences in measurement depth: with one run and the same number of questions per category, Korea and Japan do not differ and North America is about five points lower in top-10 share. The same categories are concentrated in all three markets (Spearman 0.63 to 0.72). Rank-score curves bend downward on log-log axes, so a power law describes them only roughly. All statistics describe answer visibility, not market share. AI use disclosure: a generative AI assistant (Claude, Anthropic) was used to plan the analyses, to write and run the analysis code, to search and summarise related work, and to draft and edit the text. The author is responsible for the content of the manuscript.",
+  "link": "https://www.ssrn.com/abstract=7828138",
+  "score": 2,
+  "why": "Brand visibility in AI answers; off-topic for quant finance.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7829021",
+  "source": "SSRN",
+  "title": "The Use of Information Technologies in Money Laundering and Terrorist Financing and Its Consequences: A Game of Cat and Mouse",
+  "abstract": "This paper examines how information technologies are used in money laundering and terrorist financing, both by offenders and by law enforcement and prosecutors. After outlining the basic Turkish legislation (Laws No. 5549 and 4208, Article 282 of the Turkish Penal Code and Law No. 6415), it explains the concept of information technologies, including AI software, and sets out, through the interviews in Noémi També Bearpark's study, the difficulties financial intelligence units face in identifying the predicate offence from suspicious transaction reports. According to the author, there are no verified data supporting the claim that money laundering arose with information technologies or has increased with crypto assets; the main factors that allow such transactions to take place and offenders to escape are human error, insufficient international cooperation and the failure to use information technologies properly in the fight against crime. This is the English translation of a paper published in Turkish in: Veli Özer Özbek (Ed.), İzmir Ekonomi Üniversitesi Hukuk Fakültesi Ceza Hukuku Günleri – II: Ekonomik Suçlarla Mücadele Sempozyumu, Seçkin, Ankara, 2023, pp. 81–90. More information: https://www.dulger.av.tr/en/publications/suc-gelirlerinin-aklanmasi-ve-terorizmin-finansmaninda-bilisim-teknolojilerinin-kullanimi/",
+  "link": "https://www.ssrn.com/abstract=7829021",
+  "score": 2,
+  "why": "Turkish AML policy; no quantitative method or data.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "10.2139/ssrn.7829703",
+  "source": "SSRN",
+  "title": "Does a Learning Rational Investor Stabilise Super-Exponential Bubbles? Price Impact, Momentum and the Limits of Rational Speculation",
+  "abstract": "In the model of Kaizoji, Leiss, Saichev and Sornette (2015), super-exponential bubbles arise from herding noise traders and a rational investor who holds a constant fraction of wealth in the risky asset. We ask whether a rational investor that learns its portfolio rule, by modelbased reinforcement learning with a constant-relative-risk-aversion reward, would stabilise them, in four setups. (i) As the representative investor, the learner does not time bubbles. It buys the largest admissible risky fraction and holds it. The driver is price impact: each purchase marks up its own holdings, and with dividends proportional to the price this gain compounds. On 1000 simulated markets it grows its wealth ten times faster than the original investor (18.8 against 1.9 basis points per day), still eight times faster when its position is sold (13.2 against 1.6). Its market is more volatile, has far more extreme crashes and spends twice as much time in the positive bubble regime. Yet a momentum rule earns more. (ii) With exogenous dividends the learner still goes to the bound and amplifies the crashes that a mean-variance fundamentalist damps. (iii) Without price impact, a price-taking learner follows the trend and leaves near the top of bubbles. Adopted by the representative investor, its rule amplifies valuation swings fourfold and is not an equilibrium. (iv) A representative learner restricted to public information churns at the bound and doubles the number of crashes. In no setup does learning make the rational investor a stabilising force.",
+  "link": "https://www.ssrn.com/abstract=7829703",
+  "score": 2,
+  "why": "Simulated bubble RL; no real data or implementation path.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.42292",
+  "source": "arXiv",
+  "title": "Merged, but Maintained? Refactoring and Code Quality in Agent-Authored Pull Requests",
+  "abstract": "Autonomous coding agents can now submit pull requests to open-source repositories, raising questions about the quality of the code they produce. In this work, we collect approximately 5 million GitHub pull requests authored by coding agents and humans and study refactoring behavior and maintainability-related signals. Our dataset covers ten agents, four programming languages, and repositories with varying popularity and domains. From this dataset, we analyze a stratified sample of 321,986 merged PRs from humans and six high-activity agents using refactoring detectors, code-smell tools, static maintainability metrics, and two months of post-merge file evolution. We find that agents typically refactor less frequently and with lower diversity than humans, but their refactorings tend to affect larger code regions. Merged agent-authored PRs also show a higher prevalence of code smells, although median changes in most static maintainability metrics are minimal. Repository context matters: language and repository popularity show clearer differences than domain alone. Post-merge, agent-introduced refactorings are generally retained at rates comparable to human-authored refactorings, but files touched by agents receive more follow-up commits and show greater early volatility in some indicators. Overall, our findings suggest that agent and human PRs differ more in refactoring behavior than in maintainability-related measures, pointing to refactoring scope, smell changes, and follow-up activity as the main cues for reviewing agent contributions.",
+  "link": "https://arxiv.org/abs/2612.42292",
+  "score": 2,
+  "why": "Code-agent PR quality; software engineering, off-topic.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.42938",
+  "source": "arXiv",
+  "title": "When Does More Capital Make an Insurer Less Safe?",
+  "abstract": "An insurer that receives more capital may go from paying every promised claim to defaulting as often as regulation allows. When can we rule out an intermediate choice without knowing buyers' preferences? Buyers choose coverage and pay a fixed multiple of what they expect to collect. As default becomes more likely, they may buy larger promises, but premium revenue always falls. We use this distinction to characterize when the switch is direct for all risk-averse populations with a tie at positive capital before the budget binds. In particular, if premiums at the limit exceed promises, some buyers can make an intermediate portfolio more profitable. Near the switch, tightening the limit can restore certain payment at arbitrarily small cost to shareholders. A small common loss can bring the switch forward even when each buyer's loss distribution stays the same.",
+  "link": "https://arxiv.org/abs/2612.42938",
+  "score": 2,
+  "why": "Insurance capital theory; pure theory, no data.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "key": "2612.42129",
+  "source": "arXiv",
+  "title": "Finite-time ruin asymptotics in mixed-Poisson risk models with Bayesian premium adjustment",
+  "abstract": "We study finite-time ruin in a mixed Poisson model in which the premium rate is updated using the posterior mean of the claim intensity. We derive large-reserve asymptotic estimates for both heavy-tailed and light-tailed claims. For consistently varying claim size tails and a positive mixing intensity with finite mean, the asymptotic formula holds uniformly over horizons bounded away from zero. For light-tailed claims with a Gamma prior, we use an exponential martingale to change to a measure under which ruin occurs almost surely. We analyze the ruin time under this measure and then return to the original measure to obtain finite-time ruin asymptotics for horizons growing with the initial reserve. We also discuss a Gaussian mixture approximation. A deterministic time change also extends these results to models with intensities with a known time-dependent factor.",
+  "link": "https://arxiv.org/abs/2612.42129",
+  "score": 1,
+  "why": "Pure ruin asymptotics; no data or implementation path.",
+  "judge": "nvidia/nemotron-3.5-super-vl:free"
+ }
+]
