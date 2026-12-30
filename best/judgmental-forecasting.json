@@ -4,6 +4,16 @@
  "updated": "2026-12-30",
  "items": [
   {
+   "key": "github:metaculus/forecasting-tools",
+   "source": "GitHub",
+   "source_detail": "GitHub · 96★",
+   "title": "Metaculus/forecasting-tools: A framework for building a AI Forecasting Bot for Metaculus. Additionally AI Forecasting tools to help humans ",
+   "link": "https://github.com/Metaculus/forecasting-tools",
+   "claim": "Build a Metaculus AI forecasting bot with this Python framework and use its tools to assist human forecasters.",
+   "added": "2026-12-30",
+   "pinned": false
+  },
+  {
    "key": "arxiv:2409.19839",
    "source": "arXiv",
    "source_detail": "arXiv",

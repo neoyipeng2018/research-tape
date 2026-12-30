@@ -4,6 +4,16 @@
  "updated": "2026-12-30",
  "items": [
   {
+   "key": "arxiv:2612.42782",
+   "source": "arXiv",
+   "source_detail": "arXiv",
+   "title": "Cyrene: Policy Compliance under Agent Context Compaction via Rule Externalization and Enforcement",
+   "link": "https://arxiv.org/abs/2612.42782",
+   "claim": "Externalizing rules verbatim and checking tool arguments before execution cut policy violations to 1.0% under context compaction.",
+   "added": "2026-12-30",
+   "pinned": false
+  },
+  {
    "key": "rss:anthropic-effective-harnesses-2025",
    "source": "RSS",
    "source_detail": "Anthropic Engineering",

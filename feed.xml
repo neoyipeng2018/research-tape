@@ -6,46 +6,140 @@
   <description>Daily newest and best research tape across: Auto-Research for Investments, Judgmental Forecasting, Building a Harness for Fundamental Investments, Knowledge Graphs.</description>
   <language>en</language>
   <item>
-    <title>From Reports to Portfolios: LLM-Based Stock Selection and the Value of Timely Execution</title>
-    <link>https://www.ssrn.com/abstract=7878478</link>
-    <description>SSRN — Execution delays and trading costs reduce LLM four-factor alpha from 10.47% to insignificant 1.37%.</description>
+    <title>[Auto-Research for Investments] Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making</title>
+    <link>https://arxiv.org/abs/2612.43316</link>
+    <description>arXiv — Enforcing financial-agent safety controls in deterministic code cut injection-following to 30.7% and drawdown under injection to 4.94%.</description>
+    <category>Auto-Research for Investments</category>
     <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7878478</guid>
+    <guid isPermaLink="false">arxiv:2612.43316</guid>
   </item>
   <item>
-    <title>How Much Does the Fill Model Matter? Fill Realism, Volume Matching and Placebo Tests in Market-Making Simulations on Binance Perpetuals</title>
-    <link>https://arxiv.org/abs/2612.43433</link>
-    <description>arXiv — Tick-aware queue modeling turns a naive +341 USDT profit into a 191 USDT loss.</description>
+    <title>[Auto-Research for Investments] Who Checks the Trader? Intent, Mandate and Review for Personal AI Trading Agents</title>
+    <link>https://arxiv.org/abs/2612.45701</link>
+    <description>arXiv — A deterministic gate stopped 39 of 41 defective trading plans, while auditor content checks caught injected instructions at most 12.5%.</description>
+    <category>Auto-Research for Investments</category>
     <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2612.43433</guid>
+    <guid isPermaLink="false">arxiv:2612.45701</guid>
   </item>
   <item>
-    <title>QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks</title>
-    <link>https://arxiv.org/abs/2612.44333</link>
-    <description>arXiv — The best agent reaches only 61.7% pass@1 on QF-Bench.</description>
+    <title>[Judgmental Forecasting] forecastingresearch/forecastbench: Forecastbench is a dynamic, contamination-free benchmark of LLM forecasting accuracy with human comparison gro</title>
+    <link>https://github.com/forecastingresearch/forecastbench</link>
+    <description>GitHub · 107★ — Forecastbench lets practitioners benchmark LLM forecasts against human groups without contamination risk.</description>
+    <category>Judgmental Forecasting</category>
     <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2612.44333</guid>
+    <guid isPermaLink="false">github:forecastingresearch/forecastbench</guid>
   </item>
   <item>
-    <title>When Markets Learn from Themselves: AI Traders, Original Research, and the Informativeness of Prediction-market Prices</title>
-    <link>https://www.ssrn.com/abstract=7829224</link>
-    <description>SSRN — Prediction-market price informativeness depends on AI trader predictability, not AI accuracy.</description>
+    <title>[Judgmental Forecasting] Metaculus/forecasting-tools: A framework for building a AI Forecasting Bot for Metaculus. Additionally AI Forecasting tools to help humans </title>
+    <link>https://github.com/Metaculus/forecasting-tools</link>
+    <description>GitHub · 96★ — Build a Metaculus AI forecasting bot with this Python framework and use its tools to assist human forecasters.</description>
+    <category>Judgmental Forecasting</category>
     <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7829224</guid>
+    <guid isPermaLink="false">github:metaculus/forecasting-tools</guid>
   </item>
   <item>
-    <title>Agentic Asset Pricing</title>
-    <link>https://www.ssrn.com/abstract=7831418</link>
-    <description>SSRN — Standard adjustments almost always declare discoveries when agentic search finds nothing predictable.</description>
+    <title>[Judgmental Forecasting] When Markets Learn from Themselves: AI Traders, Original Research, and the Informativeness of Prediction-Market Prices</title>
+    <link>https://www.ssrn.com/abstract=7833182</link>
+    <description>SSRN — Predictable AI trading behavior, not accuracy, drives prediction-market price informativeness, and automated order impact decays faster than human flow.</description>
+    <category>Judgmental Forecasting</category>
     <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7831418</guid>
+    <guid isPermaLink="false">ssrn:10.2139/ssrn.7833182</guid>
   </item>
   <item>
-    <title>Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents</title>
-    <link>https://arxiv.org/abs/2612.45911</link>
-    <description>arXiv — Profitable rebalances mislead LLM agents even when passive holding earned more.</description>
+    <title>[Judgmental Forecasting] Metaculus/metac-bot-template: A simple bot template that you can use to forecast a Metaculus tournament</title>
+    <link>https://github.com/Metaculus/metac-bot-template</link>
+    <description>GitHub · 70★ — Use this simple Python template to build a bot that forecasts Metaculus tournaments.</description>
+    <category>Judgmental Forecasting</category>
     <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2612.45911</guid>
+    <guid isPermaLink="false">github:metaculus/metac-bot-template</guid>
+  </item>
+  <item>
+    <title>[Judgmental Forecasting] Do Prices Return When the Score Does? Evidence from Tennis Prediction Markets</title>
+    <link>https://www.ssrn.com/abstract=7821303</link>
+    <description>SSRN — Tennis prediction-market prices fail to fully revert after returning to deuce, showing slow adjustment to point order.</description>
+    <category>Judgmental Forecasting</category>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">ssrn:10.2139/ssrn.7821303</guid>
+  </item>
+  <item>
+    <title>[Building a Harness for Fundamental Investments] Cyrene: Policy Compliance under Agent Context Compaction via Rule Externalization and Enforcement</title>
+    <link>https://arxiv.org/abs/2612.42782</link>
+    <description>arXiv — Externalizing rules verbatim and checking tool arguments before execution cut policy violations to 1.0% under context compaction.</description>
+    <category>Building a Harness for Fundamental Investments</category>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">arxiv:2612.42782</guid>
+  </item>
+  <item>
+    <title>[Building a Harness for Fundamental Investments] CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval</title>
+    <link>https://arxiv.org/abs/2612.46667</link>
+    <description>arXiv — Jointly training company embeddings on peer, description, and industry signals lifted compensation-peer NDCG@10 from 21.9% to 35.5%.</description>
+    <category>Building a Harness for Fundamental Investments</category>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">arxiv:2612.46667</guid>
+  </item>
+  <item>
+    <title>[Building a Harness for Fundamental Investments] A Point-in-Time AAER Benchmark and an Explainable Temporal Model for Detecting Accounting Misstatements</title>
+    <link>https://www.ssrn.com/abstract=7825324</link>
+    <description>SSRN — Dating fraud labels by public-release date cut RUSBoost AUC from 0.715 to 0.688, proving label look-ahead inflates detection scores.</description>
+    <category>Building a Harness for Fundamental Investments</category>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">ssrn:10.2139/ssrn.7825324</guid>
+  </item>
+  <item>
+    <title>[Building a Harness for Fundamental Investments] RSIBench: Can AI Agents Improve Their Own Harnesses?</title>
+    <link>https://arxiv.org/abs/2612.41450</link>
+    <description>arXiv — Claude Opus 5 improved its held-out harness score by 8.33 percentage points through self-revision, while GPT-5.5 gains did not transfer.</description>
+    <category>Building a Harness for Fundamental Investments</category>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">arxiv:2612.41450</guid>
+  </item>
+  <item>
+    <title>[Building a Harness for Fundamental Investments] MiniDots: A Minimalist Harness for Proactive and Personal Agents</title>
+    <link>https://arxiv.org/abs/2612.42491</link>
+    <description>arXiv — A minimalist agent harness with a central orchestrator and four specialists improved proactive-instruction inference by 11.0 points over same-backbone baselines.</description>
+    <category>Building a Harness for Fundamental Investments</category>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">arxiv:2612.42491</guid>
+  </item>
+  <item>
+    <title>[Knowledge Graphs] TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory</title>
+    <link>https://arxiv.org/abs/2612.45072</link>
+    <description>arXiv — Rewriting supporting graph nodes and reinforcing injected text kept memory-poisoning attacks effective after defenses, beating baselines by up to 68.7%.</description>
+    <category>Knowledge Graphs</category>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">arxiv:2612.45072</guid>
+  </item>
+  <item>
+    <title>[Knowledge Graphs] Financial Intelligence from Institutional Ownership Networks: Co-holding Structure in 1.64 Million Form 13F Positions, and Four Data Defects that each Produced a Finding</title>
+    <link>https://www.ssrn.com/abstract=7826598</link>
+    <description>SSRN — Institutional-ownership networks add no structure beyond price networks once index exposure is removed, and four filing-data defects each produced confident wrong findings.</description>
+    <category>Knowledge Graphs</category>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">ssrn:10.2139/ssrn.7826598</guid>
+  </item>
+  <item>
+    <title>[Knowledge Graphs] Sharp Bounds on Entity Counts from B-Cubed Scores</title>
+    <link>https://arxiv.org/abs/2612.41778</link>
+    <description>arXiv — High B-cubed F1 scores still miscount entities in 46 of 128 high-scoring settings, so audit slight errors rather than trust precision and recall.</description>
+    <category>Knowledge Graphs</category>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">arxiv:2612.41778</guid>
+  </item>
+  <item>
+    <title>[Knowledge Graphs] 0xK3vin/MegaMemory: Persistent project knowledge graph for coding agents. MCP server with semantic search, in-process embeddings, </title>
+    <link>https://github.com/0xK3vin/MegaMemory</link>
+    <description>GitHub · 962★ — Use this TypeScript MCP server with a persistent knowledge graph, semantic search, and in-process embeddings to give coding agents long-term project memory.</description>
+    <category>Knowledge Graphs</category>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">github:0xk3vin/megamemory</guid>
+  </item>
+  <item>
+    <title>[Knowledge Graphs] inite-ai/inite-brain-service: Open-source bitemporal knowledge graph — long-term memory for AI agents. Hybrid retrieval, conflict-aware inge</title>
+    <link>https://github.com/inite-ai/inite-brain-service</link>
+    <description>GitHub · 48★ — Use this bitemporal knowledge graph with hybrid retrieval, conflict-aware ingest, and GDPR forget as long-term memory for AI agents.</description>
+    <category>Knowledge Graphs</category>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">github:inite-ai/inite-brain-service</guid>
   </item>
   <item>
     <title>AlphaCheck: What Standard Evaluations Miss in LLM-Based Alpha Mining</title>

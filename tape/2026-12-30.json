@@ -1,52 +1,243 @@
 {
+ "version": 2,
  "date": "2026-12-30",
- "scanned": 44,
+ "scanned": 178,
  "lanes": [
   "arXiv",
-  "SSRN"
+  "SSRN",
+  "OpenAlex",
+  "HN",
+  "GitHub",
+  "RSS"
  ],
- "items": [
+ "expected_lanes": [
+  "arXiv",
+  "SSRN",
+  "OpenAlex",
+  "HN",
+  "GitHub",
+  "RSS"
+ ],
+ "topics": [
   {
-   "key": "10.2139/ssrn.7878478",
-   "source": "SSRN",
-   "link": "https://www.ssrn.com/abstract=7878478",
-   "title": "From Reports to Portfolios: LLM-Based Stock Selection and the Value of Timely Execution",
-   "claim": "Execution delays and trading costs reduce LLM four-factor alpha from 10.47% to insignificant 1.37%."
+   "id": "auto-research-investments",
+   "name": "Auto-Research for Investments",
+   "description": "Autonomous research agents, LLM-driven investment research loops, automated hypothesis generation and backtest iteration (e.g. Karpathy autoresearch, RD-Agent, Alpha-GPT), alpha discovery with multiple-testing controls, and self-improving quant or equity research workflows.",
+   "scanned": 41,
+   "newest": [
+    {
+     "key": "arxiv:2612.43316",
+     "source": "arXiv",
+     "source_detail": "arXiv",
+     "link": "https://arxiv.org/abs/2612.43316",
+     "title": "Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making",
+     "claim": "Enforcing financial-agent safety controls in deterministic code cut injection-following to 30.7% and drawdown under injection to 4.94%.",
+     "score": 8,
+     "published": "2026-12-27"
+    },
+    {
+     "key": "arxiv:2612.45701",
+     "source": "arXiv",
+     "source_detail": "arXiv",
+     "link": "https://arxiv.org/abs/2612.45701",
+     "title": "Who Checks the Trader? Intent, Mandate and Review for Personal AI Trading Agents",
+     "claim": "A deterministic gate stopped 39 of 41 defective trading plans, while auditor content checks caught injected instructions at most 12.5%.",
+     "score": 8,
+     "published": "2026-12-29"
+    }
+   ],
+   "best_updated": []
   },
   {
-   "key": "2612.43433",
-   "source": "arXiv",
-   "link": "https://arxiv.org/abs/2612.43433",
-   "title": "How Much Does the Fill Model Matter? Fill Realism, Volume Matching and Placebo Tests in Market-Making Simulations on Binance Perpetuals",
-   "claim": "Tick-aware queue modeling turns a naive +341 USDT profit into a 191 USDT loss."
+   "id": "judgmental-forecasting",
+   "name": "Judgmental Forecasting",
+   "description": "Human and AI probabilistic forecasting, superforecasting methods, calibration and Brier-score evaluation, ForecastBench, base-rate anchoring, belief updating, forecast aggregation, prediction markets, and human-AI forecasting augmentation.",
+   "scanned": 46,
+   "newest": [
+    {
+     "key": "github:forecastingresearch/forecastbench",
+     "source": "GitHub",
+     "source_detail": "GitHub · 107★",
+     "link": "https://github.com/forecastingresearch/forecastbench",
+     "title": "forecastingresearch/forecastbench: Forecastbench is a dynamic, contamination-free benchmark of LLM forecasting accuracy with human comparison gro",
+     "claim": "Forecastbench lets practitioners benchmark LLM forecasts against human groups without contamination risk.",
+     "score": 9,
+     "published": "2026-12-18"
+    },
+    {
+     "key": "github:metaculus/forecasting-tools",
+     "source": "GitHub",
+     "source_detail": "GitHub · 96★",
+     "link": "https://github.com/Metaculus/forecasting-tools",
+     "title": "Metaculus/forecasting-tools: A framework for building a AI Forecasting Bot for Metaculus. Additionally AI Forecasting tools to help humans ",
+     "claim": "Build a Metaculus AI forecasting bot with this Python framework and use its tools to assist human forecasters.",
+     "score": 9,
+     "published": "2026-12-28"
+    },
+    {
+     "key": "ssrn:10.2139/ssrn.7833182",
+     "source": "SSRN",
+     "source_detail": "SSRN",
+     "link": "https://www.ssrn.com/abstract=7833182",
+     "title": "When Markets Learn from Themselves: AI Traders, Original Research, and the Informativeness of Prediction-Market Prices",
+     "claim": "Predictable AI trading behavior, not accuracy, drives prediction-market price informativeness, and automated order impact decays faster than human flow.",
+     "score": 8,
+     "published": "2026-12-29"
+    },
+    {
+     "key": "github:metaculus/metac-bot-template",
+     "source": "GitHub",
+     "source_detail": "GitHub · 70★",
+     "link": "https://github.com/Metaculus/metac-bot-template",
+     "title": "Metaculus/metac-bot-template: A simple bot template that you can use to forecast a Metaculus tournament",
+     "claim": "Use this simple Python template to build a bot that forecasts Metaculus tournaments.",
+     "score": 7,
+     "published": "2026-12-29"
+    },
+    {
+     "key": "ssrn:10.2139/ssrn.7821303",
+     "source": "SSRN",
+     "source_detail": "SSRN",
+     "link": "https://www.ssrn.com/abstract=7821303",
+     "title": "Do Prices Return When the Score Does? Evidence from Tennis Prediction Markets",
+     "claim": "Tennis prediction-market prices fail to fully revert after returning to deuce, showing slow adjustment to point order.",
+     "score": 7,
+     "published": "2026-12-24"
+    }
+   ],
+   "best_updated": [
+    {
+     "promoted": "github:metaculus/forecasting-tools",
+     "promoted_title": "Metaculus/forecasting-tools: A framework for building a AI Forecasting Bot for Metaculus. Additionally AI Forecasting tools to help humans ",
+     "displaced": null,
+     "reason": "Reusable Python framework for building Metaculus forecasting bots and human-assistance tools."
+    }
+   ]
   },
   {
-   "key": "2612.44333",
-   "source": "arXiv",
-   "link": "https://arxiv.org/abs/2612.44333",
-   "title": "QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks",
-   "claim": "The best agent reaches only 61.7% pass@1 on QF-Bench."
+   "id": "fundamental-investment-harness",
+   "name": "Building a Harness for Fundamental Investments",
+   "description": "Designing agent harnesses, context management, structured tool chains, verification gates, and evaluation suites for fundamental equity research — SEC filings, earnings transcripts, valuation models, thesis tracking, catalyst analysis, and long-running investment workflows.",
+   "scanned": 46,
+   "newest": [
+    {
+     "key": "arxiv:2612.42782",
+     "source": "arXiv",
+     "source_detail": "arXiv",
+     "link": "https://arxiv.org/abs/2612.42782",
+     "title": "Cyrene: Policy Compliance under Agent Context Compaction via Rule Externalization and Enforcement",
+     "claim": "Externalizing rules verbatim and checking tool arguments before execution cut policy violations to 1.0% under context compaction.",
+     "score": 8,
+     "published": "2026-12-26"
+    },
+    {
+     "key": "arxiv:2612.46667",
+     "source": "arXiv",
+     "source_detail": "arXiv",
+     "link": "https://arxiv.org/abs/2612.46667",
+     "title": "CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval",
+     "claim": "Jointly training company embeddings on peer, description, and industry signals lifted compensation-peer NDCG@10 from 21.9% to 35.5%.",
+     "score": 8,
+     "published": "2026-12-29"
+    },
+    {
+     "key": "ssrn:10.2139/ssrn.7825324",
+     "source": "SSRN",
+     "source_detail": "SSRN",
+     "link": "https://www.ssrn.com/abstract=7825324",
+     "title": "A Point-in-Time AAER Benchmark and an Explainable Temporal Model for Detecting Accounting Misstatements",
+     "claim": "Dating fraud labels by public-release date cut RUSBoost AUC from 0.715 to 0.688, proving label look-ahead inflates detection scores.",
+     "score": 8,
+     "published": "2026-12-26"
+    },
+    {
+     "key": "arxiv:2612.41450",
+     "source": "arXiv",
+     "source_detail": "arXiv",
+     "link": "https://arxiv.org/abs/2612.41450",
+     "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+     "claim": "Claude Opus 5 improved its held-out harness score by 8.33 percentage points through self-revision, while GPT-5.5 gains did not transfer.",
+     "score": 7,
+     "published": "2026-12-24"
+    },
+    {
+     "key": "arxiv:2612.42491",
+     "source": "arXiv",
+     "source_detail": "arXiv",
+     "link": "https://arxiv.org/abs/2612.42491",
+     "title": "MiniDots: A Minimalist Harness for Proactive and Personal Agents",
+     "claim": "A minimalist agent harness with a central orchestrator and four specialists improved proactive-instruction inference by 11.0 points over same-backbone baselines.",
+     "score": 7,
+     "published": "2026-12-26"
+    }
+   ],
+   "best_updated": [
+    {
+     "promoted": "arxiv:2612.42782",
+     "promoted_title": "Cyrene: Policy Compliance under Agent Context Compaction via Rule Externalization and Enforcement",
+     "displaced": null,
+     "reason": "Externalized rules and pre-execution tool checks enforce compliance as agent context compacts."
+    }
+   ]
   },
   {
-   "key": "10.2139/ssrn.7829224",
-   "source": "SSRN",
-   "link": "https://www.ssrn.com/abstract=7829224",
-   "title": "When Markets Learn from Themselves: AI Traders, Original Research, and the Informativeness of Prediction-market Prices",
-   "claim": "Prediction-market price informativeness depends on AI trader predictability, not AI accuracy."
-  },
-  {
-   "key": "10.2139/ssrn.7831418",
-   "source": "SSRN",
-   "link": "https://www.ssrn.com/abstract=7831418",
-   "title": "Agentic Asset Pricing",
-   "claim": "Standard adjustments almost always declare discoveries when agentic search finds nothing predictable."
-  },
-  {
-   "key": "2612.45911",
-   "source": "arXiv",
-   "link": "https://arxiv.org/abs/2612.45911",
-   "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
-   "claim": "Profitable rebalances mislead LLM agents even when passive holding earned more."
+   "id": "knowledge-graphs",
+   "name": "Knowledge Graphs",
+   "description": "Knowledge graph construction, temporal and dynamic graphs for LLM agent memory (Graphiti/Zep, GraphRAG, HippoRAG, LightRAG), entity resolution, schema-driven extraction, and economic, supply-chain, or peer-network knowledge graphs that beat no-graph baselines.",
+   "scanned": 45,
+   "newest": [
+    {
+     "key": "arxiv:2612.45072",
+     "source": "arXiv",
+     "source_detail": "arXiv",
+     "link": "https://arxiv.org/abs/2612.45072",
+     "title": "TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory",
+     "claim": "Rewriting supporting graph nodes and reinforcing injected text kept memory-poisoning attacks effective after defenses, beating baselines by up to 68.7%.",
+     "score": 9,
+     "published": "2026-12-28"
+    },
+    {
+     "key": "ssrn:10.2139/ssrn.7826598",
+     "source": "SSRN",
+     "source_detail": "SSRN",
+     "link": "https://www.ssrn.com/abstract=7826598",
+     "title": "Financial Intelligence from Institutional Ownership Networks: Co-holding Structure in 1.64 Million Form 13F Positions, and Four Data Defects that each Produced a Finding",
+     "claim": "Institutional-ownership networks add no structure beyond price networks once index exposure is removed, and four filing-data defects each produced confident wrong findings.",
+     "score": 9,
+     "published": "2026-12-26"
+    },
+    {
+     "key": "arxiv:2612.41778",
+     "source": "arXiv",
+     "source_detail": "arXiv",
+     "link": "https://arxiv.org/abs/2612.41778",
+     "title": "Sharp Bounds on Entity Counts from B-Cubed Scores",
+     "claim": "High B-cubed F1 scores still miscount entities in 46 of 128 high-scoring settings, so audit slight errors rather than trust precision and recall.",
+     "score": 8,
+     "published": "2026-12-25"
+    },
+    {
+     "key": "github:0xk3vin/megamemory",
+     "source": "GitHub",
+     "source_detail": "GitHub · 962★",
+     "link": "https://github.com/0xK3vin/MegaMemory",
+     "title": "0xK3vin/MegaMemory: Persistent project knowledge graph for coding agents. MCP server with semantic search, in-process embeddings, ",
+     "claim": "Use this TypeScript MCP server with a persistent knowledge graph, semantic search, and in-process embeddings to give coding agents long-term project memory.",
+     "score": 8,
+     "published": "2026-12-27"
+    },
+    {
+     "key": "github:inite-ai/inite-brain-service",
+     "source": "GitHub",
+     "source_detail": "GitHub · 48★",
+     "link": "https://github.com/inite-ai/inite-brain-service",
+     "title": "inite-ai/inite-brain-service: Open-source bitemporal knowledge graph — long-term memory for AI agents. Hybrid retrieval, conflict-aware inge",
+     "claim": "Use this bitemporal knowledge graph with hybrid retrieval, conflict-aware ingest, and GDPR forget as long-term memory for AI agents.",
+     "score": 8,
+     "published": "2026-12-30"
+    }
+   ],
+   "best_updated": []
   }
  ]
 }
