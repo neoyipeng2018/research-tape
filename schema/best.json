@@ -1,0 +1,20 @@
+{
+  "type": "object",
+  "required": ["promotions"],
+  "additionalProperties": false,
+  "properties": {
+    "promotions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["challenger_id", "displace_key", "reason"],
+        "additionalProperties": false,
+        "properties": {
+          "challenger_id": {"type": "integer"},
+          "displace_key": {"type": ["string", "null"]},
+          "reason": {"type": "string"}
+        }
+      }
+    }
+  }
+}

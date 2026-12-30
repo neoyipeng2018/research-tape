@@ -1,0 +1,67 @@
+{
+ "topic_id": "auto-research-investments",
+ "topic_name": "Auto-Research for Investments",
+ "updated": "2026-12-30",
+ "items": [
+  {
+   "key": "github:karpathy/autoresearch",
+   "source": "GitHub",
+   "source_detail": "GitHub",
+   "title": "karpathy/autoresearch — Autonomous Single-GPU Research Loop",
+   "link": "https://github.com/karpathy/autoresearch",
+   "claim": "Constraining an agent to a fixed evaluation budget and git keep-or-discard loop lets it run hundreds of autonomous experiments overnight.",
+   "added": "2026-12-30",
+   "pinned": false
+  },
+  {
+   "key": "arxiv:2505.15155",
+   "source": "arXiv",
+   "source_detail": "arXiv + GitHub",
+   "title": "R&D-Agent-Quant: A Multi-Agent Framework for Data-Centric Factors and Model Joint Optimization",
+   "link": "https://arxiv.org/abs/2505.15155",
+   "claim": "Alternating factor discovery and model optimization in a backtest-feedback loop outperforms static quant pipelines on real equity benchmarks.",
+   "added": "2026-12-30",
+   "pinned": false
+  },
+  {
+   "key": "ssrn:10.2139/ssrn.7831418",
+   "source": "SSRN",
+   "source_detail": "SSRN",
+   "title": "Agentic Asset Pricing",
+   "link": "https://www.ssrn.com/abstract=7831418",
+   "claim": "Standard multiple-testing adjustments still declare false discoveries when agentic search explores return data with nothing predictable underneath.",
+   "added": "2026-12-30",
+   "pinned": false
+  },
+  {
+   "key": "arxiv:2603.23420",
+   "source": "arXiv",
+   "source_detail": "arXiv",
+   "title": "Bilevel Autoresearch: Meta-Autoresearching Itself",
+   "link": "https://arxiv.org/abs/2603.23420",
+   "claim": "Adding an outer meta-loop that rewrites the agent's own research instructions improves experiment yield over a fixed autoresearch prompt.",
+   "added": "2026-12-30",
+   "pinned": false
+  },
+  {
+   "key": "arxiv:2510.14264",
+   "source": "arXiv",
+   "source_detail": "arXiv",
+   "title": "AlphaQuanter: An End-to-End Tool-Orchestrated Agentic Framework for Quantitative Investment",
+   "link": "https://arxiv.org/abs/2510.14264",
+   "claim": "Dynamic market-tool orchestration inside a single feedback loop beats rigid multi-agent role handoffs on factor and strategy synthesis.",
+   "added": "2026-12-30",
+   "pinned": false
+  },
+  {
+   "key": "arxiv:2612.45911",
+   "source": "arXiv",
+   "source_detail": "arXiv",
+   "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+   "link": "https://arxiv.org/abs/2612.45911",
+   "claim": "Profitable trades reinforce bad heuristics in self-reflecting LLM agents whenever passive holding earned more than the rebalance.",
+   "added": "2026-12-30",
+   "pinned": false
+  }
+ ]
+}

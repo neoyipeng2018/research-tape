@@ -6,72 +6,287 @@
 <link rel="alternate" type="application/rss+xml" title="Research Tape" href="feed.xml">
 <style>
 :root { color-scheme: light dark;
-        --bg:#faf9f7; --fg:#16150f; --dim:#7a776c; --rule:#e2ded4; }
-@media (prefers-color-scheme: dark){ :root{ --bg:#12110f; --fg:#eae7dd; --dim:#8b8779; --rule:#2a2823; } }
+        --bg:#faf9f7; --fg:#16150f; --dim:#6f6c61; --rule:#e2ded4;
+        --card:#f3f1eb; --accent:#1f5e3b; --accent-bg:#e5f2ea; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#12110f; --fg:#eae7dd; --dim:#8f8b7d; --rule:#2a2823;
+          --card:#1a1916; --accent:#7cd4a0; --accent-bg:#16291f; }
+}
 * { box-sizing: border-box; }
 body { margin: 0 auto; background:var(--bg); color:var(--fg);
-       font: 15px/1.55 ui-monospace, SFMono-Regular, Menlo, monospace;
-       max-width: 46rem; padding: 3rem 1.25rem 7rem; }
+       font: 14.5px/1.55 ui-monospace, SFMono-Regular, Menlo, monospace;
+       max-width: 72rem; padding: 2.75rem 1.4rem 6rem; }
 a { color: inherit; }
-.head { display:flex; justify-content:space-between; align-items:baseline;
-        border-bottom:2px solid var(--fg); padding-bottom:.4rem; margin-bottom:.2rem; }
-.head b { font-weight:700; letter-spacing:.14em; text-transform:uppercase; font-size:.8rem; }
+.head { display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:.5rem;
+        border-bottom:2px solid var(--fg); padding-bottom:.45rem; margin-bottom:.3rem; }
+.head b { font-weight:700; letter-spacing:.14em; text-transform:uppercase; font-size:.82rem; }
 .head span { color:var(--dim); font-size:.78rem; }
-.meta { color:var(--dim); font-size:.78rem; padding:.5rem 0 1.5rem; }
-.row { display:grid; grid-template-columns:2rem 1fr; gap:.9rem;
-       padding:1rem 0; border-bottom:1px solid var(--rule); }
-.n { color:var(--dim); font-size:.78rem; padding-top:.15rem; }
-.claim { margin:0 0 .35rem; }
-.src { color:var(--dim); }
-.ttl { display:block; font-size:.82rem; color:var(--dim); text-decoration:none; }
+.meta { color:var(--dim); font-size:.78rem; padding:.4rem 0 1rem; }
+.nav { display:flex; flex-wrap:wrap; gap:.5rem .9rem; padding:.65rem 0 1.4rem;
+       border-bottom:1px solid var(--rule); margin-bottom:2.2rem; font-size:.78rem; }
+.nav a { text-decoration:none; color:var(--dim); padding:.2rem .5rem; background:var(--card);
+         border:1px solid var(--rule); }
+.nav a:hover { color:var(--fg); border-color:var(--fg); }
+.topic { margin-bottom: 3.2rem; padding-bottom: 2.2rem; border-bottom: 2px solid var(--rule); }
+.topic:last-of-type { border-bottom: 1px solid var(--rule); margin-bottom: 1.5rem; }
+.topic-head { display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap;
+              gap:.5rem; margin-bottom:.35rem; }
+.topic-head h2 { margin:0; font-size:1.05rem; letter-spacing:.02em; }
+.topic-head .idx { color:var(--dim); margin-right:.45rem; font-weight:400; }
+.topic-head .tmeta { color:var(--dim); font-size:.76rem; }
+.topic-desc { margin:0 0 1.3rem; color:var(--dim); font-size:.8rem; max-width:60rem; }
+.cols { display:grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items:start; }
+@media (max-width: 54rem) { .cols { grid-template-columns: 1fr; gap: 1.8rem; } }
+.col-head { display:flex; justify-content:space-between; align-items:baseline;
+            border-bottom:1px solid var(--fg); padding-bottom:.35rem; margin-bottom:.25rem; }
+.col-head h3 { margin:0; font-size:.76rem; letter-spacing:.14em; text-transform:uppercase; }
+.col-head span { color:var(--dim); font-size:.74rem; }
+.row { display:grid; grid-template-columns:1.85rem 1fr; gap:.75rem;
+       padding:.85rem 0; border-bottom:1px solid var(--rule); }
+.n { color:var(--dim); font-size:.76rem; padding-top:.15rem; }
+.claim { margin:0 0 .32rem; }
+.src { color:var(--dim); font-size:.8rem; }
+.ttl { display:block; font-size:.8rem; color:var(--dim); text-decoration:none; }
 .ttl:hover { color:var(--fg); text-decoration:underline; }
-.quiet { color:var(--dim); font-size:.82rem; padding:1.25rem 0 0; }
-.foot { color:var(--dim); font-size:.78rem; padding-top:1.75rem; display:flex; gap:1rem; }
+.badge { display:inline-block; font-size:.68rem; letter-spacing:.06em; text-transform:uppercase;
+         color:var(--accent); background:var(--accent-bg); padding:.05rem .38rem;
+         margin-left:.4rem; vertical-align:1px; }
+.quiet { color:var(--dim); font-size:.8rem; padding:1rem 0 .25rem; margin:0; }
+.foot { color:var(--dim); font-size:.78rem; padding-top:1.25rem; display:flex; flex-wrap:wrap; gap:1.1rem; }
+.foot a { text-decoration:none; }
+.foot a:hover { color:var(--fg); text-decoration:underline; }
 </style>
 <div class="head"><b>Research Tape</b><span>Wednesday 30 December 2026</span></div>
-<div class="meta">6 of 44 scanned · arXiv + SSRN</div>
-<div class="row">
+<div class="meta">0 newest across 4 topics · 44 scanned · arXiv + SSRN · none from OpenAlex, HN, GitHub, RSS</div>
+<nav class="nav" aria-label="Topics"><a href="#auto-research-investments">01 Auto-Research for Investments (0 new · 6 best)</a><a href="#judgmental-forecasting">02 Judgmental Forecasting (0 new · 6 best)</a><a href="#fundamental-investment-harness">03 Building a Harness for Fundamental Investments (0 new · 6 best)</a><a href="#knowledge-graphs">04 Knowledge Graphs (0 new · 6 best)</a></nav>
+<section class="topic" id="auto-research-investments">
+  <div class="topic-head">
+    <h2><span class="idx">01</span>Auto-Research for Investments</h2>
+    <span class="tmeta">0 new of 0 scanned · 6/8 best</span>
+  </div>
+  <p class="topic-desc">Autonomous research agents, LLM-driven investment research loops, automated hypothesis generation and backtest iteration (e.g. Karpathy autoresearch, RD-Agent, Alpha-GPT), alpha discovery with multiple-testing controls, and self-improving quant or equity research workflows.</p>
+  <div class="cols">
+    <div class="col">
+      <div class="col-head"><h3>Newest</h3><span>daily · cap 5</span></div>
+      <p class="quiet">Nothing new cleared the bar today.</p>
+    </div>
+    <div class="col">
+      <div class="col-head"><h3>Best</h3><span>evergreen canon · 6/8</span></div>
+      <div class="row">
   <div class="n">01</div>
   <div>
-    <p class="claim"><span class="src">SSRN —</span> Execution delays and trading costs reduce LLM four-factor alpha from 10.47% to insignificant 1.37%.</p>
-    <a class="ttl" href="https://www.ssrn.com/abstract=7878478">From Reports to Portfolios: LLM-Based Stock Selection and the Value of Timely Execution</a>
+    <p class="claim"><span class="src">GitHub —</span> Constraining an agent to a fixed evaluation budget and git keep-or-discard loop lets it run hundreds of autonomous experiments overnight.</p>
+    <a class="ttl" href="https://github.com/karpathy/autoresearch">karpathy/autoresearch — Autonomous Single-GPU Research Loop</a>
   </div>
 </div>
 <div class="row">
   <div class="n">02</div>
   <div>
-    <p class="claim"><span class="src">arXiv —</span> Tick-aware queue modeling turns a naive +341 USDT profit into a 191 USDT loss.</p>
-    <a class="ttl" href="https://arxiv.org/abs/2612.43433">How Much Does the Fill Model Matter? Fill Realism, Volume Matching and Placebo Tests in Market-Making Simulations on Binance Perpetuals</a>
+    <p class="claim"><span class="src">arXiv + GitHub —</span> Alternating factor discovery and model optimization in a backtest-feedback loop outperforms static quant pipelines on real equity benchmarks.</p>
+    <a class="ttl" href="https://arxiv.org/abs/2505.15155">R&amp;D-Agent-Quant: A Multi-Agent Framework for Data-Centric Factors and Model Joint Optimization</a>
   </div>
 </div>
 <div class="row">
   <div class="n">03</div>
   <div>
-    <p class="claim"><span class="src">arXiv —</span> The best agent reaches only 61.7% pass@1 on QF-Bench.</p>
-    <a class="ttl" href="https://arxiv.org/abs/2612.44333">QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks</a>
+    <p class="claim"><span class="src">SSRN —</span> Standard multiple-testing adjustments still declare false discoveries when agentic search explores return data with nothing predictable underneath.</p>
+    <a class="ttl" href="https://www.ssrn.com/abstract=7831418">Agentic Asset Pricing</a>
   </div>
 </div>
 <div class="row">
   <div class="n">04</div>
   <div>
-    <p class="claim"><span class="src">SSRN —</span> Prediction-market price informativeness depends on AI trader predictability, not AI accuracy.</p>
-    <a class="ttl" href="https://www.ssrn.com/abstract=7829224">When Markets Learn from Themselves: AI Traders, Original Research, and the Informativeness of Prediction-market Prices</a>
+    <p class="claim"><span class="src">arXiv —</span> Adding an outer meta-loop that rewrites the agent&#x27;s own research instructions improves experiment yield over a fixed autoresearch prompt.</p>
+    <a class="ttl" href="https://arxiv.org/abs/2603.23420">Bilevel Autoresearch: Meta-Autoresearching Itself</a>
   </div>
 </div>
 <div class="row">
   <div class="n">05</div>
   <div>
-    <p class="claim"><span class="src">SSRN —</span> Standard adjustments almost always declare discoveries when agentic search finds nothing predictable.</p>
-    <a class="ttl" href="https://www.ssrn.com/abstract=7831418">Agentic Asset Pricing</a>
+    <p class="claim"><span class="src">arXiv —</span> Dynamic market-tool orchestration inside a single feedback loop beats rigid multi-agent role handoffs on factor and strategy synthesis.</p>
+    <a class="ttl" href="https://arxiv.org/abs/2510.14264">AlphaQuanter: An End-to-End Tool-Orchestrated Agentic Framework for Quantitative Investment</a>
   </div>
 </div>
 <div class="row">
   <div class="n">06</div>
   <div>
-    <p class="claim"><span class="src">arXiv —</span> Profitable rebalances mislead LLM agents even when passive holding earned more.</p>
+    <p class="claim"><span class="src">arXiv —</span> Profitable trades reinforce bad heuristics in self-reflecting LLM agents whenever passive holding earned more than the rebalance.</p>
     <a class="ttl" href="https://arxiv.org/abs/2612.45911">Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents</a>
   </div>
 </div>
-
-<div class="foot"><a href="https://github.com/neoyipeng2018/research-tape/tree/main/tape">archive</a><a href="feed.xml">rss</a><a href="https://feedrabbit.com/subscriptions/new?url=https://neoyipeng2018.github.io/research-tape/feed.xml">email</a></div>
+    </div>
+  </div>
+</section><section class="topic" id="judgmental-forecasting">
+  <div class="topic-head">
+    <h2><span class="idx">02</span>Judgmental Forecasting</h2>
+    <span class="tmeta">0 new of 0 scanned · 6/8 best</span>
+  </div>
+  <p class="topic-desc">Human and AI probabilistic forecasting, superforecasting methods, calibration and Brier-score evaluation, ForecastBench, base-rate anchoring, belief updating, forecast aggregation, prediction markets, and human-AI forecasting augmentation.</p>
+  <div class="cols">
+    <div class="col">
+      <div class="col-head"><h3>Newest</h3><span>daily · cap 5</span></div>
+      <p class="quiet">Nothing new cleared the bar today.</p>
+    </div>
+    <div class="col">
+      <div class="col-head"><h3>Best</h3><span>evergreen canon · 6/8</span></div>
+      <div class="row">
+  <div class="n">01</div>
+  <div>
+    <p class="claim"><span class="src">arXiv —</span> Continuously refreshed, contamination-free live questions expose where frontier LLMs still trail human superforecasters on Brier calibration.</p>
+    <a class="ttl" href="https://arxiv.org/abs/2409.19839">ForecastBench: A Dynamic Benchmark of AI Forecasting Capabilities</a>
+  </div>
+</div>
+<div class="row">
+  <div class="n">02</div>
+  <div>
+    <p class="claim"><span class="src">arXiv —</span> Retrieval-augmented LLM ensembles with extremalized aggregation match human crowd accuracy across real-world forecasting tournaments.</p>
+    <a class="ttl" href="https://arxiv.org/abs/2402.18563">Approaching Human-Level Forecasting with Language Models</a>
+  </div>
+</div>
+<div class="row">
+  <div class="n">03</div>
+  <div>
+    <p class="claim"><span class="src">arXiv —</span> Pairing human forecasters with a superforecasting-prompted LLM assistant cuts Brier error by 24% to 41% in randomized trials.</p>
+    <a class="ttl" href="https://arxiv.org/abs/2402.07862">LLM Assistants Improve Human Forecasting Accuracy</a>
+  </div>
+</div>
+<div class="row">
+  <div class="n">04</div>
+  <div>
+    <p class="claim"><span class="src">arXiv —</span> Live head-to-head tournaments show human superforecasters still beat frontier LLMs on rapid belief updating and rare tail events.</p>
+    <a class="ttl" href="https://arxiv.org/abs/2507.04562">Evaluating LLMs on Real-World Forecasting Against Human Superforecasters</a>
+  </div>
+</div>
+<div class="row">
+  <div class="n">05</div>
+  <div>
+    <p class="claim"><span class="src">arXiv —</span> Controlled simulated-world shocks measure probabilistic calibration and Bayesian updating immediately without waiting months for resolution.</p>
+    <a class="ttl" href="https://arxiv.org/abs/2606.18686">ForecastBench-Sim: A Simulated-World Forecasting Benchmark</a>
+  </div>
+</div>
+<div class="row">
+  <div class="n">06</div>
+  <div>
+    <p class="claim"><span class="src">LessWrong · Metaculus —</span> Operational forecasting agents depend more on crisp question decomposition, outside-view base rates, and current data retrieval than raw model size.</p>
+    <a class="ttl" href="https://www.lesswrong.com/posts/oiPMkca25zgcdJTBC/autocast-metaculus-ai-forecasting-agent">Autocast: Metaculus&#x27; AI Forecasting Agent</a>
+  </div>
+</div>
+    </div>
+  </div>
+</section><section class="topic" id="fundamental-investment-harness">
+  <div class="topic-head">
+    <h2><span class="idx">03</span>Building a Harness for Fundamental Investments</h2>
+    <span class="tmeta">0 new of 0 scanned · 6/8 best</span>
+  </div>
+  <p class="topic-desc">Designing agent harnesses, context management, structured tool chains, verification gates, and evaluation suites for fundamental equity research — SEC filings, earnings transcripts, valuation models, thesis tracking, catalyst analysis, and long-running investment workflows.</p>
+  <div class="cols">
+    <div class="col">
+      <div class="col-head"><h3>Newest</h3><span>daily · cap 5</span></div>
+      <p class="quiet">Nothing new cleared the bar today.</p>
+    </div>
+    <div class="col">
+      <div class="col-head"><h3>Best</h3><span>evergreen canon · 6/8</span></div>
+      <div class="row">
+  <div class="n">01</div>
+  <div>
+    <p class="claim"><span class="src">Anthropic Engineering —</span> Explicit initializer artifacts, structured progress logs, and verification gates keep multi-session agents coherent when context windows reset.</p>
+    <a class="ttl" href="https://www.anthropic.com/research/effective-harnesses-for-long-running-agents">Effective Harnesses for Long-Running Agents</a>
+  </div>
+</div>
+<div class="row">
+  <div class="n">02</div>
+  <div>
+    <p class="claim"><span class="src">Anthropic Research —</span> Composable workflows like orchestrator-workers and evaluator-optimizer beat open-ended autonomous loops for structured analytical tasks.</p>
+    <a class="ttl" href="https://www.anthropic.com/research/building-effective-agents">Building Effective AI Agents</a>
+  </div>
+</div>
+<div class="row">
+  <div class="n">03</div>
+  <div>
+    <p class="claim"><span class="src">arXiv —</span> Chain-of-thought LLMs reading standardized financial statements match or beat human analysts on earnings direction and complement quant models.</p>
+    <a class="ttl" href="https://arxiv.org/abs/2407.17866">Financial Statement Analysis with Large Language Models</a>
+  </div>
+</div>
+<div class="row">
+  <div class="n">04</div>
+  <div>
+    <p class="claim"><span class="src">Fundamental Research Labs —</span> Evaluating equity agents on thesis-driven catalysts separates genuine fundamental skill from hidden market beta and lucky timing.</p>
+    <a class="ttl" href="https://fundamentalresearchlabs.com/research/catalyst-bench">Catalyst Bench: Can AI Agents Generate Fundamental Alpha?</a>
+  </div>
+</div>
+<div class="row">
+  <div class="n">05</div>
+  <div>
+    <p class="claim"><span class="src">arXiv —</span> Structured benchmarks over real filings and financial tools expose arithmetic, ratio, and context-retrieval failures invisible in text-only QA.</p>
+    <a class="ttl" href="https://arxiv.org/abs/2603.19225">FinTradeBench: A Financial Reasoning Benchmark for LLMs</a>
+  </div>
+</div>
+<div class="row">
+  <div class="n">06</div>
+  <div>
+    <p class="claim"><span class="src">GitHub + arXiv —</span> Separating fundamental analysts, sentiment readers, and bull-bear debaters provides an open-source reference blueprint for investment harnesses.</p>
+    <a class="ttl" href="https://github.com/TauricResearch/TradingAgents">TradingAgents: Multi-Agents LLM Financial Trading Framework</a>
+  </div>
+</div>
+    </div>
+  </div>
+</section><section class="topic" id="knowledge-graphs">
+  <div class="topic-head">
+    <h2><span class="idx">04</span>Knowledge Graphs</h2>
+    <span class="tmeta">0 new of 0 scanned · 6/8 best</span>
+  </div>
+  <p class="topic-desc">Knowledge graph construction, temporal and dynamic graphs for LLM agent memory (Graphiti/Zep, GraphRAG, HippoRAG, LightRAG), entity resolution, schema-driven extraction, and economic, supply-chain, or peer-network knowledge graphs that beat no-graph baselines.</p>
+  <div class="cols">
+    <div class="col">
+      <div class="col-head"><h3>Newest</h3><span>daily · cap 5</span></div>
+      <p class="quiet">Nothing new cleared the bar today.</p>
+    </div>
+    <div class="col">
+      <div class="col-head"><h3>Best</h3><span>evergreen canon · 6/8</span></div>
+      <div class="row">
+  <div class="n">01</div>
+  <div>
+    <p class="claim"><span class="src">arXiv + GitHub —</span> Bi-temporal knowledge graphs track when facts became valid and expired, beating static vector memory on multi-hop agent recall.</p>
+    <a class="ttl" href="https://arxiv.org/abs/2501.13956">Zep: A Temporal Knowledge Graph Architecture for Agent Memory</a>
+  </div>
+</div>
+<div class="row">
+  <div class="n">02</div>
+  <div>
+    <p class="claim"><span class="src">arXiv + GitHub —</span> Hierarchical entity-graph community summaries answer corpus-wide sensemaking questions where chunked vector RAG breaks down.</p>
+    <a class="ttl" href="https://arxiv.org/abs/2404.16130">From Local to Global: A GraphRAG Approach to Query-Focused Summarization</a>
+  </div>
+</div>
+<div class="row">
+  <div class="n">03</div>
+  <div>
+    <p class="claim"><span class="src">arXiv —</span> Pairing knowledge-graph Personalized PageRank with dense passage nodes improves multi-hop factual recall without retraining weights.</p>
+    <a class="ttl" href="https://arxiv.org/abs/2502.14802">From RAG to Memory: Non-Parametric Continual Learning for Large Language Models (HippoRAG 2)</a>
+  </div>
+</div>
+<div class="row">
+  <div class="n">04</div>
+  <div>
+    <p class="claim"><span class="src">arXiv + GitHub —</span> Dual-level entity and relation indexing delivers graph-guided retrieval at a fraction of GraphRAG&#x27;s indexing and query cost.</p>
+    <a class="ttl" href="https://arxiv.org/abs/2410.05779">LightRAG: Simple and Fast Retrieval-Augmented Generation</a>
+  </div>
+</div>
+<div class="row">
+  <div class="n">05</div>
+  <div>
+    <p class="claim"><span class="src">arXiv —</span> Uncertainty-guided multi-agent extraction builds higher-precision supply-chain knowledge graphs by targeting unresolved entity links.</p>
+    <a class="ttl" href="https://arxiv.org/abs/2605.26835">Helicase: Uncertainty-Guided Supply Chain Knowledge Graph Construction with Autonomous Multi-Agent LLMs</a>
+  </div>
+</div>
+<div class="row">
+  <div class="n">06</div>
+  <div>
+    <p class="claim"><span class="src">arXiv —</span> Propagating LLM-extracted corporate events through dynamic financial communities yields predictive cross-entity signals beyond single-firm features.</p>
+    <a class="ttl" href="https://arxiv.org/abs/2607.10932">LLM-Enhanced Dynamic Financial Knowledge Graphs for Cross-Entity Investment Signals</a>
+  </div>
+</div>
+    </div>
+  </div>
+</section>
+<div class="foot"><a href="https://github.com/neoyipeng2018/research-tape/tree/main/tape">archive</a><a href="https://github.com/neoyipeng2018/research-tape/tree/main/best">best canon</a><a href="https://github.com/neoyipeng2018/research-tape/blob/main/config.yaml">config.yaml</a><a href="feed.xml">rss</a><a href="https://feedrabbit.com/subscriptions/new?url=https://neoyipeng2018.github.io/research-tape/feed.xml">email</a></div>
 </html>

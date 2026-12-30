@@ -1,87 +1,87 @@
 #!/usr/bin/env python3
-"""Pass 2 — selection and the claim, then the day's tape file. SPEC.md §3.3-3.4.
+"""Pass 2 — select Newest survivors per topic and write sharp 1-sentence claims/takeaways.
 
-The bar is `threshold` and `cap` out of taste.md, never a constant here: score >= threshold,
-then the cap. One bar and one lane list — no per-source floor and no per-source bar, because
-over five real days arXiv cleared 7 twice as often as SSRN and took 13 of 20 slots anyway.
-
-The judge runs once, over survivors only. The hard rules in the prompt are the product: without
-them 4 of 6 sentences came back as semicolon-joined summaries. They are re-checked here on the
-way out, so a sentence that breaks them is malformed and retried rather than published.
-
-A day where nothing clears the bar writes an empty tape file. A thin day publishes under the cap.
-Filler is never written to fill the page.
+Writes `tape/YYYY-MM-DD.json` in v2 multi-topic format.
+- Each topic takes candidates with score >= threshold, capped at `topic.newest_cap`.
+- If the exact same item (by key or canonical URL) cleared in two topics on the same day,
+  it is assigned to the topic where it scored highest (tie-breaking by config topic order).
+- One batched LLM call writes a crisp 1-sentence claim/takeaway (<= 25 words, no semicolons,
+  no banned openers, no hype words) for all surviving items across topics.
 """
-import argparse, datetime, json, os, re, sys
+import argparse, collections, datetime, json, os, re, sys
 
-from triage import Fatal, Retry, block, payload, run, same_ids   # the judge plumbing, from pass 1
-from lane import contributed   # which lanes reached the pool, for the tape
+from config import load_config
+from dedup import canon_url, norm_key
+from lane import configured_lanes, contributed
+from triage import Fatal, Retry, payload, run, same_ids
 
-# The rules below are also prose inside PROMPT, where the judge reads them; both say 25 words and
-# the same five openers, and a change to one is a change to both.
 WORDS = 25
-OPENERS = ("researchers", "this paper", "the authors", "a novel", "a framework")
+OPENERS = ("researchers", "this paper", "the authors", "this post", "this article",
+           "a novel", "a framework")
 HYPE = ("novel", "groundbreaking", "cutting-edge", "revolutionary", "powerful", "robust")
 SYSTEM = "You are a research-tape claim writer. Return only the requested structured output."
 
-# SPEC.md §3.3 verbatim, except the output block: the spec wrote JSONL, which cannot come back
-# through --json-schema, so pass 1's `{"scores": [...]}` envelope shape is used instead. §3.3 also
-# passes the abstract whole — on a survivor it is the evidence the claim has to be supported by.
-PROMPT = """For each paper below, write the single sentence that goes on a daily research tape
-read by a quant/ML practitioner. The sentence IS the product.
+PROMPT = """For each item below (paper, blog post, repo, or discussion), write the single sentence
+that goes on a daily research tape for a practitioner working on the listed topic.
+The sentence IS the product.
 
-It must ASSERT A CLAIM — something a reader could disagree with — not summarise the paper.
-If you cannot find a claim in the abstract, say plainly what is missing; that is also a claim.
+It must ASSERT A CLAIM OR CONCRETE TAKEAWAY — something specific the reader can apply, test,
+or disagree with — not a vague summary.
 
 Hard rules:
 - One sentence, 25 words maximum.
 - NO SEMICOLONS. If you reach for one, you are summarising two things instead of claiming one.
-- Never open with "researchers", "this paper", "the authors", "a novel", "a framework".
+- Never open with "researchers", "this paper", "the authors", "this post", "this article", "a novel", "a framework".
 - No hype words: novel, groundbreaking, cutting-edge, revolutionary, powerful, robust.
-- Claim only what the abstract supports. Conditional finding, conditional sentence.
+- Claim only what the snippet/abstract supports. Conditional finding, conditional sentence.
 
-Return one entry per paper, and nothing else:
+Return one entry per item, and nothing else:
 {{"claims": [{{"id": <int>, "sentence": "<the sentence>"}}]}}
 
-PAPERS
-{papers}
+ITEMS
+{items}
 """
 
 
-def bar(path):
-    """threshold and cap out of taste.md ## Bar. validate-taste.sh has already refused anything
-    else; this reads, it does not re-validate."""
-    out = dict(l.split(":", 1) for l in block(path, "Bar") if ":" in l)
-    out = {k.strip(): v.strip() for k, v in out.items()}
-    try:
-        return int(out["threshold"]), int(out["cap"])
-    except (KeyError, ValueError):
-        sys.exit(f"{path}: ## Bar needs integer 'threshold:' and 'cap:' lines")
+def select_survivors(candidates, cfg):
+    """Select per-topic Newest survivors, avoiding duplicate links across topics on the same day."""
+    threshold = cfg["settings"]["threshold"]
+    topic_rank = {t["id"]: i for i, t in enumerate(cfg["topics"])}
+    caps = {t["id"]: t["newest_cap"] for t in cfg["topics"]}
+
+    # Assign any cross-topic duplicate to the topic where it scored highest.
+    best_slot = {}
+    for c in candidates:
+        if c.get("score", 0) < threshold or c.get("topic") not in topic_rank:
+            continue
+        identity = canon_url(c.get("link")) or norm_key(c["key"])
+        rank = (-c["score"], topic_rank[c["topic"]], c["key"])
+        if identity not in best_slot or rank < best_slot[identity][0]:
+            best_slot[identity] = (rank, c)
+
+    by_topic = collections.defaultdict(list)
+    for _, c in best_slot.values():
+        by_topic[c["topic"]].append(c)
+
+    out = {}
+    for t in cfg["topics"]:
+        tid = t["id"]
+        rows = sorted(by_topic.get(tid) or [], key=lambda c: (-c["score"], c["key"]))
+        out[tid] = rows[:caps[tid]]
+    return out
 
 
-def survivors(candidates, threshold, cap):
-    """The bar, then the cap, in publish order — score descending, then key, re-established here
-    so the cap cuts the tail of a genuine tie the same way whatever order the file arrives in."""
-    cleared = sorted((c for c in candidates if c["score"] >= threshold),
-                     key=lambda c: (-c["score"], c["key"]))
-    return cleared[:cap]
-
-
-def prompt(papers):
+def prompt(items, topic_names):
     lines = []
-    for i, c in enumerate(papers, 1):
+    for i, c in enumerate(items, 1):
         abstract = re.sub(r"\s+", " ", c.get("abstract") or "").strip()
-        lines.append(f"[{i}] ({c['source']}) {c['title']}\n{abstract}")
-    return PROMPT.format(papers="\n\n".join(lines))
+        src = c.get("source_detail") or c.get("source") or "Web"
+        tname = topic_names.get(c["topic"], c["topic"])
+        lines.append(f"[{i}] [{tname}] ({src}) {c['title']}\n{abstract}")
+    return PROMPT.format(items="\n\n".join(lines))
 
 
 def check(sentence):
-    """The hard rules, re-read on the way out. A sentence that breaks one is malformed: the rules
-    are what make the sentence a claim rather than a summary.
-
-    A second sentence is a stop after a whole word, then a capital: "U.S. equities", "et al. 2026"
-    and "Dr. Chen" break on an initial or a short abbreviation and stay one sentence.
-    """
     if ";" in sentence:
         return "semicolon"
     if re.search(r"[^\s.]{3,}[.?!]\s+[\"(\[]*[A-Z]", sentence):
@@ -97,7 +97,6 @@ def check(sentence):
 
 
 def parse(proc, ids):
-    """Pass 2's entries: one sentence per surviving paper, every hard rule re-checked."""
     got = payload(proc, "claims")
     out = {}
     for c in got:
@@ -107,9 +106,6 @@ def parse(proc, ids):
         sentence = " ".join(c["sentence"].split())
         bad = check(sentence)
         if bad:
-            # Retried, not dropped: a rule-breaking sentence is a summary, and a summary on the
-            # tape is worse than a short tape. Three clean re-rolls of the whole batch, then the
-            # day goes dark like any other MALFORMED_OUTPUT (§9).
             raise Retry(f"MALFORMED_OUTPUT: sentence {c['id']} breaks a hard rule ({bad}): "
                         f"{sentence[:120]}")
         out[c["id"]] = sentence
@@ -117,45 +113,84 @@ def parse(proc, ids):
     return out
 
 
-def claims(papers, schema):
-    ids = set(range(1, len(papers) + 1))
-    written = run(prompt(papers), schema, lambda p: parse(p, ids), "claim", SYSTEM)
-    return [{"key": c["key"], "source": c["source"], "link": c["link"], "title": c["title"],
-             "claim": written[i]} for i, c in enumerate(papers, 1)]
+def write_claims(survivors_by_topic, cfg, schema):
+    flat = []
+    for t in cfg["topics"]:
+        flat.extend(survivors_by_topic.get(t["id"]) or [])
+    if not flat:
+        return {}
+    topic_names = {t["id"]: t["name"] for t in cfg["topics"]}
+    ids = set(range(1, len(flat) + 1))
+    written = run(prompt(flat, topic_names), schema, lambda p: parse(p, ids), "claim", SYSTEM)
+    by_topic = collections.defaultdict(list)
+    for i, c in enumerate(flat, 1):
+        by_topic[c["topic"]].append({
+            "key": c["key"],
+            "source": c["source"],
+            "source_detail": c.get("source_detail") or c["source"],
+            "link": c["link"],
+            "title": c["title"],
+            "claim": written[i],
+            "score": c["score"],
+            "published": c.get("published") or "",
+        })
+    return by_topic
+
+
+def build_tape(candidates, cfg, schema, day):
+    survivors_by_topic = select_survivors(candidates, cfg)
+    claimed_by_topic = write_claims(survivors_by_topic, cfg, schema)
+    scanned_by_topic = collections.Counter(c.get("topic") for c in candidates)
+
+    topics_out = []
+    for t in cfg["topics"]:
+        tid = t["id"]
+        topics_out.append({
+            "id": tid,
+            "name": t["name"],
+            "description": t["description"],
+            "scanned": scanned_by_topic.get(tid, 0),
+            "newest": claimed_by_topic.get(tid, []),
+            "best_updated": [],
+        })
+    return {
+        "version": 2,
+        "date": day,
+        "scanned": len(candidates),
+        "lanes": contributed(candidates),
+        "expected_lanes": configured_lanes(cfg),
+        "topics": topics_out,
+    }
 
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--in", dest="src", help="the day's scored candidates (default stdin)")
+    p.add_argument("--in", dest="src", help="scored candidates file (default stdin)")
     p.add_argument("--tape-dir", default="tape")
-    p.add_argument("--taste", default="taste.md")
+    p.add_argument("--config", default="config.yaml")
     p.add_argument("--schema", default="schema/claim.json")
-    p.add_argument("--date", help="the day being built, YYYY-MM-DD (default today, UTC)")
+    p.add_argument("--date", help="the day being built, YYYY-MM-DD (default today UTC)")
     a = p.parse_args()
+
     day = a.date or datetime.datetime.now(datetime.timezone.utc).date().isoformat()
-    threshold, cap = bar(a.taste)
-    with (open(a.src) if a.src else sys.stdin) as f:
+    cfg = load_config(a.config)
+    with (open(a.src, encoding="utf-8") if a.src else sys.stdin) as f:
         candidates = json.load(f)
-    papers = survivors(candidates, threshold, cap)
-    items = []
-    if papers:
-        with open(a.schema) as f:
-            schema = f.read()
-        try:
-            items = claims(papers, schema)
-        except Fatal as e:
-            sys.exit(f"claim: {e}")   # dark day: write nothing, commit nothing (§9)
-    print(f"claim: {len(items)} published of {len(candidates)} scanned"
-          f" (bar {threshold}, cap {cap})", file=sys.stderr)
+    with open(a.schema, encoding="utf-8") as f:
+        schema = f.read()
+
+    try:
+        tape = build_tape(candidates, cfg, schema, day)
+    except Fatal as e:
+        sys.exit(f"claim: {e}")
+
+    total_pub = sum(len(t["newest"]) for t in tape["topics"])
+    print(f"claim: {total_pub} published across {len(tape['topics'])} topics "
+          f"of {tape['scanned']} scanned (bar {cfg['settings']['threshold']})", file=sys.stderr)
     out = os.path.join(a.tape_dir, f"{day}.json")
     os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
-    with open(out, "w") as f:
-        # `lanes` is which lanes actually reached the pool this day, not which ones exist.
-        # It is on the tape and not just the vote issue because the page re-renders from these
-        # files every morning, and because the taste ledger argues from votes — a vote cast on
-        # a degraded day was cast on a tape drawn from half the intended pool (docs/adr/0001).
-        json.dump({"date": day, "scanned": len(candidates), "lanes": contributed(candidates),
-                   "items": items}, f, indent=1, ensure_ascii=False)
+    with open(out, "w", encoding="utf-8") as f:
+        json.dump(tape, f, indent=1, ensure_ascii=False)
         f.write("\n")
 
 

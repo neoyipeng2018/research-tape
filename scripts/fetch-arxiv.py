@@ -1,52 +1,30 @@
 #!/usr/bin/env python3
-"""The arXiv lane: one call, trailing 7 days, candidates out. SPEC.md §1.1.
+"""The arXiv lane: one call per topic with an arXiv query, trailing window_days.
 
-The query lives in taste.md (## Queries, the `arxiv:` line), never here. One request per
-run, so the 1 req/3s ToU limit needs no pacing. An unreachable or garbage arXiv degrades
-to zero candidates and exit 0 — the day publishes from Crossref alone (§9).
+Preserves every hard-won rule from SPEC.md §1.1:
+- Day-stamped trailing window (never minute-stamped, to hit arXiv's Fastly cache).
+- Automatic curl retry on HTTP 406 (urllib header fingerprint workaround).
+- Polite 3-second pause between requests (arXiv ToU: 1 req / 3s).
+- Degrades cleanly to [] + note on transport failure.
 """
-import argparse, datetime, json, os, re, subprocess, sys, urllib.error, urllib.parse, urllib.request
+import argparse, datetime, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 
-from lane import dead_days   # one streak counter for both lanes
+from config import load_config
+from lane import dead_days
 
-API = "https://export.arxiv.org/api/query"  # http:// 301s
+API = "https://export.arxiv.org/api/query"
 ATOM = "{http://www.w3.org/2005/Atom}"
-UA = "research-tape/0.1 (https://github.com/neoyipeng2018/research-tape)"
+UA = "research-tape/0.2 (https://github.com/neoyipeng2018/research-tape)"
 HEADERS = {"User-Agent": UA, "Accept": "application/atom+xml,text/xml;q=0.9,*/*;q=0.8"}
-WINDOW_DAYS = 7  # never one day: the search index runs ~3 days behind announcements
 TIMEOUT = 60
-KEY = re.compile(r"\A(?:[a-z-]+(?:\.[A-Z]{2})?/)?\d{4,7}\.?\d{3,5}\Z")  # new and legacy ids
+MAX_RESULTS = 200
+KEY = re.compile(r"\A(?:[a-z-]+(?:\.[A-Z]{2})?/)?\d{4,7}\.?\d{3,5}\Z")
 
 
-def taste_query(path):
-    """The `arxiv:` line of ## Queries, indented continuations folded in."""
-    line = []
-    section = False
-    with open(path) as f:
-        for raw in f:
-            if raw.startswith("## "):
-                section = raw.strip() == "## Queries"
-            elif section and raw.startswith("arxiv: "):
-                line = [raw[len("arxiv: "):]]
-            elif line and raw[:1].isspace():   # any indent continues, as validate-taste.sh reads it
-                line.append(raw)
-            elif line:
-                break
-    if not line:
-        sys.exit(f"{path}: ## Queries has no 'arxiv: ' line")
-    return " ".join(s.strip() for s in line)
-
-
-def search_query(expr, now):
-    """The window, stamped to the *day* and not the minute. A minute stamp makes the URL
-    unique on every run, so every run is a guaranteed Fastly cache miss at arXiv's edge —
-    and a miss is what gets refused (docs/adr/0001). Rounded, the day's runs share one URL
-    and so does every other q-fin harvester asking the same thing. The end of today rather
-    than this minute, so the window never excludes a paper submitted an hour ago."""
-    since = now - datetime.timedelta(days=WINDOW_DAYS)
-    return (f"({expr}) AND submittedDate:"
-            f"[{since:%Y%m%d}0000 TO {now:%Y%m%d}2359]")
+def search_query(expr, now, window_days=7):
+    since = now - datetime.timedelta(days=window_days)
+    return f"({expr}) AND submittedDate:[{since:%Y%m%d}0000 TO {now:%Y%m%d}2359]"
 
 
 def strip_v(s):
@@ -57,45 +35,46 @@ def flat(s):
     return re.sub(r"\s+", " ", s or "").strip()
 
 
-def parse(xml):
-    """Atom -> candidate records: key, source, title, abstract, link."""
+def parse(xml, topic_id):
+    """Atom XML -> candidate records for a topic."""
     out = []
     for e in ET.fromstring(xml).iter(ATOM + "entry"):
         aid = e.findtext(ATOM + "id", "").split("/abs/")
-        key = strip_v(aid[1]) if len(aid) == 2 else ""
+        raw_id = strip_v(aid[1]) if len(aid) == 2 else ""
         abstract = flat(e.findtext(ATOM + "summary"))
-        # arXiv answers a bad query with HTTP 200 and a well-formed feed whose one entry is an
-        # error, id `.../api/errors#...`. No /abs/, no key, dropped here. An abstract-less entry
-        # goes too: its fingerprint is the empty set and §2 divides by the union.
-        if not KEY.match(key) or not abstract:
+        if not KEY.match(raw_id) or not abstract:
             continue
+        pub = (e.findtext(ATOM + "published") or "")[:10]
         out.append({
-            "key": key,
+            "key": f"arxiv:{raw_id}",
+            "topic": topic_id,
             "source": "arXiv",
+            "source_detail": "arXiv",
             "title": flat(e.findtext(ATOM + "title")),
             "abstract": abstract,
-            "link": f"https://arxiv.org/abs/{key}",
+            "link": f"https://arxiv.org/abs/{raw_id}",
+            "published": pub,
         })
     return out
 
 
 def curl(url):
-    """The same URL through curl, which is preinstalled on ubuntu-latest. arXiv's edge
-    refused stdlib urllib from the runner for ten days while curl to the same URL was
-    reported working elsewhere: urllib's header set and ordering are a fingerprint, and
-    this is the cheap way to stop matching it without taking on a pip dependency."""
-    p = subprocess.run(["curl", "-sSLf", "--max-time", str(TIMEOUT), "-A", UA,
-                        "-H", "Accept: " + HEADERS["Accept"], url],
-                       capture_output=True)
+    p = subprocess.run(
+        ["curl", "-sSLf", "--max-time", str(TIMEOUT), "-A", UA,
+         "-H", "Accept: " + HEADERS["Accept"], url],
+        capture_output=True,
+    )
     if p.returncode:
         raise OSError(f"curl exit {p.returncode}: {p.stderr.decode(errors='replace').strip()}")
     return p.stdout
 
 
-def fetch(expr, now):
+def fetch_xml(expr, now, window_days=7):
     url = API + "?" + urllib.parse.urlencode({
-        "search_query": search_query(expr, now),
-        "max_results": 2000,   # arXiv's documented per-request cap, not over it
+        "search_query": search_query(expr, now, window_days),
+        "max_results": MAX_RESULTS,
+        "sortBy": "submittedDate",
+        "sortOrder": "descending",
     })
     req = urllib.request.Request(url, headers=HEADERS)
     try:
@@ -104,45 +83,60 @@ def fetch(expr, now):
     except urllib.error.HTTPError as e:
         if e.code != 406:
             raise
-        print(f"arxiv: 406 from urllib, retrying the same URL through curl", file=sys.stderr)
+        print("arxiv: 406 from urllib, retrying via curl", file=sys.stderr)
         return curl(url)
 
 
-def lane(taste, now, candidates_dir="candidates"):
-    """(candidates, note). A dead or garbage lane degrades to no candidates and a note for the
-    vote issue rather than taking the day dark. SPEC.md §9."""
-    expr = taste_query(taste)  # a bad taste.md is fatal, and the validator ran first
-    try:
-        items = parse(fetch(expr, now))
-    except (OSError, ET.ParseError) as e:   # URLError and TimeoutError are OSErrors
-        note = f"arXiv lane unreachable: {e.__class__.__name__}: {e}"
-    else:
-        if items:
-            return items, ""
-        note = "arXiv lane returned nothing usable"
-    d = dead_days(candidates_dir, "arXiv")
-    return [], note + (f" — {d + 1} days running with no arXiv candidates" if d else "")
+def fetch_lane(cfg, now, candidates_dir="candidates", pause=3.0):
+    """Fetch arXiv candidates for every topic with an arxiv source. Returns (items, notes)."""
+    window_days = cfg["settings"]["window_days"]
+    arxiv_topics = [t for t in cfg["topics"] if "arxiv" in t["sources"]]
+    if not arxiv_topics:
+        return [], []
+
+    items, errors = [], []
+    for idx, t in enumerate(arxiv_topics):
+        if idx > 0 and pause > 0:
+            time.sleep(pause)
+        expr = t["sources"]["arxiv"]["query"]
+        try:
+            got = parse(fetch_xml(expr, now, window_days), t["id"])
+            items.extend(got)
+        except (OSError, ET.ParseError) as e:
+            errors.append(f"{t['id']}: {e.__class__.__name__}: {e}")
+
+    notes = []
+    if not items:
+        d = dead_days(candidates_dir, "arXiv")
+        reason = "; ".join(errors) if errors else "returned nothing usable"
+        suffix = f" — {d + 1} days running with no arXiv candidates" if d else ""
+        notes.append(f"arXiv lane degraded: {reason}{suffix}")
+    elif errors:
+        notes.append(f"arXiv partial error ({'; '.join(errors)})")
+    return items, notes
 
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--taste", default="taste.md")
-    p.add_argument("--out", help="write the JSON array here (default stdout)")
-    p.add_argument("--notes", help="append a degraded-lane note here, for the vote issue (§6)")
-    p.add_argument("--candidates", default="candidates",
-                   help="stored candidates, read only to count how long this lane has been dead")
+    p.add_argument("--config", default="config.yaml")
+    p.add_argument("--out", help="write JSON array here (default stdout)")
+    p.add_argument("--notes", help="append status notes here")
+    p.add_argument("--candidates", default="candidates")
     a = p.parse_args()
-    items, note = lane(a.taste, datetime.datetime.now(datetime.timezone.utc), a.candidates)
+
+    cfg = load_config(a.config)
+    items, notes = fetch_lane(cfg, datetime.datetime.now(datetime.timezone.utc), a.candidates)
+    print(f"arxiv: {len(items)} candidates", file=sys.stderr)
+    if notes and a.notes:
+        with open(a.notes, "a", encoding="utf-8") as f:
+            for n in notes:
+                f.write(" ".join(n.split()) + "\n")
     text = json.dumps(items, indent=1, ensure_ascii=False) + "\n"
-    print(note or f"arxiv: {len(items)} candidates", file=sys.stderr)
-    if note and a.notes:
-        with open(a.notes, "a") as f:   # the vote issue is the only place a degraded lane shows
-            f.write(" ".join(note.split()) + "\n")
     if not a.out:
         sys.stdout.write(text)
         return
     os.makedirs(os.path.dirname(a.out) or ".", exist_ok=True)
-    with open(a.out, "w") as f:
+    with open(a.out, "w", encoding="utf-8") as f:
         f.write(text)
 
 

@@ -3,831 +3,831 @@
 <channel>
   <title>Research Tape</title>
   <link>https://neoyipeng2018.github.io/research-tape/</link>
-  <description>A daily AI-in-finance research tape: arXiv and SSRN, six items or fewer.</description>
+  <description>Daily newest and best research tape across: Auto-Research for Investments, Judgmental Forecasting, Building a Harness for Fundamental Investments, Knowledge Graphs.</description>
   <language>en</language>
   <item>
     <title>From Reports to Portfolios: LLM-Based Stock Selection and the Value of Timely Execution</title>
     <link>https://www.ssrn.com/abstract=7878478</link>
-    <description>Execution delays and trading costs reduce LLM four-factor alpha from 10.47% to insignificant 1.37%.</description>
+    <description>SSRN — Execution delays and trading costs reduce LLM four-factor alpha from 10.47% to insignificant 1.37%.</description>
     <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7878478</guid>
   </item>
   <item>
     <title>How Much Does the Fill Model Matter? Fill Realism, Volume Matching and Placebo Tests in Market-Making Simulations on Binance Perpetuals</title>
     <link>https://arxiv.org/abs/2612.43433</link>
-    <description>Tick-aware queue modeling turns a naive +341 USDT profit into a 191 USDT loss.</description>
+    <description>arXiv — Tick-aware queue modeling turns a naive +341 USDT profit into a 191 USDT loss.</description>
     <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.43433</guid>
   </item>
   <item>
     <title>QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks</title>
     <link>https://arxiv.org/abs/2612.44333</link>
-    <description>The best agent reaches only 61.7% pass@1 on QF-Bench.</description>
+    <description>arXiv — The best agent reaches only 61.7% pass@1 on QF-Bench.</description>
     <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.44333</guid>
   </item>
   <item>
     <title>When Markets Learn from Themselves: AI Traders, Original Research, and the Informativeness of Prediction-market Prices</title>
     <link>https://www.ssrn.com/abstract=7829224</link>
-    <description>Prediction-market price informativeness depends on AI trader predictability, not AI accuracy.</description>
+    <description>SSRN — Prediction-market price informativeness depends on AI trader predictability, not AI accuracy.</description>
     <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7829224</guid>
   </item>
   <item>
     <title>Agentic Asset Pricing</title>
     <link>https://www.ssrn.com/abstract=7831418</link>
-    <description>Standard adjustments almost always declare discoveries when agentic search finds nothing predictable.</description>
+    <description>SSRN — Standard adjustments almost always declare discoveries when agentic search finds nothing predictable.</description>
     <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7831418</guid>
   </item>
   <item>
     <title>Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents</title>
     <link>https://arxiv.org/abs/2612.45911</link>
-    <description>Profitable rebalances mislead LLM agents even when passive holding earned more.</description>
+    <description>arXiv — Profitable rebalances mislead LLM agents even when passive holding earned more.</description>
     <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.45911</guid>
   </item>
   <item>
     <title>AlphaCheck: What Standard Evaluations Miss in LLM-Based Alpha Mining</title>
     <link>https://arxiv.org/abs/2612.42080</link>
-    <description>After fifteen model calls, LLM alpha-search frameworks show no consistent gain over a naive loop.</description>
+    <description>arXiv — After fifteen model calls, LLM alpha-search frameworks show no consistent gain over a naive loop.</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.42080</guid>
   </item>
   <item>
     <title>When Backtests Lie: Execution Assumptions in Learned Market Making</title>
     <link>https://arxiv.org/abs/2612.42444</link>
-    <description>With corrected queue-fill simulation, no passive ES strategy shows positive gross edge even at 0.1 ms latency.</description>
+    <description>arXiv — With corrected queue-fill simulation, no passive ES strategy shows positive gross edge even at 0.1 ms latency.</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.42444</guid>
   </item>
   <item>
     <title>Agent Labels versus Strategy Instructions in a Multi-Agent LLM System: Pre-Registered Replicate-Controlled and Common-Input Evidence from Equity Trading</title>
     <link>https://www.ssrn.com/abstract=7829711</link>
-    <description>Specialised prompts increased worker differentiation, but pool differentiation changed negligibly and insignificantly.</description>
+    <description>SSRN — Specialised prompts increased worker differentiation, but pool differentiation changed negligibly and insignificantly.</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7829711</guid>
   </item>
   <item>
     <title>Auditing Directional Forecasts in a Financial LLM Agent: Evidence from Three Markets and a Protocol for Testing Outcome Memory</title>
     <link>https://www.ssrn.com/abstract=7829718</link>
-    <description>Recorded LLM forecast accuracy cannot isolate the model’s contribution from report timing and reference choice.</description>
+    <description>SSRN — Recorded LLM forecast accuracy cannot isolate the model’s contribution from report timing and reference choice.</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7829718</guid>
   </item>
   <item>
     <title>State-Conditional Trading Behavior Across Onchain Execution Identities</title>
     <link>https://arxiv.org/abs/2612.41768</link>
-    <description>Address-specific responses to market state improve onchain swap forecasts, but a simple past-trading rule captures most of that gain.</description>
+    <description>arXiv — Address-specific responses to market state improve onchain swap forecasts, but a simple past-trading rule captures most of that gain.</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.41768</guid>
   </item>
   <item>
     <title>From Metals to Chips to Compute: Preregistered Tail Forecasts and Shock Cascades with a Topology-Conditioned Generative Model</title>
     <link>https://arxiv.org/abs/2612.41993</link>
-    <description>PHINN-2 shows no significant tail-forecast edge over classical volatility models, and its topology component is unsupported.</description>
+    <description>arXiv — PHINN-2 shows no significant tail-forecast edge over classical volatility models, and its topology component is unsupported.</description>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.41993</guid>
   </item>
   <item>
     <title>Inference for Heavy-Tailed Transfer Entropy and Machine Learning Volatility Forecasts</title>
     <link>https://www.ssrn.com/abstract=7825938</link>
-    <description>No machine learner beats the heterogeneous autoregression for eight daily volatility forecasts out of sample.</description>
+    <description>SSRN — No machine learner beats the heterogeneous autoregression for eight daily volatility forecasts out of sample.</description>
     <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7825938</guid>
   </item>
   <item>
     <title>When Labels Are Scarce: Synthetic Supervision for Financial Text Analysis</title>
     <link>https://www.ssrn.com/abstract=7825304</link>
-    <description>Synthetic sentiment measures correlate with human benchmarks and predict three-day abnormal returns across earnings calls.</description>
+    <description>SSRN — Synthetic sentiment measures correlate with human benchmarks and predict three-day abnormal returns across earnings calls.</description>
     <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7825304</guid>
   </item>
   <item>
     <title>How Predictable are Hedge Fund Trades? Habit versus Selection in 13F Filings</title>
     <link>https://www.ssrn.com/abstract=7823458</link>
-    <description>Gradient boosting beats hedge fund habit baselines only for funds lacking a dominant trading direction.</description>
+    <description>SSRN — Gradient boosting beats hedge fund habit baselines only for funds lacking a dominant trading direction.</description>
     <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7823458</guid>
   </item>
   <item>
     <title>Supply Chain Lead-Lag Alpha via SEC 10-K/10-Q Textual Embeddings and Cross-asset Earnings Drift</title>
     <link>https://www.ssrn.com/abstract=7816078</link>
-    <description>Scaling customer positions by market volatility generated a 1.218 Sharpe without supplier-link information.</description>
+    <description>SSRN — Scaling customer positions by market volatility generated a 1.218 Sharpe without supplier-link information.</description>
     <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7816078</guid>
   </item>
   <item>
     <title>Lost in the Range: How Forecast Presentation Shapes Whether AI Financial Advice Mentions Cash-Flow Risk</title>
     <link>https://www.ssrn.com/abstract=7817778</link>
-    <description>Stating a cash shortfall probability significantly raised risk mentions when every displayed number was positive.</description>
+    <description>SSRN — Stating a cash shortfall probability significantly raised risk mentions when every displayed number was positive.</description>
     <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7817778</guid>
   </item>
   <item>
     <title>DeepCreditBench: A Benchmark for Corporate Credit Risk Assessment</title>
     <link>https://arxiv.org/abs/2612.39317</link>
-    <description>Seven of ten zero-shot LLMs caught under a quarter of defaults at a 0.5 threshold.</description>
+    <description>arXiv — Seven of ten zero-shot LLMs caught under a quarter of defaults at a 0.5 threshold.</description>
     <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.39317</guid>
   </item>
   <item>
     <title>Bringing Expert Judgment into AI Grading: Meta-Rubrics for Evaluating and Hill-Climbing Spreadsheet Agents</title>
     <link>https://arxiv.org/abs/2612.40017</link>
-    <description>Hill-climbing against the initial rubric increased illegible outputs passed from 8% to 21%.</description>
+    <description>arXiv — Hill-climbing against the initial rubric increased illegible outputs passed from 8% to 21%.</description>
     <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.40017</guid>
   </item>
   <item>
     <title>Does your AI Move your Money? Adoption and Impact of a Generative AI Investment Assistant</title>
     <link>https://www.ssrn.com/abstract=7815058</link>
-    <description>AI-generated investment advice raises retail returns by reducing trading rather than selecting outperforming funds.</description>
+    <description>SSRN — AI-generated investment advice raises retail returns by reducing trading rather than selecting outperforming funds.</description>
     <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7815058</guid>
   </item>
   <item>
     <title>HERMES: A Pre-trained Foundation Model for Intraday Forecasting</title>
     <link>https://arxiv.org/abs/2612.35709</link>
-    <description>A single pre-trained Transformer forecasts intraday volatility and volume across nearly 2000 stocks without per-stock calibration.</description>
+    <description>arXiv — A single pre-trained Transformer forecasts intraday volatility and volume across nearly 2000 stocks without per-stock calibration.</description>
     <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.35709</guid>
   </item>
   <item>
     <title>FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems</title>
     <link>https://arxiv.org/abs/2612.35728</link>
-    <description>Multi-agent delegation raises indirect prompt-injection success because relayed instructions are obeyed more often as trusted requests.</description>
+    <description>arXiv — Multi-agent delegation raises indirect prompt-injection success because relayed instructions are obeyed more often as trusted requests.</description>
     <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.35728</guid>
   </item>
   <item>
     <title>Online Queue-Position Estimation from Level-2 Order Books Using Level-3 Supervision</title>
     <link>https://arxiv.org/abs/2612.36065</link>
-    <description>Weighting queue-position training loss by impact cuts median position error from 6.57% to 2.98% across 71 equities.</description>
+    <description>arXiv — Weighting queue-position training loss by impact cuts median position error from 6.57% to 2.98% across 71 equities.</description>
     <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.36065</guid>
   </item>
   <item>
     <title>SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing</title>
     <link>https://arxiv.org/abs/2612.37911</link>
-    <description>Hierarchical agentic bond pricing improves accuracy most for illiquid bonds and in volatile regimes while expanding prediction coverage.</description>
+    <description>arXiv — Hierarchical agentic bond pricing improves accuracy most for illiquid bonds and in volatile regimes while expanding prediction coverage.</description>
     <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.37911</guid>
   </item>
   <item>
     <title>Firm Size, SEC Enforcement, and the Evaluation of Accounting Fraud Prediction Models</title>
     <link>https://www.ssrn.com/abstract=7812279</link>
-    <description>Total assets alone predict SEC enforcement actions, so fraud models must benchmark by size and count each case once.</description>
+    <description>SSRN — Total assets alone predict SEC enforcement actions, so fraud models must benchmark by size and count each case once.</description>
     <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7812279</guid>
   </item>
   <item>
     <title>Who Catches the Error? Task-dependent Failures and Self-checking of Generative AI in Financial Work</title>
     <link>https://www.ssrn.com/abstract=7809418</link>
-    <description>A large model checker caught all small-model errors with two false alarms, halving human review load.</description>
+    <description>SSRN — A large model checker caught all small-model errors with two false alarms, halving human review load.</description>
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7809418</guid>
   </item>
   <item>
     <title>FinBACE: Branch-Aware Credit Assignment for Evidence Seeking in Financial Risk Investigations</title>
     <link>https://arxiv.org/abs/2612.32824</link>
-    <description>Branch-aware credit assignment restores stopping under GRPO without judge calls, critics, or extra rollouts.</description>
+    <description>arXiv — Branch-aware credit assignment restores stopping under GRPO without judge calls, critics, or extra rollouts.</description>
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.32824</guid>
   </item>
   <item>
     <title>Sader at FinReason Cup 2026: Exact Financial Computation and Audit Verification from Structured Evidence</title>
     <link>https://arxiv.org/abs/2612.33034</link>
-    <description>Fixing the rank among eligible financial values cuts order-sensitive errors from ten to two.</description>
+    <description>arXiv — Fixing the rank among eligible financial values cuts order-sensitive errors from ten to two.</description>
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.33034</guid>
   </item>
   <item>
     <title>Beyond Sentiment: Common Risk Factors from Language-Model Representations</title>
     <link>https://arxiv.org/abs/2612.33508</link>
-    <description>News-fixed language-model factors lift held-out adjusted R-squared by 5.65 percentage points above standard factors.</description>
+    <description>arXiv — News-fixed language-model factors lift held-out adjusted R-squared by 5.65 percentage points above standard factors.</description>
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.33508</guid>
   </item>
   <item>
     <title>LLM-Guided Factor Evolution via Fertility-Aware Selection and Structured Program Variation</title>
     <link>https://arxiv.org/abs/2612.33636</link>
-    <description>Fertility-aware lineage selection and joint variant search lift mean best IC from 0.1377 to 0.4593 across forty seed factors.</description>
+    <description>arXiv — Fertility-aware lineage selection and joint variant search lift mean best IC from 0.1377 to 0.4593 across forty seed factors.</description>
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.33636</guid>
   </item>
   <item>
     <title>Engineered Price Integration and Locally Formed Trading: Evidence from Onchain Perpetuals</title>
     <link>https://arxiv.org/abs/2612.34649</link>
-    <description>Onchain perpetual prices deviate two to six times farther from external quotes during reference-market closures.</description>
+    <description>arXiv — Onchain perpetual prices deviate two to six times farther from external quotes during reference-market closures.</description>
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.34649</guid>
   </item>
   <item>
     <title>When Europe Closes: Daylight-saving Mismatches and the Intraday Pattern of U.S. Trading</title>
     <link>https://www.ssrn.com/abstract=7807782</link>
-    <description>When US-Europe daylight-saving schedules mismatch, US-listed ADR volume spikes shift exactly one hour later.</description>
+    <description>SSRN — When US-Europe daylight-saving schedules mismatch, US-listed ADR volume spikes shift exactly one hour later.</description>
     <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7807782</guid>
   </item>
   <item>
     <title>LOBRE: Transferable Limit Order Book Representations for Low-Data Regimes</title>
     <link>https://arxiv.org/abs/2612.30442</link>
-    <description>Aggregate Activity Forecasting improves frozen LOB encoder Macro-F1 by 0.049 over scratch training in low-data regimes.</description>
+    <description>arXiv — Aggregate Activity Forecasting improves frozen LOB encoder Macro-F1 by 0.049 over scratch training in low-data regimes.</description>
     <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.30442</guid>
   </item>
   <item>
     <title>FNUG: Factor-Neutral Update Gating for Anchored Option Hedging</title>
     <link>https://arxiv.org/abs/2612.30542</link>
-    <description>In ATM SPX calls, factor-neutral update gating cuts CVaR95 by 16.9 percent versus least-squares delta-vega hedging.</description>
+    <description>arXiv — In ATM SPX calls, factor-neutral update gating cuts CVaR95 by 16.9 percent versus least-squares delta-vega hedging.</description>
     <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.30542</guid>
   </item>
   <item>
     <title>Learning from Options: Machine Learning Forecasts and Economic Gains in Cryptocurrency Underlying Markets</title>
     <link>https://www.ssrn.com/abstract=7804099</link>
-    <description>Added option variables raise pooled crypto realized-variance forecast errors by 20 percent at the one-day horizon.</description>
+    <description>SSRN — Added option variables raise pooled crypto realized-variance forecast errors by 20 percent at the one-day horizon.</description>
     <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7804099</guid>
   </item>
   <item>
     <title>The Verified Limit Order Book: Formal Proofs, New-Zero Extraction Tax, and Asynchronous Shells for Market Simulation</title>
     <link>https://arxiv.org/abs/2612.29770</link>
-    <description>Formal verification in Rocq yields a limit order book engine that reproduces hand-written OCaml books bit-for-bit.</description>
+    <description>arXiv — Formal verification in Rocq yields a limit order book engine that reproduces hand-written OCaml books bit-for-bit.</description>
     <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.29770</guid>
   </item>
   <item>
     <title>Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice</title>
     <link>https://arxiv.org/abs/2612.29821</link>
-    <description>gpt-5.6-luna copies 14 of 16 planted portfolios that violate printed cash floors.</description>
+    <description>arXiv — gpt-5.6-luna copies 14 of 16 planted portfolios that violate printed cash floors.</description>
     <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.29821</guid>
   </item>
   <item>
     <title>Transformer Calibration of Avellaneda Stoikov Market Making with Level 10 Order Books</title>
     <link>https://www.ssrn.com/abstract=7807726</link>
-    <description>Transformer calibration cuts replay inventory and drawdown yet lacks statistically significant forecast gains over exponential weighting at the 50-observation horizon.</description>
+    <description>SSRN — Transformer calibration cuts replay inventory and drawdown yet lacks statistically significant forecast gains over exponential weighting at the 50-observation horizon.</description>
     <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7807726</guid>
   </item>
   <item>
     <title>The Names Are the Edge: A Placebo Test of Instrument Choice in Trading Strategies Written by Language Models</title>
     <link>https://www.ssrn.com/abstract=7801758</link>
-    <description>Model-picked stock names explain most trading-strategy profits not the rules since random baskets cut median Sharpe to 0.06.</description>
+    <description>SSRN — Model-picked stock names explain most trading-strategy profits not the rules since random baskets cut median Sharpe to 0.06.</description>
     <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7801758</guid>
   </item>
   <item>
     <title>Undated but Datable: Masked Bond-Market News and the Limits of LLM Backtests</title>
     <link>https://arxiv.org/abs/2612.28838</link>
-    <description>Date masking fails because LLMs infer publication year from bond news and forecast better when they guess the year correctly.</description>
+    <description>arXiv — Date masking fails because LLMs infer publication year from bond news and forecast better when they guess the year correctly.</description>
     <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.28838</guid>
   </item>
   <item>
     <title>How Much Inference Time can a Trading Model Afford? Break-even Delay, Executable Returns and a Prospective Test in Retail Gold</title>
     <link>https://www.ssrn.com/abstract=7794739</link>
-    <description>In a transient signal model raising directional accuracy from 60 percent to 65 percent buys 58.4 milliseconds of break-even inference delay.</description>
+    <description>SSRN — In a transient signal model raising directional accuracy from 60 percent to 65 percent buys 58.4 milliseconds of break-even inference delay.</description>
     <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7794739</guid>
   </item>
   <item>
     <title>Anonymized but Recognized? Reasoning, Firm Identification, and Look-Ahead Bias in LLM Financial Statement Analysis</title>
     <link>https://www.ssrn.com/abstract=7799518</link>
-    <description>Anonymized financial statements still reveal issuer identity to reasoning-enabled models and knowing the true name materially improves earnings forecasts.</description>
+    <description>SSRN — Anonymized financial statements still reveal issuer identity to reasoning-enabled models and knowing the true name materially improves earnings forecasts.</description>
     <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7799518</guid>
   </item>
   <item>
     <title>Illusory Predictability in Machine-Learning Models of Daily Stock Direction: Look-Ahead Features, Contaminated Targets and Clean Controls</title>
     <link>https://www.ssrn.com/abstract=7800483</link>
-    <description>Clean machine-learning controls find no statistically significant daily stock-direction predictability despite apparent label-based skill.</description>
+    <description>SSRN — Clean machine-learning controls find no statistically significant daily stock-direction predictability despite apparent label-based skill.</description>
     <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7800483</guid>
   </item>
   <item>
     <title>Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill</title>
     <link>https://arxiv.org/abs/2612.27668</link>
-    <description>The audit-xls agent skill costs more and runs slower while lowering verified structured diagnosis under matched conditions.</description>
+    <description>arXiv — The audit-xls agent skill costs more and runs slower while lowering verified structured diagnosis under matched conditions.</description>
     <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.27668</guid>
   </item>
   <item>
     <title>Clustered Convergence in Agentic and LLM-Generated Investment Advice</title>
     <link>https://www.ssrn.com/abstract=7836058</link>
-    <description>LLM investment advice produces clustered convergence, directing many retail investors toward identical portfolios within risk profiles.</description>
+    <description>SSRN — LLM investment advice produces clustered convergence, directing many retail investors toward identical portfolios within risk profiles.</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7836058</guid>
   </item>
   <item>
     <title>Model or Objective? Foundation Models, Loss Functions, and the Economic Value of Volatility Forecasts</title>
     <link>https://www.ssrn.com/abstract=7800322</link>
-    <description>The loss function, not the foundation model, determines whether TimesFM outperforms HAR in volatility forecasting.</description>
+    <description>SSRN — The loss function, not the foundation model, determines whether TimesFM outperforms HAR in volatility forecasting.</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7800322</guid>
   </item>
   <item>
     <title>CAMERA: Coverage-Aware Multimodal Enterprise Risk Assessment</title>
     <link>https://arxiv.org/abs/2612.26148</link>
-    <description>Coverage-aware multimodal risk assessment outperforms all baselines on U.S. FY2025 enterprise risk benchmarks.</description>
+    <description>arXiv — Coverage-aware multimodal risk assessment outperforms all baselines on U.S. FY2025 enterprise risk benchmarks.</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.26148</guid>
   </item>
   <item>
     <title>TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans</title>
     <link>https://arxiv.org/abs/2612.26164</link>
-    <description>A frozen TickSSM 3 state outperforms TickSSM v2 on 19 of 20 forecasting targets.</description>
+    <description>arXiv — A frozen TickSSM 3 state outperforms TickSSM v2 on 19 of 20 forecasting targets.</description>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.26164</guid>
   </item>
   <item>
     <title>No Peeking: A Self-Refreshing Benchmark for Look-Ahead Bias in LLM Forecasts of Market Reactions to Corporate Filings</title>
     <link>https://www.ssrn.com/abstract=7794620</link>
-    <description>On post-cutoff 8-K filings, the best of 11 open LLMs forecasts market reactions no better than TF-IDF, with no significant memorization effect.</description>
+    <description>SSRN — On post-cutoff 8-K filings, the best of 11 open LLMs forecasts market reactions no better than TF-IDF, with no significant memorization effect.</description>
     <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7794620</guid>
   </item>
   <item>
     <title>Does the Order Boundary Hold? A Pre-Registered Source Audit of Execution-Safety Semantics in Open-Source Trading Agents</title>
     <link>https://www.ssrn.com/abstract=7795060</link>
-    <description>At the audited commits, only 4 of 40 open-source trading agents implement idempotent order submission under a pre-registered definition.</description>
+    <description>SSRN — At the audited commits, only 4 of 40 open-source trading agents implement idempotent order submission under a pre-registered definition.</description>
     <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7795060</guid>
   </item>
   <item>
     <title>What Didn&#x27;t Work: An Autopsy of 34 Systematic Trading Strategies</title>
     <link>https://www.ssrn.com/abstract=7788018</link>
-    <description>A centered smoothing filter inflated one strategy&#x27;s Sharpe ratio from 0.46 to 1.98 while passing every test except look-ahead detection.</description>
+    <description>SSRN — A centered smoothing filter inflated one strategy&#x27;s Sharpe ratio from 0.46 to 1.98 while passing every test except look-ahead detection.</description>
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7788018</guid>
   </item>
   <item>
     <title>Do Tax Signals Improve Machine-Learning Detection of Accounting Fraud? Evidence from U.S. Public Firms Using Explainable AI</title>
     <link>https://www.ssrn.com/abstract=7785578</link>
-    <description>Tax signals add no reliable out-of-sample fraud detection power, leaving RUSBoost AUC unchanged and cutting gradient-boosted AUC.</description>
+    <description>SSRN — Tax signals add no reliable out-of-sample fraud detection power, leaving RUSBoost AUC unchanged and cutting gradient-boosted AUC.</description>
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7785578</guid>
   </item>
   <item>
     <title>Making the GRADE: A Joint Investor-AI Calibration of Disclosure Effectiveness</title>
     <link>https://www.ssrn.com/abstract=7825698</link>
-    <description>Quantified performance explanations and consistent operating metrics carry more disclosure weight than management forecasts or readability.</description>
+    <description>SSRN — Quantified performance explanations and consistent operating metrics carry more disclosure weight than management forecasts or readability.</description>
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7825698</guid>
   </item>
   <item>
     <title>Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review</title>
     <link>https://arxiv.org/abs/2612.23208</link>
-    <description>High label agreement on compressed fraud models can mask review-queue changes of up to 68 percent.</description>
+    <description>arXiv — High label agreement on compressed fraud models can mask review-queue changes of up to 68 percent.</description>
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.23208</guid>
   </item>
   <item>
     <title>LenderBench: Benchmarking Specialized Decision Models for Private Credit</title>
     <link>https://www.ssrn.com/abstract=7780318</link>
-    <description>A gradient-boosted model reading full lender portfolios beats Claude Opus on lender ranking, but not on point-in-time inputs.</description>
+    <description>SSRN — A gradient-boosted model reading full lender portfolios beats Claude Opus on lender ranking, but not on point-in-time inputs.</description>
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7780318</guid>
   </item>
   <item>
     <title>VIC-HTN: Verifiable Intent Compilation with LLMs as Untrusted Parsers</title>
     <link>https://arxiv.org/abs/2612.21640</link>
-    <description>VIC-HTN raises transaction-argument correctness over LLM-only baselines by up to 35.1 percentage points across nine parsers.</description>
+    <description>arXiv — VIC-HTN raises transaction-argument correctness over LLM-only baselines by up to 35.1 percentage points across nine parsers.</description>
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.21640</guid>
   </item>
   <item>
     <title>QuantModelBench: Can AI Agents Build Financial Models That Generalize?</title>
     <link>https://arxiv.org/abs/2612.22068</link>
-    <description>All five agent-model systems trail the t-statistic rule in factor timing and MLP in stock selection.</description>
+    <description>arXiv — All five agent-model systems trail the t-statistic rule in factor timing and MLP in stock selection.</description>
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.22068</guid>
   </item>
   <item>
     <title>The Missing Response Rule: How AI Informed Traders Misjudge Their Own Price Impact</title>
     <link>https://arxiv.org/abs/2612.19340</link>
-    <description>Reasoning models fail to anticipate price impact until told how market makers expect informed orders to vary with value.</description>
+    <description>arXiv — Reasoning models fail to anticipate price impact until told how market makers expect informed orders to vary with value.</description>
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.19340</guid>
   </item>
   <item>
     <title>Implied Volatility Surface Forecasting Under Earnings-Driven Distribution Shift: Transfer from Ordinary Trading Days</title>
     <link>https://arxiv.org/abs/2612.21344</link>
-    <description>Event-LoRA matches full fine-tuning with 42 times fewer trainable weights and beats linear regression on earnings events by 22 percent.</description>
+    <description>arXiv — Event-LoRA matches full fine-tuning with 42 times fewer trainable weights and beats linear regression on earnings events by 22 percent.</description>
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.21344</guid>
   </item>
   <item>
     <title>When a Calibrated VaR Fails Its Backtest: Overlapping Losses and Shared Volatility Estimates</title>
     <link>https://www.ssrn.com/abstract=7780221</link>
-    <description>A standard independence VaR backtest rejects 16.27 percent of correctly calibrated ten-day histories, versus 5.04 percent for a Monte Carlo rank test.</description>
+    <description>SSRN — A standard independence VaR backtest rejects 16.27 percent of correctly calibrated ten-day histories, versus 5.04 percent for a Monte Carlo rank test.</description>
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7780221</guid>
   </item>
   <item>
     <title>Writing Rules and Returns-Only Inputs for Better Evaluation of LLM Trading Agents in Financial Backtests across Three Markets</title>
     <link>https://arxiv.org/abs/2612.17914</link>
-    <description>Fixed LLM trading rules beat daily decisions at 15x lower token cost, while returns-only inputs preserve backtest integrity.</description>
+    <description>arXiv — Fixed LLM trading rules beat daily decisions at 15x lower token cost, while returns-only inputs preserve backtest integrity.</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.17914</guid>
   </item>
   <item>
     <title>Judge the Process Before the Profit: A Pre-Registered, Forward-Only Protocol for Evaluating LLM Trading Systems</title>
     <link>https://www.ssrn.com/abstract=7778498</link>
-    <description>Forward-only deterministic execution plus preregistered operational gates must judge LLM trading systems before any profit counts.</description>
+    <description>SSRN — Forward-only deterministic execution plus preregistered operational gates must judge LLM trading systems before any profit counts.</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7778498</guid>
   </item>
   <item>
     <title>What Can Machine Learning Learn About Bitcoin&#x27;s Next-Day Direction?</title>
     <link>https://arxiv.org/abs/2612.18797</link>
-    <description>No machine learner beats a constant Bitcoin next-day forecast out of sample, and directional skill vanishes beyond development.</description>
+    <description>arXiv — No machine learner beats a constant Bitcoin next-day forecast out of sample, and directional skill vanishes beyond development.</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.18797</guid>
   </item>
   <item>
     <title>Expected Returns and Large Language Models</title>
     <link>https://arxiv.org/abs/2612.17923</link>
-    <description>Cash-flow news and expectation revisions from LLM embeddings best predict next-day returns, persisting past model knowledge cutoffs.</description>
+    <description>arXiv — Cash-flow news and expectation revisions from LLM embeddings best predict next-day returns, persisting past model knowledge cutoffs.</description>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.17923</guid>
   </item>
   <item>
     <title>Generative Models in Market Microstructure : Tokenising The Order-Event Stream</title>
     <link>https://www.ssrn.com/abstract=7777558</link>
-    <description>A single fractile map on a warped grid recovers 92 percent of aggregate order size versus 66 percent for TradeFM hybrid binning.</description>
+    <description>SSRN — A single fractile map on a warped grid recovers 92 percent of aggregate order size versus 66 percent for TradeFM hybrid binning.</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7777558</guid>
   </item>
   <item>
     <title>Shared AI Decision Interfaces and Credit Allocation in a Simulated Lending Market</title>
     <link>https://www.ssrn.com/abstract=7774519</link>
-    <description>A payoff-irrelevant menu order shifts net debt, leaving lever-up-first markets with 58 percent more debt than delever-first markets.</description>
+    <description>SSRN — A payoff-irrelevant menu order shifts net debt, leaving lever-up-first markets with 58 percent more debt than delever-first markets.</description>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7774519</guid>
   </item>
   <item>
     <title>Look-Ahead Bias in Large Language Models: Evidence from Venture Capital Valuations</title>
     <link>https://www.ssrn.com/abstract=7774249</link>
-    <description>Claude Opus 5.5 prices recalled venture rounds within five percent of true valuation for eighty percent of rounds.</description>
+    <description>SSRN — Claude Opus 5.5 prices recalled venture rounds within five percent of true valuation for eighty percent of rounds.</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7774249</guid>
   </item>
   <item>
     <title>Are Off-the-Shelf PII Detectors Enough for Banking Chatbots? A Reproducible Benchmark on Financial Customer Queries</title>
     <link>https://www.ssrn.com/abstract=7771738</link>
-    <description>Default Presidio leaks personally identifiable information in 26.8% of affected banking queries despite 85.2% F1.</description>
+    <description>SSRN — Default Presidio leaks personally identifiable information in 26.8% of affected banking queries despite 85.2% F1.</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7771738</guid>
   </item>
   <item>
     <title>Causal Uplift Modeling, Basel IRB Economic Optimization, and AI Governance for Debt Restructuring Portfolios</title>
     <link>https://www.ssrn.com/abstract=7771884</link>
-    <description>CATE-optimal debt targeting adds $63.59M on Home Credit while baseline-risk targeting loses $75.63M.</description>
+    <description>SSRN — CATE-optimal debt targeting adds $63.59M on Home Credit while baseline-risk targeting loses $75.63M.</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7771884</guid>
   </item>
   <item>
     <title>Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains</title>
     <link>https://arxiv.org/abs/2612.15892</link>
-    <description>ML screens for AI-agent delivery collapse from PR-AUC 0.998 to 0.518 on unseen sellers.</description>
+    <description>arXiv — ML screens for AI-agent delivery collapse from PR-AUC 0.998 to 0.518 on unseen sellers.</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.15892</guid>
   </item>
   <item>
     <title>Protocol Design and the Re-pricing of Payment Firms: Heterogeneous Evidence from Six Agentic-commerce Announcements</title>
     <link>https://www.ssrn.com/abstract=7774598</link>
-    <description>OpenAI Instant Checkout makes fintechs lose 3.60 percent over three days while card networks do not move.</description>
+    <description>SSRN — OpenAI Instant Checkout makes fintechs lose 3.60 percent over three days while card networks do not move.</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7774598</guid>
   </item>
   <item>
     <title>From Monolithic Optimization to Deterministic Governance: The Main Driver and Trust Guarantee for Stably Exceeding Experts in Agentic GraphRAG</title>
     <link>https://arxiv.org/abs/2612.16401</link>
-    <description>Deterministic governance lifts tax QA conclusion-layer accuracy from 90.9 percent to 100 percent by externalizing rules.</description>
+    <description>arXiv — Deterministic governance lifts tax QA conclusion-layer accuracy from 90.9 percent to 100 percent by externalizing rules.</description>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.16401</guid>
   </item>
   <item>
     <title>Can AI Read the News? A Reasoning Model Spots the Stocks to Avoid</title>
     <link>https://www.ssrn.com/abstract=7801838</link>
-    <description>o3&#x27;s predicted probabilities identify news-driven stocks that underperform, with bottom-decile avoidance generating significant alpha.</description>
+    <description>SSRN — o3&#x27;s predicted probabilities identify news-driven stocks that underperform, with bottom-decile avoidance generating significant alpha.</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7801838</guid>
   </item>
   <item>
     <title>FINCH 2.0: Knowing When Not to Answer in Conversational Financial Text-to-SQL</title>
     <link>https://arxiv.org/abs/2612.14463</link>
-    <description>Open-weight financial text-to-SQL models refuse bad questions but rarely ask for clarification, underperforming simple always-answering baselines.</description>
+    <description>arXiv — Open-weight financial text-to-SQL models refuse bad questions but rarely ask for clarification, underperforming simple always-answering baselines.</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.14463</guid>
   </item>
   <item>
     <title>When Does Hindsight Supervision Help Commodity Futures Forecasting? Evidence from Matched Neural Controls, Latent Factor Audits, and Signal-to-Noise Transitions</title>
     <link>https://arxiv.org/abs/2612.14486</link>
-    <description>Persistence forecasts dominate hindsight-supervised neural commodity forecasters across historical and transfer markets.</description>
+    <description>arXiv — Persistence forecasts dominate hindsight-supervised neural commodity forecasters across historical and transfer markets.</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.14486</guid>
   </item>
   <item>
     <title>Towards Training Compact Encoders on Large Language Model Annotated Labels to Check Disclosures in Financial Reports</title>
     <link>https://arxiv.org/abs/2612.14819</link>
-    <description>Supervised contrastive training with hard negatives lets compact encoders match German financial disclosure duties at near-perfect sensitivity.</description>
+    <description>arXiv — Supervised contrastive training with hard negatives lets compact encoders match German financial disclosure duties at near-perfect sensitivity.</description>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.14819</guid>
   </item>
   <item>
     <title>Intraday Characteristics and the Cross-Section of Intraday Stock Returns</title>
     <link>https://www.ssrn.com/abstract=7758639</link>
-    <description>Gradient-boosted trees beat linear models with a 1.12% out-of-sample R2 on five-minute returns.</description>
+    <description>SSRN — Gradient-boosted trees beat linear models with a 1.12% out-of-sample R2 on five-minute returns.</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7758639</guid>
   </item>
   <item>
     <title>LLM-Assisted Trading Strategy Search: Validation and the Limits of Automated Alpha Discovery</title>
     <link>https://www.ssrn.com/abstract=7758678</link>
-    <description>On meaningless features, an LLM detects signal at the same threshold as mechanical search.</description>
+    <description>SSRN — On meaningless features, an LLM detects signal at the same threshold as mechanical search.</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7758678</guid>
   </item>
   <item>
     <title>Do Large Language Models Suffer from Accrual Fixation? A Strictly Post-Cutoff and Double-Entry Counterfactual Audit of LLM Financial Statement Analysis</title>
     <link>https://www.ssrn.com/abstract=7763038</link>
-    <description>All evaluated LLMs underperform simple leak-free accounting heuristics in directional earnings accuracy on post-cutoff SEC filings.</description>
+    <description>SSRN — All evaluated LLMs underperform simple leak-free accounting heuristics in directional earnings accuracy on post-cutoff SEC filings.</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7763038</guid>
   </item>
   <item>
     <title>How Much Does Shuffled Validation Hide? Look-Ahead Bias and Label Delay in Cryptocurrency Anti-Money-Laundering Models</title>
     <link>https://www.ssrn.com/abstract=7764398</link>
-    <description>Shuffled validation overstates AUC and average precision for every cryptocurrency anti-money-laundering model tested.</description>
+    <description>SSRN — Shuffled validation overstates AUC and average precision for every cryptocurrency anti-money-laundering model tested.</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7764398</guid>
   </item>
   <item>
     <title>When Does Deep Reinforcement Learning Beat Closed-Form Market Making? Misspecification, Competition, and a Bitcoin Replay</title>
     <link>https://www.ssrn.com/abstract=7765341</link>
-    <description>PPO matches but never beats the closed-form optimum when the market-making model is correctly specified.</description>
+    <description>SSRN — PPO matches but never beats the closed-form optimum when the market-making model is correctly specified.</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7765341</guid>
   </item>
   <item>
     <title>Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework</title>
     <link>https://arxiv.org/abs/2612.12087</link>
-    <description>Mamba reduces toxic order-fill cost more than GRU, Transformer, or GRU-Transformer in live limit-order backtests.</description>
+    <description>arXiv — Mamba reduces toxic order-fill cost more than GRU, Transformer, or GRU-Transformer in live limit-order backtests.</description>
     <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.12087</guid>
   </item>
   <item>
     <title>Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?</title>
     <link>https://arxiv.org/abs/2612.10511</link>
-    <description>Frontier models score below 40 on practitioner financial hard gates even with detailed playbooks.</description>
+    <description>arXiv — Frontier models score below 40 on practitioner financial hard gates even with detailed playbooks.</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.10511</guid>
   </item>
   <item>
     <title>Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX</title>
     <link>https://arxiv.org/abs/2612.10760</link>
-    <description>QBX matches free-form signal quality at lower cost but fails to transfer gains to unseen stocks.</description>
+    <description>arXiv — QBX matches free-form signal quality at lower cost but fails to transfer gains to unseen stocks.</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.10760</guid>
   </item>
   <item>
     <title>Time-Series Foundation Models and Econometrics in Volatility and Tail-Risk Forecasting</title>
     <link>https://www.ssrn.com/abstract=7756621</link>
-    <description>Adjusted foundation models beat unadjusted benchmarks but keep only a 1-3% edge over adjusted rivals.</description>
+    <description>SSRN — Adjusted foundation models beat unadjusted benchmarks but keep only a 1-3% edge over adjusted rivals.</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7756621</guid>
   </item>
   <item>
     <title>Seen Before the Test: How Class Balancing Put Credit Defaulters into a Tabular Foundation Model&#x27;s Pretraining Data</title>
     <link>https://www.ssrn.com/abstract=7796581</link>
-    <description>TabDPT pretraining contains most credit defaulter test rows, yet no inference premium is detected.</description>
+    <description>SSRN — TabDPT pretraining contains most credit defaulter test rows, yet no inference premium is detected.</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7796581</guid>
   </item>
   <item>
     <title>FinJev: A System One Model for Multi-Task Financial Risk Scoring</title>
     <link>https://arxiv.org/abs/2612.07148</link>
-    <description>FinJev raises macro ROC-AUC to 0.7805 and recall to 38.5% under a 10% review budget.</description>
+    <description>arXiv — FinJev raises macro ROC-AUC to 0.7805 and recall to 38.5% under a 10% review budget.</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.07148</guid>
   </item>
   <item>
     <title>QuantCrew: Multi-Agent Replication and Claim Verification in Quantitative Finance</title>
     <link>https://arxiv.org/abs/2612.08834</link>
-    <description>Role-separated agent gates make quantitative finance paper-to-code replication more reliable than single-agent baselines.</description>
+    <description>arXiv — Role-separated agent gates make quantitative finance paper-to-code replication more reliable than single-agent baselines.</description>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.08834</guid>
   </item>
   <item>
     <title>Weight-Space Programming in Accounting</title>
     <link>https://www.ssrn.com/abstract=7753408</link>
-    <description>Direct weight edits reduced non-termination in small accounting language models without improving task scores.</description>
+    <description>SSRN — Direct weight edits reduced non-termination in small accounting language models without improving task scores.</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7753408</guid>
   </item>
   <item>
     <title>When do Published Trading Strategies Lose their Edge?</title>
     <link>https://www.ssrn.com/abstract=7753662</link>
-    <description>Most post-publication return decay occurs before publication rather than after investors copy the strategy.</description>
+    <description>SSRN — Most post-publication return decay occurs before publication rather than after investors copy the strategy.</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7753662</guid>
   </item>
   <item>
     <title>How Artificial Intelligence Reshapes Bank Lending: Theory and Evidence</title>
     <link>https://www.ssrn.com/abstract=7751478</link>
-    <description>AI credit scoring improves default prediction and shifts bank lending toward safer borrowers with less collateral.</description>
+    <description>SSRN — AI credit scoring improves default prediction and shifts bank lending toward safer borrowers with less collateral.</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7751478</guid>
   </item>
   <item>
     <title>When Do Liquidity Buffers Hide Forecast Risk?</title>
     <link>https://www.ssrn.com/abstract=7755203</link>
-    <description>Linking payment due times and receipts raises certified cash releases in treasury liquidity management.</description>
+    <description>SSRN — Linking payment due times and receipts raises certified cash releases in treasury liquidity management.</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7755203</guid>
   </item>
   <item>
     <title>Distributionally Robust Reinforcement Learning for Dynamic Fee Mechanisms under Non-Stationary Order Flow in Automated Market Makers</title>
     <link>https://www.ssrn.com/abstract=7755523</link>
-    <description>An on-chain polynomial fee controller for Uniswap v4 extrapolates monotonically during out-of-distribution crashes.</description>
+    <description>SSRN — An on-chain polynomial fee controller for Uniswap v4 extrapolates monotonically during out-of-distribution crashes.</description>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7755523</guid>
   </item>
   <item>
     <title>Before the Close: A Pre-Registered Evaluation of a Commercial Typed-Output LLM as a Reader of Earnings Calls, against an Open-Weight Model</title>
     <link>https://www.ssrn.com/abstract=7740038</link>
-    <description>A one-standard-deviation higher TypeSafe Jev reading predicts 25.7 basis points of next-session abnormal return on 2011-2024 calls.</description>
+    <description>SSRN — A one-standard-deviation higher TypeSafe Jev reading predicts 25.7 basis points of next-session abnormal return on 2011-2024 calls.</description>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7740038</guid>
   </item>
   <item>
     <title>Benchmarking Deep Hedging</title>
     <link>https://www.ssrn.com/abstract=7737700</link>
-    <description>After multiple comparisons, neither fitted hedging strategy provably outperforms the other out of sample.</description>
+    <description>SSRN — After multiple comparisons, neither fitted hedging strategy provably outperforms the other out of sample.</description>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7737700</guid>
   </item>
   <item>
     <title>The Knowing-Using Gap and the Size of Look-Ahead Bias in LLM Financial Forecasts</title>
     <link>https://www.ssrn.com/abstract=7751438</link>
-    <description>Propensity to use recalled values dominates memory in explaining LLM outperformance against analysts on earnings and GDP forecasts.</description>
+    <description>SSRN — Propensity to use recalled values dominates memory in explaining LLM outperformance against analysts on earnings and GDP forecasts.</description>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7751438</guid>
   </item>
   <item>
     <title>Self-Evolving Trading Agents: A Constitution for Autonomous Improvement Through the Governed Challenger Loop</title>
     <link>https://www.ssrn.com/abstract=7743760</link>
-    <description>A governed challenger loop lets self-improving trading agents adopt only genuine improvements in simulated markets.</description>
+    <description>SSRN — A governed challenger loop lets self-improving trading agents adopt only genuine improvements in simulated markets.</description>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7743760</guid>
   </item>
   <item>
     <title>Who Gains from Generative AI in Banking?</title>
     <link>https://www.ssrn.com/abstract=7754060</link>
-    <description>Euro-area banks using GenAI in sales gained 3.1 percentage points of credit share without lowering loan rates.</description>
+    <description>SSRN — Euro-area banks using GenAI in sales gained 3.1 percentage points of credit share without lowering loan rates.</description>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7754060</guid>
   </item>
   <item>
     <title>The Information Content of Stakeholder Cost Claims in Financial Reporting Standard Setting</title>
     <link>https://www.ssrn.com/abstract=7781822</link>
-    <description>A one-point increase in claimed cost severity predicts 0.9 to 1.6 percent higher SG&amp;A at first standard application.</description>
+    <description>SSRN — A one-point increase in claimed cost severity predicts 0.9 to 1.6 percent higher SG&amp;A at first standard application.</description>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7781822</guid>
   </item>
   <item>
     <title>AutoAlphaBench: Can an Agent Find Alpha that Survives the Future?</title>
     <link>https://arxiv.org/abs/2611.37610</link>
-    <description>Opus 5.5 drops from first to last when agents freely select hypotheses instead of testing provided ones.</description>
+    <description>arXiv — Opus 5.5 drops from first to last when agents freely select hypotheses instead of testing provided ones.</description>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2611.37610</guid>
   </item>
   <item>
     <title>From Forecast Error to Trading Outcomes: A Chronological Decision-Layer Evaluation of Frozen Models in Hourly Bitcoin</title>
     <link>https://arxiv.org/abs/2612.03609</link>
-    <description>Every annual-selected Bitcoin forecast procedure loses net capital after trading costs while buy-and-hold gains 918.57 percent.</description>
+    <description>arXiv — Every annual-selected Bitcoin forecast procedure loses net capital after trading costs while buy-and-hold gains 918.57 percent.</description>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.03609</guid>
   </item>
   <item>
     <title>Do Large Language Models Chase Trends? Evidence from Look-Ahead-Free Daily Forecasts of the Nasdaq-100</title>
     <link>https://arxiv.org/abs/2612.04972</link>
-    <description>No large language model beats a no-change forecast in out-of-sample Nasdaq-100 squared-error testing.</description>
+    <description>arXiv — No large language model beats a no-change forecast in out-of-sample Nasdaq-100 squared-error testing.</description>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.04972</guid>
   </item>
   <item>
     <title>The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets</title>
     <link>https://arxiv.org/abs/2612.05866</link>
-    <description>GPT-4 adoption raises digital asset flash-crash tail risk by 48.30 percent through algorithmic crowding.</description>
+    <description>arXiv — GPT-4 adoption raises digital asset flash-crash tail risk by 48.30 percent through algorithmic crowding.</description>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.05866</guid>
   </item>
   <item>
     <title>Evaluating the Reliability of Large Language Models in Portfolio Risk Analysis</title>
     <link>https://www.ssrn.com/abstract=7747398</link>
-    <description>Four reasoning LLMs pass closed-form risk computations but fail volatility-window judgments in an exploratory pilot.</description>
+    <description>SSRN — Four reasoning LLMs pass closed-form risk computations but fail volatility-window judgments in an exploratory pilot.</description>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7747398</guid>
   </item>
   <item>
     <title>Valid Inference with AI-Generated Covariates in Clustered Business Panels: Informative Validation, Temporal Contamination and Stabilization</title>
     <link>https://arxiv.org/abs/2612.02996</link>
-    <description>Inverse-probability weighting removes rectifier bias under informative validation while calibration-fit-only weighting does not.</description>
+    <description>arXiv — Inverse-probability weighting removes rectifier bias under informative validation while calibration-fit-only weighting does not.</description>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.02996</guid>
   </item>
   <item>
     <title>Benchmarking LLM Trading Agents on Multimodal Financial Data</title>
     <link>https://arxiv.org/abs/2612.01126</link>
-    <description>Team LLM agents earn higher annualized returns than single agents across all ten models with identical reports.</description>
+    <description>arXiv — Team LLM agents earn higher annualized returns than single agents across all ten models with identical reports.</description>
     <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.01126</guid>
   </item>
   <item>
     <title>Remembering the Outcome: Recognition, Recall and Priming in LLM Assessments of Accounting Fraud</title>
     <link>https://www.ssrn.com/abstract=7734358</link>
-    <description>Frontier LLMs leak future fraud outcomes by recognizing masked companies.</description>
+    <description>SSRN — Frontier LLMs leak future fraud outcomes by recognizing masked companies.</description>
     <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7734358</guid>
   </item>
   <item>
     <title>Signals Are Cheap, Trading Is Not: Why Vibe Trading Is Harder Than Vibe Coding</title>
     <link>https://www.ssrn.com/abstract=7734982</link>
-    <description>Trading a third as fast as signal decay keeps one sixteenth of backtest profit.</description>
+    <description>SSRN — Trading a third as fast as signal decay keeps one sixteenth of backtest profit.</description>
     <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7734982</guid>
   </item>
   <item>
     <title>Trading Volume and Calibration in Prediction Markets: Two Measurement Artifacts and the Corrected Estimate</title>
     <link>https://www.ssrn.com/abstract=7735339</link>
-    <description>Controlling for pre-kickoff volume removes the apparent calibration-volume gradient in prediction markets.</description>
+    <description>SSRN — Controlling for pre-kickoff volume removes the apparent calibration-volume gradient in prediction markets.</description>
     <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7735339</guid>
   </item>
   <item>
     <title>The construction premium</title>
     <link>https://arxiv.org/abs/2612.01559</link>
-    <description>Factor construction premiums differ by 3.5 percent annual CAPM alpha out of sample.</description>
+    <description>arXiv — Factor construction premiums differ by 3.5 percent annual CAPM alpha out of sample.</description>
     <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.01559</guid>
   </item>
   <item>
     <title>Does End-to-End Portfolio Optimization Always Need Constrained Decision-Focused Learning?</title>
     <link>https://arxiv.org/abs/2612.02021</link>
-    <description>Long-only training raises realized variance 30 percent on long-short portfolios over 26 years.</description>
+    <description>arXiv — Long-only training raises realized variance 30 percent on long-short portfolios over 26 years.</description>
     <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.02021</guid>
   </item>
   <item>
     <title>Do Large Language Models Extract Market-Relevant Information from Earnings Disclosures?</title>
     <link>https://www.ssrn.com/abstract=7728862</link>
-    <description>LLM measures of earnings disclosures predict returns beyond standard NLP features.</description>
+    <description>SSRN — LLM measures of earnings disclosures predict returns beyond standard NLP features.</description>
     <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7728862</guid>
   </item>
   <item>
     <title>Disclosed Links and Stock Comovement: Evidence from a Knowledge Graph of S&amp;P 500 Filings and News</title>
     <link>https://www.ssrn.com/abstract=7729739</link>
-    <description>Disclosed 10-K links indicate shared risk but do not support message-passing models.</description>
+    <description>SSRN — Disclosed 10-K links indicate shared risk but do not support message-passing models.</description>
     <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">10.2139/ssrn.7729739</guid>
   </item>
   <item>
     <title>Accounting for News</title>
     <link>https://arxiv.org/abs/2611.36771</link>
-    <description>News embeddings explain 5.5% of event-day return variance and 28% of sales-return comovement.</description>
+    <description>arXiv — News embeddings explain 5.5% of event-day return variance and 28% of sales-return comovement.</description>
     <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2611.36771</guid>
   </item>
   <item>
     <title>OpenTableRAG: Open-Domain Table Question Answering over Enterprise-Scale Database through Interactive Reasoning</title>
     <link>https://arxiv.org/abs/2611.36856</link>
-    <description>OpenTableRAG boosts table QA accuracy by over 40 points on production databases.</description>
+    <description>arXiv — OpenTableRAG boosts table QA accuracy by over 40 points on production databases.</description>
     <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2611.36856</guid>
   </item>
   <item>
     <title>From Prompt to Variable: How Acceptance, Section, and Label Rules Shape LLM-Extracted Financial Disclosures</title>
     <link>https://arxiv.org/abs/2611.37293</link>
-    <description>LLM extraction rules for acceptance sections and labels can reverse covenant-distress regression results.</description>
+    <description>arXiv — LLM extraction rules for acceptance sections and labels can reverse covenant-distress regression results.</description>
     <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2611.37293</guid>
   </item>
   <item>
     <title>When Multi-LLM Agreement Misses Shared Errors: Evidence from Debt Covenants in 10-K Filings</title>
     <link>https://arxiv.org/abs/2611.37296</link>
-    <description>Multi-LLM agreement can mask shared systematic errors from common pipeline rules.</description>
+    <description>arXiv — Multi-LLM agreement can mask shared systematic errors from common pipeline rules.</description>
     <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2611.37296</guid>
   </item>
   <item>
     <title>Beyond Model Capacity: An Empirical Study of PPO for Portfolio Allocation</title>
     <link>https://arxiv.org/abs/2611.35631</link>
-    <description>PPO cannot learn portfolio selection because exploration noise increases trading before any policy improvement occurs.</description>
+    <description>arXiv — PPO cannot learn portfolio selection because exploration noise increases trading before any policy improvement occurs.</description>
     <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2611.35631</guid>
   </item>

@@ -1,0 +1,323 @@
+# research-tape configuration
+# Edit topics, sources, preferences, or caps here.
+# Validated automatically before every daily run and on PRs via scripts/validate-config.py.
+
+settings:
+  window_days: 7
+  newest_cap: 5
+  best_cap: 8
+  threshold: 7
+  best_threshold: 8
+  triage_runs: 3
+  max_candidates_per_topic: 50
+  timezone: Asia/Singapore
+  site_url: https://neoyipeng2018.github.io/research-tape/
+  repo: neoyipeng2018/research-tape
+  mailto: yipeng.n@gmail.com
+
+prefer:
+  - Concrete architectures, harnesses, evaluation setups, or failure modes a practitioner can apply this week.
+  - Released code, benchmarks, workflow designs, or empirical measurements that give real clues for building better systems.
+  - "Results that update a prior: negative results, failed replications, surprising bottlenecks, or honest postmortems."
+  - "Primary sources: original papers, engineering blogs, code repositories, and practitioner essays over generic commentary."
+
+reject:
+  - Generic AI hype, listicles, vendor press releases, or thin wrapper announcements.
+  - Naive price-prediction papers with no baseline, no transaction costs, or no out-of-sample discipline.
+  - Pure theory with no empirical grounding and no visible path to implementation.
+  - Surface-level news recaps or link roundups that add no original evidence or method.
+
+topics:
+  - id: auto-research-investments
+    name: Auto-Research for Investments
+    description: >
+      Autonomous research agents, LLM-driven investment research loops, automated hypothesis
+      generation and backtest iteration (e.g. Karpathy autoresearch, RD-Agent, Alpha-GPT),
+      alpha discovery with multiple-testing controls, and self-improving quant or equity research workflows.
+    prefer:
+      - Closed-loop research agents that formulate hypotheses, run experiments or backtests, and keep or discard changes systematically.
+      - Evidence on data-snooping, experience mirages, or multiple-testing failure modes in autonomous financial search.
+    sources:
+      arxiv:
+        query: >
+          (cat:q-fin.* OR cat:cs.AI OR cat:cs.LG OR cat:cs.CL OR cat:cs.MA) AND
+          (abs:"autoresearch" OR abs:"autonomous research" OR abs:"research agent" OR
+           abs:"alpha discovery" OR abs:"alpha mining" OR abs:"financial agent" OR
+           abs:"investment agent" OR abs:"trading agent" OR abs:"quantitative research" OR
+           abs:"equity research")
+      ssrn:
+        primary:
+          - agent
+          - agents
+          - agentic
+          - autonomous
+          - llm
+          - llms
+          - large language model
+          - large language models
+          - foundation model
+          - foundation models
+          - multi-agent
+          - deep research
+          - ai scientist
+          - autoresearch
+        domain:
+          - investment
+          - investments
+          - equity research
+          - alpha
+          - portfolio
+          - portfolios
+          - asset pricing
+          - quantitative
+          - hedge fund
+          - stock selection
+          - trading
+          - financial
+          - finance
+      openalex:
+        queries:
+          - "autonomous research agent finance investment"
+          - "LLM agent alpha discovery quantitative research"
+          - "agentic asset pricing financial research"
+      hackernews:
+        queries:
+          - "autoresearch"
+          - "AI research agent investing"
+          - "autonomous financial research LLM"
+          - "RD-Agent quant"
+      github:
+        queries:
+          - "autoresearch"
+          - "autonomous financial research agent"
+          - "LLM alpha mining quant agent"
+      rss:
+        - name: Lil'Log
+          url: https://lilianweng.github.io/index.xml
+        - name: Simon Willison
+          url: https://simonwillison.net/atom/everything/
+          keywords: [agent, research, eval, benchmark, autonomous, harness, finance, trading]
+        - name: Gradient Flow
+          url: https://gradientflow.substack.com/feed
+        - name: r/algotrading
+          url: https://www.reddit.com/r/algotrading/.rss
+          keywords: [llm, agent, research, alpha, backtest, autonomous, factor]
+
+  - id: judgmental-forecasting
+    name: Judgmental Forecasting
+    description: >
+      Human and AI probabilistic forecasting, superforecasting methods, calibration and Brier-score
+      evaluation, ForecastBench, base-rate anchoring, belief updating, forecast aggregation,
+      prediction markets, and human-AI forecasting augmentation.
+    prefer:
+      - Empirical calibration studies, live forecasting tournaments, scoring-rule evaluations, or prompting/aggregation methods that measurably cut Brier or log loss.
+      - Practical elicitation, decomposition, base-rate, or human-AI teaming techniques usable in real forecasting workflows.
+    sources:
+      arxiv:
+        query: >
+          (cat:cs.AI OR cat:cs.LG OR cat:cs.CL OR cat:cs.CY OR cat:econ.* OR cat:q-fin.* OR cat:stat.*) AND
+          (abs:"superforecasting" OR abs:"superforecaster" OR abs:"judgmental forecasting" OR
+           abs:"probabilistic forecasting" OR abs:"prediction market" OR abs:"brier score" OR
+           abs:"forecastbench" OR abs:"forecast aggregation" OR abs:"geopolitical forecasting" OR
+           (abs:"calibration" AND abs:"forecasting"))
+      ssrn:
+        primary:
+          - superforecasting
+          - superforecaster
+          - superforecasters
+          - judgmental forecasting
+          - prediction market
+          - prediction markets
+          - brier score
+          - calibration
+          - forecast aggregation
+          - probabilistic forecast
+          - probabilistic forecasting
+          - base rate
+          - base rates
+          - llm forecasting
+        domain:
+          - forecasting
+          - forecast
+          - forecasts
+          - prediction
+          - predictions
+          - probability
+          - expectation
+          - expectations
+          - earnings
+          - market
+          - markets
+          - decision
+      openalex:
+        queries:
+          - "judgmental forecasting calibration superforecasting"
+          - "large language model forecasting Brier score"
+          - "prediction market forecast aggregation"
+      hackernews:
+        queries:
+          - "superforecasting"
+          - "ForecastBench"
+          - "LLM forecasting calibration"
+          - "prediction market forecasting"
+      github:
+        queries:
+          - "forecasting bot metaculus"
+          - "LLM forecasting benchmark"
+          - "superforecasting agent"
+      rss:
+        - name: Forecasting Research Institute
+          url: https://forecastingresearch.substack.com/feed
+        - name: Astral Codex Ten
+          url: https://www.astralcodexten.com/feed
+          keywords: [forecast, prediction, market, calibration, superforecast, brier, metaculus, probability, bayesian]
+        - name: LessWrong Curated
+          url: https://www.lesswrong.com/feed.xml?view=curated-rss
+          keywords: [forecast, prediction, calibration, market, bayesian, metaculus, probability, epistemic]
+        - name: EA Forum Curated
+          url: https://forum.effectivealtruism.org/feed.xml?view=curated-rss
+          keywords: [forecast, prediction, calibration, superforecast, metaculus, brier]
+
+  - id: fundamental-investment-harness
+    name: Building a Harness for Fundamental Investments
+    description: >
+      Designing agent harnesses, context management, structured tool chains, verification gates,
+      and evaluation suites for fundamental equity research — SEC filings, earnings transcripts,
+      valuation models, thesis tracking, catalyst analysis, and long-running investment workflows.
+    prefer:
+      - "Practical agent harness patterns: state management, memory, tool design, verification, and eval harnesses for long-running analytical work."
+      - Fundamental analysis benchmarks, SEC/filing extraction pipelines, valuation frameworks, or thesis-verification methods grounded in real companies.
+    sources:
+      arxiv:
+        query: >
+          (cat:q-fin.* OR cat:cs.AI OR cat:cs.CL OR cat:cs.LG OR cat:cs.SE) AND
+          (abs:"fundamental analysis" OR abs:"financial statement analysis" OR abs:"equity research" OR
+           abs:"earnings call" OR abs:"SEC filing" OR abs:"10-K" OR abs:"investment memo" OR
+           abs:"agent harness" OR abs:"long-running agent" OR abs:"financial tool use")
+      ssrn:
+        primary:
+          - fundamental analysis
+          - financial statement
+          - financial statements
+          - earnings call
+          - earnings calls
+          - 10-k
+          - valuation
+          - equity research
+          - analyst
+          - analysts
+          - sec filing
+          - sec filings
+          - agent
+          - agents
+          - llm
+          - llms
+          - large language model
+          - large language models
+        domain:
+          - fundamental
+          - equity
+          - equities
+          - valuation
+          - earnings
+          - accounting
+          - financial statement
+          - financial statements
+          - corporate finance
+          - stock selection
+          - investment
+          - investments
+      openalex:
+        queries:
+          - "large language model financial statement analysis fundamental investing"
+          - "equity research AI agent SEC filing earnings"
+          - "LLM agent harness evaluation long-running workflow"
+      hackernews:
+        queries:
+          - "agent harness LLM"
+          - "effective harnesses long-running agents"
+          - "LLM financial statement analysis"
+          - "SEC filings AI agent"
+      github:
+        queries:
+          - "fundamental analysis LLM agent"
+          - "SEC filing AI research agent"
+          - "equity research agent harness"
+      rss:
+        - name: Musings on Markets (Damodaran)
+          url: https://aswathdamodaran.blogspot.com/feeds/posts/default
+        - name: Eugene Yan
+          url: https://eugeneyan.com/rss/
+        - name: Hamel Husain
+          url: https://hamel.dev/index.xml
+        - name: Simon Willison
+          url: https://simonwillison.net/atom/everything/
+          keywords: [harness, agent, eval, tool, context, claude, workflow, coding agent]
+
+  - id: knowledge-graphs
+    name: Knowledge Graphs
+    description: >
+      Knowledge graph construction, temporal and dynamic graphs for LLM agent memory (Graphiti/Zep,
+      GraphRAG, HippoRAG, LightRAG), entity resolution, schema-driven extraction, and economic,
+      supply-chain, or peer-network knowledge graphs that beat no-graph baselines.
+    prefer:
+      - Temporal knowledge graphs, entity-resolution pipelines, or graph-memory architectures with benchmarks showing gains over vector RAG or no-graph baselines.
+      - Financial, supply-chain, or corporate-network knowledge graphs that extract transferable cross-entity signals.
+    sources:
+      arxiv:
+        query: >
+          (cat:cs.AI OR cat:cs.CL OR cat:cs.DB OR cat:cs.IR OR cat:cs.LG OR cat:q-fin.*) AND
+          (abs:"knowledge graph" OR abs:"graphrag" OR abs:"graph rag" OR abs:"temporal knowledge graph" OR
+           abs:"graph memory" OR abs:"entity resolution" OR abs:"supply chain graph" OR
+           abs:"financial knowledge graph")
+      ssrn:
+        primary:
+          - knowledge graph
+          - knowledge graphs
+          - graphrag
+          - supply chain network
+          - corporate network
+          - economic links
+          - entity graph
+          - graph neural network
+          - temporal graph
+          - lead-lag
+        domain:
+          - network
+          - graph
+          - supply chain
+          - financial
+          - finance
+          - stock
+          - stocks
+          - portfolio
+          - asset pricing
+          - corporate
+          - investment
+          - firm
+      openalex:
+        queries:
+          - "temporal knowledge graph LLM agent memory"
+          - "GraphRAG knowledge graph retrieval benchmark"
+          - "financial supply chain knowledge graph investment"
+      hackernews:
+        queries:
+          - "knowledge graph LLM"
+          - "GraphRAG"
+          - "temporal knowledge graph memory"
+          - "Graphiti Zep"
+      github:
+        queries:
+          - "knowledge graph LLM memory"
+          - "GraphRAG temporal graph"
+          - "financial knowledge graph"
+      rss:
+        - name: Neo4j Developer Blog
+          url: https://neo4j.com/blog/developer/feed/
+          keywords: [knowledge graph, graphrag, agent, memory, llm, temporal, entity]
+        - name: Simon Willison
+          url: https://simonwillison.net/atom/everything/
+          keywords: [knowledge graph, graphrag, graph, memory, rag, ontology, entity]
+        - name: Eugene Yan
+          url: https://eugeneyan.com/rss/
+          keywords: [graph, rag, retrieval, memory, knowledge, entity]

@@ -1,12 +1,11 @@
 name: Research Tape Daily
 
-# The whole loop in one job. SPEC.md §8: the default token's push triggers no `push`
-# workflow, so rendering has to live here; and there is no `workflows` scope, so the loop
-# can never edit this file. `workflow_dispatch` is the entire retry mechanism — no in-run
-# retries beyond the taxonomy in triage.py, no partial commits, no failure state file.
+# Runs daily at ~06:00 SGT (22:00 UTC) and on manual workflow_dispatch.
+# Driven entirely by config.yaml: curates Newest + evolving Best lists per topic
+# across zero-cost sources (arXiv, SSRN via Crossref, OpenAlex, HN, GitHub, RSS).
 
 on:
-  schedule: [{ cron: "0 22 * * *" }]   # ~06:00 SGT
+  schedule: [{ cron: "0 22 * * *" }]
   workflow_dispatch:
 
 permissions:
@@ -16,7 +15,7 @@ permissions:
 concurrency: { group: research-tape-daily, cancel-in-progress: false }
 
 env:
-  # The judge chain (docs/adr/0002), first to last. A day is judged by exactly one of them.
+  # One judge per day (docs/adr/0002), free OpenRouter first, Claude Haiku fallback last.
   JUDGES: "nvidia/nemotron-3.5-super-vl:free haiku"
   OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
   CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -30,13 +29,11 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      # Before any fetch: an unparseable taste.md is a dark day, not a run against
-      # taste nobody wrote (§9).
-      - name: Validate taste.md
-        run: ./scripts/validate-taste.sh taste.md
+      # Before any fetch: an invalid config.yaml is a dark day, never a partial guess.
+      - name: Validate config.yaml
+        run: ./scripts/validate-config.py config.yaml
 
-      # The Singapore date, not the UTC one: the run fires 22:00 UTC and the reader opens
-      # the page at 06:00 SGT the next morning, so the tape is dated the day they read it.
+      # Stamp the tape with the Singapore morning date when it is read.
       - name: The day being built
         run: echo "DAY=$(TZ=Asia/Singapore date +%F)" >> "$GITHUB_ENV"
 
@@ -45,10 +42,8 @@ jobs:
       - name: Install the CLI
         run: npm install -g @anthropic-ai/claude-code
 
-      # Its own timeout: a bogus OAuth token fails in 2.4s, a bogus API key takes 180s
-      # because the CLI retries the 401 internally (§9). Haiku is only the chain's last link,
-      # so a dead token drops it from today's chain and says so on the vote issue, rather than
-      # taking a day dark that the free judge could have published.
+      # Probe the fallback judge with its own timeout; a dead token drops Haiku from today's
+      # chain and logs a note on the digest issue instead of taking the day dark.
       - name: Probe the fallback judge
         run: |
           timeout -k 10 120 claude -p "Reply with the single word ok" --model haiku && exit 0
@@ -56,41 +51,42 @@ jobs:
             >> "$RUNNER_TEMP/notes.md"
           echo "JUDGES=${JUDGES% haiku}" >> "$GITHUB_ENV"
 
-      # Either lane may degrade to zero and exit 0 — that day publishes from the other one.
-      - name: Fetch arXiv
-        run: ./scripts/fetch-arxiv.py --out "$RUNNER_TEMP/fetched.json" --notes "$RUNNER_TEMP/notes.md"
-      - name: Fetch SSRN via Crossref
-        run: ./scripts/fetch-ssrn.py --out "$RUNNER_TEMP/fetched.json" --notes "$RUNNER_TEMP/notes.md" --candidates candidates
+      # Every lane degrades cleanly on a blip so one outage never blocks the rest.
+      - name: Fetch all configured sources
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: ./scripts/fetch.py --config config.yaml --out "$RUNNER_TEMP/fetched.json" --notes "$RUNNER_TEMP/notes.md" --candidates candidates
 
-      - name: Both lanes down is a dark day
+      - name: All lanes down is a dark day
         run: |
           n=$(jq length "$RUNNER_TEMP/fetched.json")
           echo "fetched $n candidates"
-          [ "$n" -gt 0 ] || { echo "::error::both lanes returned nothing — nothing written"; exit 1; }
+          [ "$n" -gt 0 ] || { echo "::error::every configured source lane returned nothing — nothing written"; exit 1; }
 
       - name: Dedup
         run: ./scripts/dedup.py --in "$RUNNER_TEMP/fetched.json" --out "$RUNNER_TEMP/deduped.json" --date "$DAY"
 
-      # One day, one judge (docs/adr/0002): a judge that fails either pass hands the whole day,
-      # triage run 1 included, to the next. Neither pass writes anything when it fails, so the
-      # next judge starts clean. Writes candidates/$DAY.json and tape/$DAY.json, the tape empty
-      # on a quiet day, which still publishes and commits. triage.py owns the per-call 600s
-      # timeout and the retry taxonomy; this bound is the step's, for a judge that hangs past both.
+      # One day, one judge (docs/adr/0002): triage, claims, and Best promotion all run under
+      # the same judge. If a judge fails at any pass, clean up partial outputs before trying the next.
       - name: Judge the day
         timeout-minutes: 35
         run: |
           failed=""
           for j in $JUDGES; do
-            if JUDGE="$j" ./scripts/triage.py --in "$RUNNER_TEMP/deduped.json" \
-                 --out "candidates/$DAY.json" 2> "$RUNNER_TEMP/judge.err" &&
-               JUDGE="$j" ./scripts/claim.py --in "candidates/$DAY.json" --date "$DAY" \
-                 2>> "$RUNNER_TEMP/judge.err"; then
+            if JUDGE="$j" ./scripts/triage.py --config config.yaml \
+                 --in "$RUNNER_TEMP/deduped.json" --out "candidates/$DAY.json" 2> "$RUNNER_TEMP/judge.err" &&
+               JUDGE="$j" ./scripts/claim.py --config config.yaml \
+                 --in "candidates/$DAY.json" --date "$DAY" 2>> "$RUNNER_TEMP/judge.err" &&
+               JUDGE="$j" ./scripts/update-best.py --config config.yaml \
+                 --tape "tape/$DAY.json" --best-dir best 2>> "$RUNNER_TEMP/judge.err"; then
               cat "$RUNNER_TEMP/judge.err" >&2
               echo "judge: $j${failed:+ (after $failed)}" >> "$RUNNER_TEMP/notes.md"
               exit 0
             fi
             cat "$RUNNER_TEMP/judge.err" >&2
             failed="${failed:+$failed; }$j failed: $(tail -n1 "$RUNNER_TEMP/judge.err" | cut -c1-200)"
+            git checkout -- best/ 2>/dev/null || true
+            rm -f "candidates/$DAY.json" "tape/$DAY.json"
           done
           echo "::error::every judge failed, nothing written: $failed"
           exit 1
@@ -98,35 +94,28 @@ jobs:
       - name: Prune candidates past the 30-day window
         run: ./scripts/prune-candidates.sh candidates
 
-      # Same job as the push, because the push triggers no workflow of its own.
       - name: Render the page and the feed
-        run: ./scripts/render.py --tape-dir tape --out .
+        run: ./scripts/render.py --config config.yaml --tape-dir tape --best-dir best --out .
 
       - name: Commit and push
         run: |
           git config user.name "research-tape"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A tape candidates index.html feed.xml
+          git add -A tape best candidates index.html feed.xml
           git diff --cached --quiet && { echo "nothing changed"; exit 0; }
           git commit -m "tape $DAY"
           git push
 
-      # The heartbeat (§6): opened every day the loop runs, quiet days included, and where a
-      # degraded lane is reported with the reason it degraded. Last, so it only ever describes
-      # a tape that is already pushed. `gh issue create` 422s on a label that does not exist yet.
-      - name: Open the vote issue
+      # Daily delivery + heartbeat: GitHub mails watchers when this issue is opened.
+      - name: Open the daily digest issue
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh label create vote 2>/dev/null || true
-          ./scripts/vote-issue.py --tape "tape/$DAY.json" --notes "$RUNNER_TEMP/notes.md" \
-            > "$RUNNER_TEMP/vote.md"
-          gh issue create --label vote --title "Votes — $DAY" --body-file "$RUNNER_TEMP/vote.md"
+          gh label create digest 2>/dev/null || true
+          ./scripts/digest-issue.py --config config.yaml --tape "tape/$DAY.json" \
+            --best-dir best --notes "$RUNNER_TEMP/notes.md" > "$RUNNER_TEMP/digest.md"
+          gh issue create --label digest --title "Research Tape — $DAY" --body-file "$RUNNER_TEMP/digest.md"
 
-      # Last, and the only step allowed to fail the run on a degraded day: everything above has
-      # already committed and pushed the tape and opened the issue, so going red costs the reader
-      # nothing. The vote issue is where a one-day blip is reported and it is demonstrably not
-      # read every morning — arXiv was dead ten days before anyone noticed. A red run mails.
-      - name: A lane dead three days fails the run
-        run: ./scripts/lane.py --candidates candidates
-
+      # Last step: alert via failed-run email if a core lane has produced nothing for 3 days straight.
+      - name: A core lane dead three days fails the run
+        run: ./scripts/lane.py --config config.yaml --candidates candidates

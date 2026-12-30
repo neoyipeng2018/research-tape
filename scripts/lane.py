@@ -1,32 +1,58 @@
 #!/usr/bin/env python3
-"""What a lane is, and when one has been dead long enough to shout about. SPEC.md §1, §9.
+"""Source lane tracking and dead-lane detection.
 
-A lane is a corpus, not a transport: "arXiv" names the papers, not the host they arrived
-through (docs/adr/0001). So a lane is dead only when nothing from that corpus reached the
-day's candidates — however it was fetched.
+A lane is a corpus/channel (arXiv, SSRN, OpenAlex, HN, GitHub, RSS), not a single transport
+(docs/adr/0001). Every fetcher degrades to zero candidates and exit 0 on a blip so the rest
+of the configured lanes still publish the day's tape.
 
-Both fetchers degrade to zero candidates and exit 0, which is right for a blip and wrong
-for an outage: arXiv answered the runner 406 for ten days in September 2026 and the only
-report was a line in a vote issue nobody opened. The streak here is what makes the
-difference visible, and run as a script this is the daily workflow's last step — after the
-tape is pushed and the vote issue is open, so a degraded day still publishes before the
-run goes red.
+Only lanes actively configured in config.yaml are checked, and only the core high-volume
+lanes (or all configured lanes if strict) trip the 3-day alarm. A quiet RSS list or niche
+GitHub query returning 0 items for a few days is normal, whereas arXiv/SSRN/OpenAlex/HN
+going completely silent for 3 consecutive days usually signals a broken transport.
 """
 import argparse, json, os, sys
 
-LANES = ("arXiv", "SSRN")   # the `source` written on every candidate, by both fetchers
-MAX_DEAD = 3   # days a lane may be dead before the run fails. One number for every lane:
-               # at this streak the agreed response is to build the lane a second transport.
+from config import load_config
+
+LANES = ("arXiv", "SSRN", "OpenAlex", "HN", "GitHub", "RSS")
+CONFIG_KEY_TO_LANE = {
+    "arxiv": "arXiv",
+    "ssrn": "SSRN",
+    "openalex": "OpenAlex",
+    "hackernews": "HN",
+    "github": "GitHub",
+    "rss": "RSS",
+}
+# High-volume lanes that should never be silent for 3 consecutive days when configured.
+ALARM_LANES = ("arXiv", "SSRN", "OpenAlex", "HN")
+MAX_DEAD = 3
+
+
+def configured_lanes(cfg):
+    """Return configured lane names in canonical LANES order."""
+    enabled = set()
+    for t in cfg.get("topics", []):
+        for k in (t.get("sources") or {}):
+            if k in CONFIG_KEY_TO_LANE:
+                enabled.add(CONFIG_KEY_TO_LANE[k])
+    return [l for l in LANES if l in enabled]
+
+
+def _candidate_rows(data):
+    """Normalize both legacy list-shaped and v2 dict/list candidates files into a flat row list."""
+    if isinstance(data, list):
+        return data
+    if isinstance(data, dict):
+        rows = []
+        for items in (data.get("topics") or {}).values():
+            if isinstance(items, list):
+                rows.extend(items)
+        return rows
+    return []
 
 
 def dead_days(candidates_dir, source, today=None):
-    """How many days running this lane has produced nothing, counted off the stored
-    candidates, newest first. A one-day blip and a ten-day outage read identically without
-    it. Bounded by the 30-day prune.
-
-    `today` is the day being built: the fetchers call this before writing it and so count
-    only history, while the workflow's final check calls it after and counts today too.
-    """
+    """How many consecutive stored candidate days had zero rows from `source`, newest first."""
     n = 0
     try:
         days = sorted(os.listdir(candidates_dir), reverse=True)
@@ -36,10 +62,10 @@ def dead_days(candidates_dir, source, today=None):
         if not name.endswith(".json") or (today and name == f"{today}.json"):
             continue
         try:
-            with open(os.path.join(candidates_dir, name)) as f:
-                rows = json.load(f)
+            with open(os.path.join(candidates_dir, name), encoding="utf-8") as f:
+                rows = _candidate_rows(json.load(f))
         except (OSError, ValueError):
-            break   # an unreadable day breaks the chain rather than extending it
+            break
         if any(r.get("source") == source for r in rows):
             break
         n += 1
@@ -47,35 +73,36 @@ def dead_days(candidates_dir, source, today=None):
 
 
 def contributed(candidates):
-    """The lanes that actually put a candidate into this day, in LANES order. Written onto
-    the tape so the archive records which days drew from a thinner pool than taste intends
-    — the taste ledger argues from votes, and votes cast on a degraded day came from half
-    the intended pool."""
+    """The lanes that contributed at least one candidate, in canonical LANES order."""
     seen = {c.get("source") for c in candidates}
     return [l for l in LANES if l in seen]
 
 
-def missing(tape):
-    """The lanes that were down on a published day, read back off its tape. A tape written
-    before the `lanes` field existed says nothing rather than guessing: those days were not
-    observed, and a backfill would be a claim about them we cannot make."""
+def missing(tape, expected=None):
+    """Lanes expected for a tape that contributed nothing."""
     lanes = tape.get("lanes")
-    return [l for l in LANES if l not in lanes] if lanes is not None else []
+    if lanes is None:
+        return []
+    exp = expected if expected is not None else tape.get("expected_lanes") or ("arXiv", "SSRN")
+    return [l for l in exp if l not in lanes]
 
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--config", default="config.yaml")
     p.add_argument("--candidates", default="candidates")
     p.add_argument("--max-dead", type=int, default=MAX_DEAD)
     a = p.parse_args()
+
+    cfg = load_config(a.config)
+    active = configured_lanes(cfg)
     bad = False
-    for source in LANES:
+    for source in active:
         d = dead_days(a.candidates, source)
         print(f"{source}: {d} day(s) with no candidates", file=sys.stderr)
-        if d >= a.max_dead:
-            # ::error:: puts it on the run summary; the non-zero exit is what actually mails.
-            print(f"::error::{source} lane dead {d} days running — the tape has been "
-                  f"publishing from a thinner pool than taste intends", file=sys.stderr)
+        if source in ALARM_LANES and d >= a.max_dead:
+            print(f"::error::{source} lane dead {d} days running — check transport or queries",
+                  file=sys.stderr)
             bad = True
     sys.exit(1 if bad else 0)
 

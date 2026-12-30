@@ -1,0 +1,67 @@
+{
+ "topic_id": "judgmental-forecasting",
+ "topic_name": "Judgmental Forecasting",
+ "updated": "2026-12-30",
+ "items": [
+  {
+   "key": "arxiv:2409.19839",
+   "source": "arXiv",
+   "source_detail": "arXiv",
+   "title": "ForecastBench: A Dynamic Benchmark of AI Forecasting Capabilities",
+   "link": "https://arxiv.org/abs/2409.19839",
+   "claim": "Continuously refreshed, contamination-free live questions expose where frontier LLMs still trail human superforecasters on Brier calibration.",
+   "added": "2026-12-30",
+   "pinned": false
+  },
+  {
+   "key": "arxiv:2402.18563",
+   "source": "arXiv",
+   "source_detail": "arXiv",
+   "title": "Approaching Human-Level Forecasting with Language Models",
+   "link": "https://arxiv.org/abs/2402.18563",
+   "claim": "Retrieval-augmented LLM ensembles with extremalized aggregation match human crowd accuracy across real-world forecasting tournaments.",
+   "added": "2026-12-30",
+   "pinned": false
+  },
+  {
+   "key": "arxiv:2402.07862",
+   "source": "arXiv",
+   "source_detail": "arXiv",
+   "title": "LLM Assistants Improve Human Forecasting Accuracy",
+   "link": "https://arxiv.org/abs/2402.07862",
+   "claim": "Pairing human forecasters with a superforecasting-prompted LLM assistant cuts Brier error by 24% to 41% in randomized trials.",
+   "added": "2026-12-30",
+   "pinned": false
+  },
+  {
+   "key": "arxiv:2507.04562",
+   "source": "arXiv",
+   "source_detail": "arXiv",
+   "title": "Evaluating LLMs on Real-World Forecasting Against Human Superforecasters",
+   "link": "https://arxiv.org/abs/2507.04562",
+   "claim": "Live head-to-head tournaments show human superforecasters still beat frontier LLMs on rapid belief updating and rare tail events.",
+   "added": "2026-12-30",
+   "pinned": false
+  },
+  {
+   "key": "arxiv:2606.18686",
+   "source": "arXiv",
+   "source_detail": "arXiv",
+   "title": "ForecastBench-Sim: A Simulated-World Forecasting Benchmark",
+   "link": "https://arxiv.org/abs/2606.18686",
+   "claim": "Controlled simulated-world shocks measure probabilistic calibration and Bayesian updating immediately without waiting months for resolution.",
+   "added": "2026-12-30",
+   "pinned": false
+  },
+  {
+   "key": "rss:metaculus-autocast-2026",
+   "source": "RSS",
+   "source_detail": "LessWrong · Metaculus",
+   "title": "Autocast: Metaculus' AI Forecasting Agent",
+   "link": "https://www.lesswrong.com/posts/oiPMkca25zgcdJTBC/autocast-metaculus-ai-forecasting-agent",
+   "claim": "Operational forecasting agents depend more on crisp question decomposition, outside-view base rates, and current data retrieval than raw model size.",
+   "added": "2026-12-30",
+   "pinned": false
+  }
+ ]
+}

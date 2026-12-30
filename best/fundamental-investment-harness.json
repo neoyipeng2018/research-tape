@@ -1,0 +1,67 @@
+{
+ "topic_id": "fundamental-investment-harness",
+ "topic_name": "Building a Harness for Fundamental Investments",
+ "updated": "2026-12-30",
+ "items": [
+  {
+   "key": "rss:anthropic-effective-harnesses-2025",
+   "source": "RSS",
+   "source_detail": "Anthropic Engineering",
+   "title": "Effective Harnesses for Long-Running Agents",
+   "link": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
+   "claim": "Explicit initializer artifacts, structured progress logs, and verification gates keep multi-session agents coherent when context windows reset.",
+   "added": "2026-12-30",
+   "pinned": false
+  },
+  {
+   "key": "rss:anthropic-building-effective-agents-2024",
+   "source": "RSS",
+   "source_detail": "Anthropic Research",
+   "title": "Building Effective AI Agents",
+   "link": "https://www.anthropic.com/research/building-effective-agents",
+   "claim": "Composable workflows like orchestrator-workers and evaluator-optimizer beat open-ended autonomous loops for structured analytical tasks.",
+   "added": "2026-12-30",
+   "pinned": false
+  },
+  {
+   "key": "arxiv:2407.17866",
+   "source": "arXiv",
+   "source_detail": "arXiv",
+   "title": "Financial Statement Analysis with Large Language Models",
+   "link": "https://arxiv.org/abs/2407.17866",
+   "claim": "Chain-of-thought LLMs reading standardized financial statements match or beat human analysts on earnings direction and complement quant models.",
+   "added": "2026-12-30",
+   "pinned": false
+  },
+  {
+   "key": "rss:frl-catalyst-bench-2026",
+   "source": "RSS",
+   "source_detail": "Fundamental Research Labs",
+   "title": "Catalyst Bench: Can AI Agents Generate Fundamental Alpha?",
+   "link": "https://fundamentalresearchlabs.com/research/catalyst-bench",
+   "claim": "Evaluating equity agents on thesis-driven catalysts separates genuine fundamental skill from hidden market beta and lucky timing.",
+   "added": "2026-12-30",
+   "pinned": false
+  },
+  {
+   "key": "arxiv:2603.19225",
+   "source": "arXiv",
+   "source_detail": "arXiv",
+   "title": "FinTradeBench: A Financial Reasoning Benchmark for LLMs",
+   "link": "https://arxiv.org/abs/2603.19225",
+   "claim": "Structured benchmarks over real filings and financial tools expose arithmetic, ratio, and context-retrieval failures invisible in text-only QA.",
+   "added": "2026-12-30",
+   "pinned": false
+  },
+  {
+   "key": "github:tauricresearch/tradingagents",
+   "source": "GitHub",
+   "source_detail": "GitHub + arXiv",
+   "title": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+   "link": "https://github.com/TauricResearch/TradingAgents",
+   "claim": "Separating fundamental analysts, sentiment readers, and bull-bear debaters provides an open-source reference blueprint for investment harnesses.",
+   "added": "2026-12-30",
+   "pinned": false
+  }
+ ]
+}

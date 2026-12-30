@@ -1,0 +1,67 @@
+{
+ "topic_id": "knowledge-graphs",
+ "topic_name": "Knowledge Graphs",
+ "updated": "2026-12-30",
+ "items": [
+  {
+   "key": "arxiv:2501.13956",
+   "source": "arXiv",
+   "source_detail": "arXiv + GitHub",
+   "title": "Zep: A Temporal Knowledge Graph Architecture for Agent Memory",
+   "link": "https://arxiv.org/abs/2501.13956",
+   "claim": "Bi-temporal knowledge graphs track when facts became valid and expired, beating static vector memory on multi-hop agent recall.",
+   "added": "2026-12-30",
+   "pinned": false
+  },
+  {
+   "key": "arxiv:2404.16130",
+   "source": "arXiv",
+   "source_detail": "arXiv + GitHub",
+   "title": "From Local to Global: A GraphRAG Approach to Query-Focused Summarization",
+   "link": "https://arxiv.org/abs/2404.16130",
+   "claim": "Hierarchical entity-graph community summaries answer corpus-wide sensemaking questions where chunked vector RAG breaks down.",
+   "added": "2026-12-30",
+   "pinned": false
+  },
+  {
+   "key": "arxiv:2502.14802",
+   "source": "arXiv",
+   "source_detail": "arXiv",
+   "title": "From RAG to Memory: Non-Parametric Continual Learning for Large Language Models (HippoRAG 2)",
+   "link": "https://arxiv.org/abs/2502.14802",
+   "claim": "Pairing knowledge-graph Personalized PageRank with dense passage nodes improves multi-hop factual recall without retraining weights.",
+   "added": "2026-12-30",
+   "pinned": false
+  },
+  {
+   "key": "arxiv:2410.05779",
+   "source": "arXiv",
+   "source_detail": "arXiv + GitHub",
+   "title": "LightRAG: Simple and Fast Retrieval-Augmented Generation",
+   "link": "https://arxiv.org/abs/2410.05779",
+   "claim": "Dual-level entity and relation indexing delivers graph-guided retrieval at a fraction of GraphRAG's indexing and query cost.",
+   "added": "2026-12-30",
+   "pinned": false
+  },
+  {
+   "key": "arxiv:2605.26835",
+   "source": "arXiv",
+   "source_detail": "arXiv",
+   "title": "Helicase: Uncertainty-Guided Supply Chain Knowledge Graph Construction with Autonomous Multi-Agent LLMs",
+   "link": "https://arxiv.org/abs/2605.26835",
+   "claim": "Uncertainty-guided multi-agent extraction builds higher-precision supply-chain knowledge graphs by targeting unresolved entity links.",
+   "added": "2026-12-30",
+   "pinned": false
+  },
+  {
+   "key": "arxiv:2607.10932",
+   "source": "arXiv",
+   "source_detail": "arXiv",
+   "title": "LLM-Enhanced Dynamic Financial Knowledge Graphs for Cross-Entity Investment Signals",
+   "link": "https://arxiv.org/abs/2607.10932",
+   "claim": "Propagating LLM-extracted corporate events through dynamic financial communities yields predictive cross-entity signals beyond single-firm features.",
+   "added": "2026-12-30",
+   "pinned": false
+  }
+ ]
+}
