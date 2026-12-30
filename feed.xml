@@ -6,6 +6,48 @@
   <description>A daily AI-in-finance research tape: arXiv and SSRN, six items or fewer.</description>
   <language>en</language>
   <item>
+    <title>From Reports to Portfolios: LLM-Based Stock Selection and the Value of Timely Execution</title>
+    <link>https://www.ssrn.com/abstract=7878478</link>
+    <description>Execution delays and trading costs reduce LLM four-factor alpha from 10.47% to insignificant 1.37%.</description>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7878478</guid>
+  </item>
+  <item>
+    <title>How Much Does the Fill Model Matter? Fill Realism, Volume Matching and Placebo Tests in Market-Making Simulations on Binance Perpetuals</title>
+    <link>https://arxiv.org/abs/2612.43433</link>
+    <description>Tick-aware queue modeling turns a naive +341 USDT profit into a 191 USDT loss.</description>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.43433</guid>
+  </item>
+  <item>
+    <title>QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks</title>
+    <link>https://arxiv.org/abs/2612.44333</link>
+    <description>The best agent reaches only 61.7% pass@1 on QF-Bench.</description>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.44333</guid>
+  </item>
+  <item>
+    <title>When Markets Learn from Themselves: AI Traders, Original Research, and the Informativeness of Prediction-market Prices</title>
+    <link>https://www.ssrn.com/abstract=7829224</link>
+    <description>Prediction-market price informativeness depends on AI trader predictability, not AI accuracy.</description>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7829224</guid>
+  </item>
+  <item>
+    <title>Agentic Asset Pricing</title>
+    <link>https://www.ssrn.com/abstract=7831418</link>
+    <description>Standard adjustments almost always declare discoveries when agentic search finds nothing predictable.</description>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">10.2139/ssrn.7831418</guid>
+  </item>
+  <item>
+    <title>Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents</title>
+    <link>https://arxiv.org/abs/2612.45911</link>
+    <description>Profitable rebalances mislead LLM agents even when passive holding earned more.</description>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">2612.45911</guid>
+  </item>
+  <item>
     <title>AlphaCheck: What Standard Evaluations Miss in LLM-Based Alpha Mining</title>
     <link>https://arxiv.org/abs/2612.42080</link>
     <description>After fifteen model calls, LLM alpha-search frameworks show no consistent gain over a naive loop.</description>

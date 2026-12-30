@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-30",
+ "scanned": 44,
+ "lanes": [
+  "arXiv",
+  "SSRN"
+ ],
+ "items": [
+  {
+   "key": "10.2139/ssrn.7878478",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7878478",
+   "title": "From Reports to Portfolios: LLM-Based Stock Selection and the Value of Timely Execution",
+   "claim": "Execution delays and trading costs reduce LLM four-factor alpha from 10.47% to insignificant 1.37%."
+  },
+  {
+   "key": "2612.43433",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.43433",
+   "title": "How Much Does the Fill Model Matter? Fill Realism, Volume Matching and Placebo Tests in Market-Making Simulations on Binance Perpetuals",
+   "claim": "Tick-aware queue modeling turns a naive +341 USDT profit into a 191 USDT loss."
+  },
+  {
+   "key": "2612.44333",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.44333",
+   "title": "QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks",
+   "claim": "The best agent reaches only 61.7% pass@1 on QF-Bench."
+  },
+  {
+   "key": "10.2139/ssrn.7829224",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7829224",
+   "title": "When Markets Learn from Themselves: AI Traders, Original Research, and the Informativeness of Prediction-market Prices",
+   "claim": "Prediction-market price informativeness depends on AI trader predictability, not AI accuracy."
+  },
+  {
+   "key": "10.2139/ssrn.7831418",
+   "source": "SSRN",
+   "link": "https://www.ssrn.com/abstract=7831418",
+   "title": "Agentic Asset Pricing",
+   "claim": "Standard adjustments almost always declare discoveries when agentic search finds nothing predictable."
+  },
+  {
+   "key": "2612.45911",
+   "source": "arXiv",
+   "link": "https://arxiv.org/abs/2612.45911",
+   "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+   "claim": "Profitable rebalances mislead LLM agents even when passive holding earned more."
+  }
+ ]
+}
