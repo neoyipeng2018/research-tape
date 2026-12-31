@@ -1,0 +1,105 @@
+{
+ "version": 2,
+ "date": "2026-12-31",
+ "scanned": 19,
+ "lanes": [
+  "arXiv",
+  "SSRN",
+  "OpenAlex",
+  "HN",
+  "GitHub",
+  "RSS"
+ ],
+ "expected_lanes": [
+  "arXiv",
+  "SSRN",
+  "OpenAlex",
+  "HN",
+  "GitHub",
+  "RSS"
+ ],
+ "topics": [
+  {
+   "id": "auto-research-investments",
+   "name": "Auto-Research for Investments",
+   "description": "Autonomous research agents, LLM-driven investment research loops, automated hypothesis generation and backtest iteration (e.g. Karpathy autoresearch, RD-Agent, Alpha-GPT), alpha discovery with multiple-testing controls, and self-improving quant or equity research workflows.",
+   "scanned": 7,
+   "newest": [
+    {
+     "key": "ssrn:10.2139/ssrn.7835818",
+     "source": "SSRN",
+     "source_detail": "SSRN",
+     "link": "https://www.ssrn.com/abstract=7835818",
+     "title": "What Survives the Holdout Auditing an Autonomous Alpha-Search Loop Against Multiple Testing",
+     "claim": "Require a deflated Sharpe ratio above 0.95 on a sealed two-year holdout before deploying any searched alpha strategy.",
+     "score": 9,
+     "published": "2026-12-30"
+    }
+   ],
+   "best_updated": [
+    {
+     "promoted": "ssrn:10.2139/ssrn.7835818",
+     "promoted_title": "What Survives the Holdout Auditing an Autonomous Alpha-Search Loop Against Multiple Testing",
+     "displaced": null,
+     "reason": "Provides the holdout auditing standard needed to prevent false discoveries in autonomous alpha-search loops."
+    }
+   ]
+  },
+  {
+   "id": "judgmental-forecasting",
+   "name": "Judgmental Forecasting",
+   "description": "Human and AI probabilistic forecasting, superforecasting methods, calibration and Brier-score evaluation, ForecastBench, base-rate anchoring, belief updating, forecast aggregation, prediction markets, and human-AI forecasting augmentation.",
+   "scanned": 3,
+   "newest": [],
+   "best_updated": []
+  },
+  {
+   "id": "fundamental-investment-harness",
+   "name": "Building a Harness for Fundamental Investments",
+   "description": "Designing agent harnesses, context management, structured tool chains, verification gates, and evaluation suites for fundamental equity research — SEC filings, earnings transcripts, valuation models, thesis tracking, catalyst analysis, and long-running investment workflows.",
+   "scanned": 5,
+   "newest": [
+    {
+     "key": "ssrn:10.2139/ssrn.7878478",
+     "source": "SSRN",
+     "source_detail": "SSRN",
+     "link": "https://www.ssrn.com/abstract=7878478",
+     "title": "From Reports to Portfolios: LLM-Based Stock Selection and the Value of Timely Execution",
+     "claim": "Execute LLM stock-selection signals at the same-day close because next-open trading erases four-factor alpha after costs.",
+     "score": 8,
+     "published": "2026-12-29"
+    },
+    {
+     "key": "arxiv:2612.47611",
+     "source": "arXiv",
+     "source_detail": "arXiv",
+     "link": "https://arxiv.org/abs/2612.47611",
+     "title": "Bypass, Dampen, or Amplify: The Turn-Start Reset for Mechanistic Control of Interrupted Generation",
+     "claim": "Keep the assistant turn open during pauses to lift code pass rates by 31.5 percentage points on Hermes Agent across eleven open models.",
+     "score": 7,
+     "published": "2026-12-30"
+    }
+   ],
+   "best_updated": []
+  },
+  {
+   "id": "knowledge-graphs",
+   "name": "Knowledge Graphs",
+   "description": "Knowledge graph construction, temporal and dynamic graphs for LLM agent memory (Graphiti/Zep, GraphRAG, HippoRAG, LightRAG), entity resolution, schema-driven extraction, and economic, supply-chain, or peer-network knowledge graphs that beat no-graph baselines.",
+   "scanned": 4,
+   "newest": [
+    {
+     "key": "arxiv:2612.47326",
+     "source": "arXiv",
+     "source_detail": "arXiv",
+     "link": "https://arxiv.org/abs/2612.47326",
+     "title": "LLM Extractor Errors Are Not Random: Protagonist Bias in Knowledge Graph Extraction",
+     "claim": "Use an evidence-anchored selector that keeps only locally supported relations to raise supporting-entity precision from 0.54 to 0.68.",
+     "score": 8,
+     "published": "2026-12-29"
+    }
+   ],
+   "best_updated": []
+  }
+ ]
+}

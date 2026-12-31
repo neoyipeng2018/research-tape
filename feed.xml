@@ -6,6 +6,38 @@
   <description>Daily newest and best research tape across: Auto-Research for Investments, Judgmental Forecasting, Building a Harness for Fundamental Investments, Knowledge Graphs.</description>
   <language>en</language>
   <item>
+    <title>[Auto-Research for Investments] What Survives the Holdout Auditing an Autonomous Alpha-Search Loop Against Multiple Testing</title>
+    <link>https://www.ssrn.com/abstract=7835818</link>
+    <description>SSRN — Require a deflated Sharpe ratio above 0.95 on a sealed two-year holdout before deploying any searched alpha strategy.</description>
+    <category>Auto-Research for Investments</category>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">ssrn:10.2139/ssrn.7835818</guid>
+  </item>
+  <item>
+    <title>[Building a Harness for Fundamental Investments] From Reports to Portfolios: LLM-Based Stock Selection and the Value of Timely Execution</title>
+    <link>https://www.ssrn.com/abstract=7878478</link>
+    <description>SSRN — Execute LLM stock-selection signals at the same-day close because next-open trading erases four-factor alpha after costs.</description>
+    <category>Building a Harness for Fundamental Investments</category>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">ssrn:10.2139/ssrn.7878478</guid>
+  </item>
+  <item>
+    <title>[Building a Harness for Fundamental Investments] Bypass, Dampen, or Amplify: The Turn-Start Reset for Mechanistic Control of Interrupted Generation</title>
+    <link>https://arxiv.org/abs/2612.47611</link>
+    <description>arXiv — Keep the assistant turn open during pauses to lift code pass rates by 31.5 percentage points on Hermes Agent across eleven open models.</description>
+    <category>Building a Harness for Fundamental Investments</category>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">arxiv:2612.47611</guid>
+  </item>
+  <item>
+    <title>[Knowledge Graphs] LLM Extractor Errors Are Not Random: Protagonist Bias in Knowledge Graph Extraction</title>
+    <link>https://arxiv.org/abs/2612.47326</link>
+    <description>arXiv — Use an evidence-anchored selector that keeps only locally supported relations to raise supporting-entity precision from 0.54 to 0.68.</description>
+    <category>Knowledge Graphs</category>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">arxiv:2612.47326</guid>
+  </item>
+  <item>
     <title>[Auto-Research for Investments] Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making</title>
     <link>https://arxiv.org/abs/2612.43316</link>
     <description>arXiv — Enforcing financial-agent safety controls in deterministic code cut injection-following to 30.7% and drawdown under injection to 4.94%.</description>
@@ -917,13 +949,6 @@
     <description>arXiv — Multi-LLM agreement can mask shared systematic errors from common pipeline rules.</description>
     <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2611.37296</guid>
-  </item>
-  <item>
-    <title>Beyond Model Capacity: An Empirical Study of PPO for Portfolio Allocation</title>
-    <link>https://arxiv.org/abs/2611.35631</link>
-    <description>arXiv — PPO cannot learn portfolio selection because exploration noise increases trading before any policy improvement occurs.</description>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.35631</guid>
   </item>
 </channel>
 </rss>

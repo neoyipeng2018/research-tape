@@ -1,8 +1,18 @@
 {
  "topic_id": "auto-research-investments",
  "topic_name": "Auto-Research for Investments",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": [
+  {
+   "key": "ssrn:10.2139/ssrn.7835818",
+   "source": "SSRN",
+   "source_detail": "SSRN",
+   "title": "What Survives the Holdout Auditing an Autonomous Alpha-Search Loop Against Multiple Testing",
+   "link": "https://www.ssrn.com/abstract=7835818",
+   "claim": "Require a deflated Sharpe ratio above 0.95 on a sealed two-year holdout before deploying any searched alpha strategy.",
+   "added": "2026-12-31",
+   "pinned": false
+  },
   {
    "key": "github:karpathy/autoresearch",
    "source": "GitHub",
