@@ -1,0 +1,116 @@
+{
+ "version": 2,
+ "date": "2027-01-01",
+ "scanned": 28,
+ "lanes": [
+  "arXiv",
+  "SSRN",
+  "OpenAlex",
+  "RSS"
+ ],
+ "expected_lanes": [
+  "arXiv",
+  "SSRN",
+  "OpenAlex",
+  "HN",
+  "GitHub",
+  "RSS"
+ ],
+ "topics": [
+  {
+   "id": "auto-research-investments",
+   "name": "Auto-Research for Investments",
+   "description": "Autonomous research agents, LLM-driven investment research loops, automated hypothesis generation and backtest iteration (e.g. Karpathy autoresearch, RD-Agent, Alpha-GPT), alpha discovery with multiple-testing controls, and self-improving quant or equity research workflows.",
+   "scanned": 7,
+   "newest": [
+    {
+     "key": "arxiv:2612.48039",
+     "source": "arXiv",
+     "source_detail": "arXiv",
+     "link": "https://arxiv.org/abs/2612.48039",
+     "title": "Vibe Trading: Natural-Language Strategy Generation with Deterministic Execution Guardrails",
+     "claim": "Separating probabilistic LLM reasoning from deterministic financial execution detected all eight logic errors static checks missed.",
+     "score": 7,
+     "published": "2026-12-30"
+    }
+   ],
+   "best_updated": []
+  },
+  {
+   "id": "judgmental-forecasting",
+   "name": "Judgmental Forecasting",
+   "description": "Human and AI probabilistic forecasting, superforecasting methods, calibration and Brier-score evaluation, ForecastBench, base-rate anchoring, belief updating, forecast aggregation, prediction markets, and human-AI forecasting augmentation.",
+   "scanned": 7,
+   "newest": [],
+   "best_updated": []
+  },
+  {
+   "id": "fundamental-investment-harness",
+   "name": "Building a Harness for Fundamental Investments",
+   "description": "Designing agent harnesses, context management, structured tool chains, verification gates, and evaluation suites for fundamental equity research — SEC filings, earnings transcripts, valuation models, thesis tracking, catalyst analysis, and long-running investment workflows.",
+   "scanned": 7,
+   "newest": [
+    {
+     "key": "arxiv:2612.48057",
+     "source": "arXiv",
+     "source_detail": "arXiv",
+     "link": "https://arxiv.org/abs/2612.48057",
+     "title": "Does the Decision Change When the Agent Does? A Shared Decision Ontology for LLM Agents",
+     "claim": "Policy violations fall below two percent when rules cover the case, but unruled cases yield no accuracy gain.",
+     "score": 7,
+     "published": "2026-12-30"
+    }
+   ],
+   "best_updated": []
+  },
+  {
+   "id": "knowledge-graphs",
+   "name": "Knowledge Graphs",
+   "description": "Knowledge graph construction, temporal and dynamic graphs for LLM agent memory (Graphiti/Zep, GraphRAG, HippoRAG, LightRAG), entity resolution, schema-driven extraction, and economic, supply-chain, or peer-network knowledge graphs that beat no-graph baselines.",
+   "scanned": 7,
+   "newest": [
+    {
+     "key": "arxiv:2612.48022",
+     "source": "arXiv",
+     "source_detail": "arXiv",
+     "link": "https://arxiv.org/abs/2612.48022",
+     "title": "Benchmarking and Distilling an LLM-Built 10-K Knowledge Graph",
+     "claim": "Training one LoRA adapter on public benchmarks while replaying twenty percent of 10-K data preserves both extraction skills.",
+     "score": 9,
+     "published": "2026-12-30"
+    },
+    {
+     "key": "arxiv:2612.48131",
+     "source": "arXiv",
+     "source_detail": "arXiv",
+     "link": "https://arxiv.org/abs/2612.48131",
+     "title": "LGMem: Lightweight Graph Memory for Long-Term Conversational Agents",
+     "claim": "Reflection-guided graph retrieval improved long-context QA accuracy while cutting generative token consumption by ninety-eight percent.",
+     "score": 8,
+     "published": "2026-12-30"
+    },
+    {
+     "key": "arxiv:2612.48147",
+     "source": "arXiv",
+     "source_detail": "arXiv",
+     "link": "https://arxiv.org/abs/2612.48147",
+     "title": "Benchmarking and Improving GraphRAG Methods Under Polysemous Scenarios",
+     "claim": "Splitting same-name entities into separate graph nodes and filtering by context improves GraphRAG accuracy on polysemous questions.",
+     "score": 7,
+     "published": "2026-12-30"
+    },
+    {
+     "key": "arxiv:2612.48295",
+     "source": "arXiv",
+     "source_detail": "arXiv",
+     "link": "https://arxiv.org/abs/2612.48295",
+     "title": "Per-Relation Reliability of LLM-Based Knowledge Graph Extraction: A Verification-First Study on Scientific Abstracts",
+     "claim": "Human review of the three least reliable relation types catches sixty-two percent of errors with half the triples checked.",
+     "score": 7,
+     "published": "2026-12-30"
+    }
+   ],
+   "best_updated": []
+  }
+ ]
+}

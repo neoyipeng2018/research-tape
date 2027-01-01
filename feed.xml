@@ -6,6 +6,54 @@
   <description>Daily newest and best research tape across: Auto-Research for Investments, Judgmental Forecasting, Building a Harness for Fundamental Investments, Knowledge Graphs.</description>
   <language>en</language>
   <item>
+    <title>[Auto-Research for Investments] Vibe Trading: Natural-Language Strategy Generation with Deterministic Execution Guardrails</title>
+    <link>https://arxiv.org/abs/2612.48039</link>
+    <description>arXiv — Separating probabilistic LLM reasoning from deterministic financial execution detected all eight logic errors static checks missed.</description>
+    <category>Auto-Research for Investments</category>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">arxiv:2612.48039</guid>
+  </item>
+  <item>
+    <title>[Building a Harness for Fundamental Investments] Does the Decision Change When the Agent Does? A Shared Decision Ontology for LLM Agents</title>
+    <link>https://arxiv.org/abs/2612.48057</link>
+    <description>arXiv — Policy violations fall below two percent when rules cover the case, but unruled cases yield no accuracy gain.</description>
+    <category>Building a Harness for Fundamental Investments</category>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">arxiv:2612.48057</guid>
+  </item>
+  <item>
+    <title>[Knowledge Graphs] Benchmarking and Distilling an LLM-Built 10-K Knowledge Graph</title>
+    <link>https://arxiv.org/abs/2612.48022</link>
+    <description>arXiv — Training one LoRA adapter on public benchmarks while replaying twenty percent of 10-K data preserves both extraction skills.</description>
+    <category>Knowledge Graphs</category>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">arxiv:2612.48022</guid>
+  </item>
+  <item>
+    <title>[Knowledge Graphs] LGMem: Lightweight Graph Memory for Long-Term Conversational Agents</title>
+    <link>https://arxiv.org/abs/2612.48131</link>
+    <description>arXiv — Reflection-guided graph retrieval improved long-context QA accuracy while cutting generative token consumption by ninety-eight percent.</description>
+    <category>Knowledge Graphs</category>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">arxiv:2612.48131</guid>
+  </item>
+  <item>
+    <title>[Knowledge Graphs] Benchmarking and Improving GraphRAG Methods Under Polysemous Scenarios</title>
+    <link>https://arxiv.org/abs/2612.48147</link>
+    <description>arXiv — Splitting same-name entities into separate graph nodes and filtering by context improves GraphRAG accuracy on polysemous questions.</description>
+    <category>Knowledge Graphs</category>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">arxiv:2612.48147</guid>
+  </item>
+  <item>
+    <title>[Knowledge Graphs] Per-Relation Reliability of LLM-Based Knowledge Graph Extraction: A Verification-First Study on Scientific Abstracts</title>
+    <link>https://arxiv.org/abs/2612.48295</link>
+    <description>arXiv — Human review of the three least reliable relation types catches sixty-two percent of errors with half the triples checked.</description>
+    <category>Knowledge Graphs</category>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    <guid isPermaLink="false">arxiv:2612.48295</guid>
+  </item>
+  <item>
     <title>[Auto-Research for Investments] What Survives the Holdout Auditing an Autonomous Alpha-Search Loop Against Multiple Testing</title>
     <link>https://www.ssrn.com/abstract=7835818</link>
     <description>SSRN — Require a deflated Sharpe ratio above 0.95 on a sealed two-year holdout before deploying any searched alpha strategy.</description>
@@ -907,48 +955,6 @@
     <description>arXiv — Long-only training raises realized variance 30 percent on long-short portfolios over 26 years.</description>
     <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     <guid isPermaLink="false">2612.02021</guid>
-  </item>
-  <item>
-    <title>Do Large Language Models Extract Market-Relevant Information from Earnings Disclosures?</title>
-    <link>https://www.ssrn.com/abstract=7728862</link>
-    <description>SSRN — LLM measures of earnings disclosures predict returns beyond standard NLP features.</description>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7728862</guid>
-  </item>
-  <item>
-    <title>Disclosed Links and Stock Comovement: Evidence from a Knowledge Graph of S&amp;P 500 Filings and News</title>
-    <link>https://www.ssrn.com/abstract=7729739</link>
-    <description>SSRN — Disclosed 10-K links indicate shared risk but do not support message-passing models.</description>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">10.2139/ssrn.7729739</guid>
-  </item>
-  <item>
-    <title>Accounting for News</title>
-    <link>https://arxiv.org/abs/2611.36771</link>
-    <description>arXiv — News embeddings explain 5.5% of event-day return variance and 28% of sales-return comovement.</description>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.36771</guid>
-  </item>
-  <item>
-    <title>OpenTableRAG: Open-Domain Table Question Answering over Enterprise-Scale Database through Interactive Reasoning</title>
-    <link>https://arxiv.org/abs/2611.36856</link>
-    <description>arXiv — OpenTableRAG boosts table QA accuracy by over 40 points on production databases.</description>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.36856</guid>
-  </item>
-  <item>
-    <title>From Prompt to Variable: How Acceptance, Section, and Label Rules Shape LLM-Extracted Financial Disclosures</title>
-    <link>https://arxiv.org/abs/2611.37293</link>
-    <description>arXiv — LLM extraction rules for acceptance sections and labels can reverse covenant-distress regression results.</description>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.37293</guid>
-  </item>
-  <item>
-    <title>When Multi-LLM Agreement Misses Shared Errors: Evidence from Debt Covenants in 10-K Filings</title>
-    <link>https://arxiv.org/abs/2611.37296</link>
-    <description>arXiv — Multi-LLM agreement can mask shared systematic errors from common pipeline rules.</description>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <guid isPermaLink="false">2611.37296</guid>
   </item>
 </channel>
 </rss>
