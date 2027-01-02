@@ -1,0 +1,156 @@
+{
+ "version": 2,
+ "date": "2027-01-02",
+ "scanned": 30,
+ "lanes": [
+  "arXiv",
+  "SSRN",
+  "OpenAlex",
+  "RSS"
+ ],
+ "expected_lanes": [
+  "arXiv",
+  "SSRN",
+  "OpenAlex",
+  "HN",
+  "GitHub",
+  "RSS"
+ ],
+ "topics": [
+  {
+   "id": "auto-research-investments",
+   "name": "Auto-Research for Investments",
+   "description": "Autonomous research agents, LLM-driven investment research loops, automated hypothesis generation and backtest iteration (e.g. Karpathy autoresearch, RD-Agent, Alpha-GPT), alpha discovery with multiple-testing controls, and self-improving quant or equity research workflows.",
+   "scanned": 5,
+   "newest": [],
+   "best_updated": []
+  },
+  {
+   "id": "judgmental-forecasting",
+   "name": "Judgmental Forecasting",
+   "description": "Human and AI probabilistic forecasting, superforecasting methods, calibration and Brier-score evaluation, ForecastBench, base-rate anchoring, belief updating, forecast aggregation, prediction markets, and human-AI forecasting augmentation.",
+   "scanned": 11,
+   "newest": [
+    {
+     "key": "ssrn:10.2139/ssrn.7840359",
+     "source": "SSRN",
+     "source_detail": "SSRN",
+     "link": "https://www.ssrn.com/abstract=7840359",
+     "title": "Forward Belief Volatility: Evidence from Resolved Prediction Markets",
+     "claim": "Realized variance in election prediction markets reached roughly one to two times the p(1-p) variance budget.",
+     "score": 8,
+     "published": "2027-01-01"
+    },
+    {
+     "key": "ssrn:10.2139/ssrn.7837983",
+     "source": "SSRN",
+     "source_detail": "SSRN",
+     "link": "https://www.ssrn.com/abstract=7837983",
+     "title": "Prediction Maturity Index (PMI): An Auditable Readiness Measure for Organization-specific Forecasts",
+     "claim": "A seven-dimension readiness index simulated R² of 0.854 on held-out Brier skill but fell to -1.533 under signal reversal.",
+     "score": 7,
+     "published": "2027-01-01"
+    },
+    {
+     "key": "ssrn:10.2139/ssrn.7839145",
+     "source": "SSRN",
+     "source_detail": "SSRN",
+     "link": "https://www.ssrn.com/abstract=7839145",
+     "title": "The \"Yes\" Premium in Prediction Markets",
+     "claim": "Buying the described 'yes' outcome in prediction markets loses 1.5 to 3.1 cents per dollar held to resolution.",
+     "score": 7,
+     "published": "2027-01-01"
+    },
+    {
+     "key": "ssrn:10.2139/ssrn.7840819",
+     "source": "SSRN",
+     "source_detail": "SSRN",
+     "link": "https://www.ssrn.com/abstract=7840819",
+     "title": "Will they say it? Prediction Markets, Transcripts, and the Limits of Text in Forecasting Earnings-call Word Mentions",
+     "claim": "In simulation, recalibrating earnings-call YES prices with price, spread, and elapsed time earned 4.9 cents per contract after fees.",
+     "score": 7,
+     "published": "2027-01-01"
+    }
+   ],
+   "best_updated": []
+  },
+  {
+   "id": "fundamental-investment-harness",
+   "name": "Building a Harness for Fundamental Investments",
+   "description": "Designing agent harnesses, context management, structured tool chains, verification gates, and evaluation suites for fundamental equity research — SEC filings, earnings transcripts, valuation models, thesis tracking, catalyst analysis, and long-running investment workflows.",
+   "scanned": 7,
+   "newest": [
+    {
+     "key": "arxiv:2612.50755",
+     "source": "arXiv",
+     "source_detail": "arXiv",
+     "link": "https://arxiv.org/abs/2612.50755",
+     "title": "FIRMAS: An Evidence-Grounded Multi-Agent Review System for Quantamental Equity Allocation",
+     "claim": "FIRMAS returned 58.03 percent net over 52 weeks on 15 European large-cap stocks, beating momentum after costs.",
+     "score": 8,
+     "published": "2026-12-31"
+    },
+    {
+     "key": "arxiv:2612.50907",
+     "source": "arXiv",
+     "source_detail": "arXiv",
+     "link": "https://arxiv.org/abs/2612.50907",
+     "title": "SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions",
+     "claim": "Concise observed feedback raised every tested coding-agent model by 27.4 to 43.8 percentage points on post-failure repair tasks.",
+     "score": 7,
+     "published": "2026-12-31"
+    }
+   ],
+   "best_updated": []
+  },
+  {
+   "id": "knowledge-graphs",
+   "name": "Knowledge Graphs",
+   "description": "Knowledge graph construction, temporal and dynamic graphs for LLM agent memory (Graphiti/Zep, GraphRAG, HippoRAG, LightRAG), entity resolution, schema-driven extraction, and economic, supply-chain, or peer-network knowledge graphs that beat no-graph baselines.",
+   "scanned": 7,
+   "newest": [
+    {
+     "key": "arxiv:2612.50801",
+     "source": "arXiv",
+     "source_detail": "arXiv",
+     "link": "https://arxiv.org/abs/2612.50801",
+     "title": "Graph-in-the-loop inference decouples graph fidelity from language-model scale at two model sizes",
+     "claim": "Graph-in-the-loop produced zero graph-unsupported outcomes among 200 exposed patients at 12 and 31 billion parameters.",
+     "score": 8,
+     "published": "2026-12-31"
+    },
+    {
+     "key": "arxiv:2612.51092",
+     "source": "arXiv",
+     "source_detail": "arXiv",
+     "link": "https://arxiv.org/abs/2612.51092",
+     "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+     "claim": "A two-graph error-repair layer improved cross-organization task success by 4.2 to 15.0 percentage points without model-weight updates.",
+     "score": 8,
+     "published": "2026-12-31"
+    },
+    {
+     "key": "arxiv:2612.50418",
+     "source": "arXiv",
+     "source_detail": "arXiv",
+     "link": "https://arxiv.org/abs/2612.50418",
+     "title": "Adapt, Then Certify: Stage-Decoupled Selective Prediction with Knowledge Graph Foundation Models on Unseen Graphs",
+     "claim": "Label-free adaptation plus conformal certification raised certified answer rates by 6.05 to 6.30 points on twelve new graph families.",
+     "score": 7,
+     "published": "2026-12-31"
+    },
+    {
+     "key": "arxiv:2612.50890",
+     "source": "arXiv",
+     "source_detail": "arXiv",
+     "link": "https://arxiv.org/abs/2612.50890",
+     "title": "CAPRE: Counterfactual-Augmented Path-Based Reasoning for Extrapolative Link Prediction on Temporal Knowledge Graphs",
+     "claim": "Counterfactual-augmented path reasoning beat prior methods by over 10 percent in MRR and Hits@1 on GDELT and ICEWS.",
+     "score": 7,
+     "published": "2026-12-31"
+    }
+   ],
+   "best_updated": []
+  }
+ ]
+}
